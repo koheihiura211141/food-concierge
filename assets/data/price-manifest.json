@@ -1,9 +1,16 @@
 {
   "retrievedDate": "2026-12-02",
-  "count": 73,
+  "count": 150,
   "verified": 55,
-  "estimated": 18,
-  "missing": 77,
+  "estimated": 95,
+  "missing": 0,
+  "sourceKinds": {
+    "retailer": 45,
+    "public_statistics": 73,
+    "derived": 3,
+    "standard_retail": 18,
+    "msrp": 11
+  },
   "skipped": [],
   "files": [
     {
@@ -45,8 +52,12 @@
     {
       "file": "alic-beef-imported-202610.xlsx",
       "sha256": "3349da81d142a774bf577bb10904690d20296c315273b21a4d782baaaf9c6014"
+    },
+    {
+      "file": "expanded-retail-20261202.json",
+      "sha256": "6496b4610daea04928db8ef48d48242e66b9ac4cf5772729231c1ca423453be0"
     }
   ],
-  "policy": "公的統計を可食部100gに換算。銘柄・状態・重量が対応できるもののみ登録。個人価格を優先。無関係な部位への転用なし。",
-  "datePolicy": "月次・旬別のdateは並べ替え用の期間末日。画面にはperiodLabelを表示し、個別の調査日と混同しない。"
+  "policy": "公的な小売統計を優先し、不足分はメーカー希望・標準小売価格、公開販売価格、明記した重量仮定で補う。追加分は全件推定参考価格。全国平均と個別商品を区別し、個人の購入価格を優先。",
+  "datePolicy": "月次・旬別のdateは調査期間末日。商用資料のdateは掲載確認日で、適用開始日や採価日を表さない。画面ではperiodLabelと出典・換算条件を表示。"
 }

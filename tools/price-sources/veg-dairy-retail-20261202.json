@@ -1,0 +1,123 @@
+{
+  "retrievedDate": "2026-12-02",
+  "description": "残存5食品のメーカー希望小売価格・販売者公式産直価格。全件推定参考値。",
+  "entries": [
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "070",
+      "amount": 378,
+      "weight": 400,
+      "edibleRate": 1,
+      "sourceKind": "msrp",
+      "source": "江崎グリコ BifiXヨーグルトα 2026年5月新商品公式発表",
+      "sourceUrl": "https://www.glico.com/assets/files/ipKcrciVxy9UdCUF.pdf",
+      "region": "メーカー希望小売価格（全国平均ではない）",
+      "originalUnit": "378円前後（税込）/400g",
+      "specification": "BifiXヨーグルトα プレーン砂糖不使用・低脂肪400g",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格378円前後を代表値378円として概算。砂糖不使用・脂質0.6g/100gだがイヌリン・乳たんぱく・ゼラチン添加の特定商品であるため一般低脂肪無糖ヨーグルトの推定参考値。栄養値は置換しない。",
+      "supportingUrls": [
+        "https://www.glico.com/jp/product/yogurt_pudding/choshokubifix/47716/"
+      ],
+      "effectiveDate": "2026-05-25"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "098",
+      "amount": 247,
+      "weight": 400,
+      "edibleRate": 0.5,
+      "sourceKind": "retailer",
+      "source": "ベイシアネットスーパー 公開販売価格",
+      "sourceUrl": "https://netsuper.rakuten.co.jp/beisia/search/3000075/",
+      "region": "ベイシア公開見学ページ（店舗・配送地域限定、全国平均ではない）",
+      "originalUnit": "税込247円/400g",
+      "specification": "ベイシア 塩ゆでえだまめ400g",
+      "weightBasis": "whole",
+      "conversionNote": "さや付き塩ゆで品として成分表えだまめゆでの廃棄率50%を適用。塩ゆで・冷凍商品の個別店頭参考値であり一般ゆで枝豆の推定。配送料は含まない。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06016_7"
+      ]
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "100",
+      "amount": 1250,
+      "weight": 1600,
+      "edibleRate": 0.5,
+      "sourceKind": "retailer",
+      "source": "産直アウル 京都山城 秋田農園 産直掲載価格",
+      "sourceUrl": "https://owl-food.com/categories/vegetables/broccoli/cauliflower",
+      "region": "京都府木津川市の生産者個別販売（全国平均ではない）",
+      "originalUnit": "税込1250円/2株1600g・送料別",
+      "specification": "訳あり 京都府産 美味しい山城のカリフラワー2株1600g（販売休止中）",
+      "weightBasis": "whole",
+      "conversionNote": "掲載商品は販売休止中で価格有効時点不明。茎葉を含む全体1600gと仮定し成分表廃棄率50%を適用した保守的推定。実際に整枝済みなら可食量を過小評価する可能性。送料別・訳あり産直の参考値。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06054_8"
+      ],
+      "availability": "販売休止中"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "102",
+      "amount": 950,
+      "weight": 1000,
+      "edibleRate": 0.96,
+      "sourceKind": "retailer",
+      "source": "産直アウル ポカラカファーム 生産者掲載価格",
+      "sourceUrl": "https://owl-food.com/products/2199",
+      "region": "長野県佐久市の生産者個別販売（全国平均ではない）",
+      "originalUnit": "税込950円/1キロ程度・送料別",
+      "specification": "有機ズッキーニ 大きなサイズ1キロ程度",
+      "weightBasis": "whole",
+      "conversionNote": "概量1キロを1000gとして換算。成分表ズッキーニ生の廃棄率4%を適用。個別有機産直品、送料・冷蔵便代除外の参考値。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06116_7"
+      ]
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "103",
+      "amount": 410,
+      "weight": 285,
+      "edibleRate": 0.7,
+      "sourceKind": "retailer",
+      "source": "十勝スロウフード 公式オンラインショップ販売価格",
+      "sourceUrl": "https://www.gyutoro.com/SHOP/081310.html",
+      "region": "北海道十勝清水町の個別商品販売（全国平均ではない）",
+      "originalUnit": "税込410円/約285g1本・送料別",
+      "specification": "2025年収穫分 冷凍有機ゆでとうもろこし約285g、原材料とうもろこし・食塩",
+      "weightBasis": "whole",
+      "conversionNote": "穂軸付きゆで品の約285gから成分表ゆでスイートコーン廃棄率30%を引き可食率70%を適用。有機・塩ゆで・冷凍の特定商品の推定参考値。配送料除外。2025年収穫分、商品ページ記載賞味期限2027年2月上旬。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06176_7&MODE=0&TYPE=print&WEIGHT=100"
+      ]
+    }
+  ]
+}

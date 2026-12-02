@@ -34,14 +34,18 @@ try{
   assert.match(detail.text,/鶏むね肉（皮あり）/);assert.match(detail.text,/111/);assert.match(detail.text,/推定参考価格/);assert.match(detail.text,/皮の有無が未指定/);assert.match(detail.text,/2026年10月 月次/);
   assert.equal(detail.link,'https://lin.alic.go.jp/alic/statis/dome/data2/j_excel/4035a.xlsx');
   const data=await evaluate("(async()=>{const s=await import('./assets/js/food-service.js');const foods=s.withPrices(await s.getFoods());return {total:foods.length,priced:foods.filter(f=>f.price>0).length,missing:foods.filter(f=>f.price===null).length,skinless:foods.find(f=>f.id==='001').price,personal:s.withPrices(await s.getFoods(),[{foodId:'031',price:400,weight:500,date:'2026-12-01'}]).find(f=>f.id==='031').price}})()");
-  assert.deepEqual(data,{total:150,priced:73,missing:77,skinless:null,personal:80});
+  assert.deepEqual(data,{total:150,priced:150,missing:0,skinless:214,personal:80});
+  await navigate('food-detail.html?id=001');
+  const skinlessDetail=await evaluate("document.querySelector('main').innerText");
+  assert.match(skinlessDetail,/214/);assert.match(skinlessDetail,/推定参考価格（店舗販売価格）/);assert.match(skinlessDetail,/標準150g|130～170g/);
+  await navigate('food-detail.html?id=031');
   const screenshot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
   await writeFile(path.join(qa,'chicken-breast-detail.png'),Buffer.from(screenshot.data,'base64'));
   await navigate('ranking.html');
   const ranked=await evaluate("(async()=>{const s=await import('./assets/js/food-service.js');return s.rank(s.withPrices(await s.getFoods())).find(f=>f.id==='031')?.price})()");
   assert.ok(Math.abs(ranked-111)<1e-10);
   assert.equal(exceptions.length,0,JSON.stringify(exceptions));
-  const result={passed:8,checks:['鶏むね皮あり詳細','111円表示','推定条件・調査月','ALIC公式リンク','HTTPで150食材・73価格取得','皮なし未取得維持','個人購入価格優先','ランキング反映・JS例外なし'],data};
+  const result={passed:9,checks:['鶏むね皮あり詳細','111円表示','推定条件・調査月','ALIC公式リンク','HTTPで150食材・150価格取得','皮なし214円の独立出典','店舗販売価格と重量仮定表示','個人購入価格優先','ランキング反映・JS例外なし'],data};
   await writeFile(path.join(qa,'browser-results.json'),JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify(result));
 }finally{socket?.close();chrome.kill();await new Promise(resolve=>server.close(resolve))}

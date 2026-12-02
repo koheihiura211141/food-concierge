@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "description": "公的統計を可食部100gに換算。銘柄・状態・重量が対応できるもののみ登録。個人価格を優先。無関係な部位への転用なし。",
+  "description": "公的な小売統計を優先し、不足分はメーカー希望・標準小売価格、公開販売価格、明記した重量仮定で補う。追加分は全件推定参考価格。全国平均と個別商品を区別し、個人の購入価格を優先。",
   "entries": [
+    {
+      "foodId": "001",
+      "amount": 321,
+      "weight": 150,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/10400269000006/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/150g",
+      "specification": "純輝鶏皮なしむね肉うす切り・国産・表示標準150g",
+      "weightBasis": "edible",
+      "conversionNote": "不定貫130～170g、表示標準150g税込321円を使用。皮なし明記。皮あり価格の転用ではない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
     {
       "foodId": "002",
       "amount": 156,
@@ -19,7 +40,8 @@
       "sourceFile": "maff-meat-202611.pdf",
       "weightBasis": "edible",
       "conversionNote": "皮の有無が未指定の統計価格を皮ありに仮対応。皮なしへの転用や皮除去後の重量換算は行わない。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "003",
@@ -41,7 +63,8 @@
       "sourceColumn": "E",
       "weightBasis": "whole",
       "conversionNote": "筋の除去状態が未指定の販売重量100gに、成分表の標準廃棄率5%を仮適用。筋取り済み製品では異なる。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "004",
@@ -60,7 +83,8 @@
       "sourceFile": "maff-meat-202611.pdf",
       "weightBasis": "edible",
       "conversionNote": "国産ロース（部位・調理状態を対応）",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "005",
@@ -82,7 +106,34 @@
       "sourceColumn": "F",
       "weightBasis": "edible",
       "conversionNote": "部位を区別できる豪州産ももを採用。輸入牛もも赤肉への参考値で、脂身除去条件は未指定、歩留まり補正なし。以前の東京都区部11月の混合部位価格423円に代えて採用。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "006",
+      "amount": 311,
+      "weight": 600,
+      "edibleRate": 0.86,
+      "type": "estimated",
+      "sourceKind": "derived",
+      "source": "農林水産省 食品価格動向調査からの重量仮定",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "region": "全国平均・重量換算は仮定",
+      "date": "2026-11-11",
+      "periodLabel": "2026年11月9日～11日",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "円/サイズ混合10個入り",
+      "specification": "鶏卵・サイズ混合10個入り・全卵への推定換算",
+      "weightBasis": "whole",
+      "conversionNote": "混合サイズ10個311円（税込）の公的統計。1個殻付き60g、計600gを仮定（統計の実測重量ではない）。殻除去14%。",
+      "taxIncluded": true,
+      "conversionAssumption": {
+        "gramsPerEggWithShell": 60,
+        "eggs": 10,
+        "shellEdibleRate": 0.86
+      },
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "007",
@@ -105,7 +156,8 @@
       "sourceColumn": "BL",
       "weightBasis": "edible",
       "conversionNote": "調査銘柄は45g×3または50g×3。小さい135gを仮定した推定単価（統計から重量別内訳は取得不可）",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "008",
@@ -124,7 +176,29 @@
       "sourceFile": "maff-processed-202611.pdf",
       "weightBasis": "edible",
       "conversionNote": "2026-11-17 18:15公表の訂正後29.9円/100gを採用",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "009",
+      "amount": 170.64,
+      "weight": 300,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/list/100275100/?brand=1",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/300g",
+      "specification": "国産大豆100%絹とうふ 常温保存可能品300g",
+      "weightBasis": "edible",
+      "conversionNote": "ブランド商品の標準小売価格。木綿豆腐の統計価格は流用しない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "010",
@@ -147,7 +221,8 @@
       "sourceColumn": "AX",
       "weightBasis": "edible",
       "conversionNote": "1000mLを成分表備考の100mL=103.2gで換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "011",
@@ -170,7 +245,8 @@
       "sourceColumn": "BC",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "012",
@@ -193,7 +269,8 @@
       "sourceColumn": "R",
       "weightBasis": "edible",
       "conversionNote": "マサバまたはゴマサバの混合規格。切り身100gを可食部100gと仮定。骨付き比率は未取得のため丸魚の廃棄率を流用しない。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "013",
@@ -216,7 +293,29 @@
       "sourceColumn": "O",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "014",
+      "amount": 354.24,
+      "weight": 210,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414617276/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/210g",
+      "specification": "オイル不使用ライトツナフレークまぐろ水煮70g×3缶",
+      "weightBasis": "edible",
+      "conversionNote": "きはだまぐろ原料。成分表と同じく液汁を含む総量210gで換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "015",
@@ -239,7 +338,8 @@
       "sourceColumn": "N",
       "weightBasis": "edible",
       "conversionNote": "コシヒカリ以外の単一原料米の参考値",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "016",
@@ -262,7 +362,29 @@
       "sourceColumn": "O",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "017",
+      "amount": 354.24,
+      "weight": 330,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414275889/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/330g",
+      "specification": "トップバリュ オートミール330g",
+      "weightBasis": "edible",
+      "conversionNote": "イオングループ標準小売価格。乾燥オートミールの内容量を使用。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "018",
@@ -285,7 +407,8 @@
       "sourceColumn": "R",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "019",
@@ -306,7 +429,8 @@
       "sourceColumn": "B",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "020",
@@ -329,7 +453,8 @@
       "sourceColumn": "AG",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "021",
@@ -352,7 +477,8 @@
       "sourceColumn": "AH",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "022",
@@ -373,7 +499,8 @@
       "sourceColumn": "I",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "023",
@@ -394,7 +521,8 @@
       "sourceColumn": "F",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "024",
@@ -417,7 +545,29 @@
       "sourceColumn": "AK",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "025",
+      "amount": 396,
+      "weight": 200,
+      "edibleRate": 0.85,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Categorygoods/40_10_40",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "小松菜（栽培期間中節減対象農薬不使用）200g",
+      "weightBasis": "whole",
+      "conversionNote": "非会員の掲載価格。標準可食部率85%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "026",
@@ -440,7 +590,8 @@
       "sourceColumn": "AC",
       "weightBasis": "whole",
       "conversionNote": "販売重量kgから標準廃棄率で可食部換算。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "027",
@@ -463,7 +614,8 @@
       "sourceColumn": "BS",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "028",
@@ -486,7 +638,8 @@
       "sourceColumn": "BE",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "029",
@@ -509,7 +662,37 @@
       "sourceColumn": "BC",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "030",
+      "amount": 313,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "ムソー 公式公表価格",
+      "sourceUrl": "https://muso.co.jp/item/22439.html",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/乾燥25g",
+      "specification": "素干しわかめ乾燥25g・水戻し後推定100g",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー公表価格313円/乾燥25g。公式説明の水戻し4〜5倍の下限4倍を仮定し100gに換算。戻し後重量は実測でない。",
+      "taxIncluded": true,
+      "originalWeight": 25,
+      "conversionAssumption": {
+        "rehydrationFactor": 4,
+        "publishedRange": [
+          4,
+          5
+        ]
+      },
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "031",
@@ -531,7 +714,134 @@
       "sourceColumn": "D",
       "weightBasis": "edible",
       "conversionNote": "皮の有無が未指定の小売統計を皮ありに仮対応。販売重量100gを可食部100gと仮定。皮なしへの転用は行わない。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "032",
+      "amount": 556,
+      "weight": 260,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "いずみ市民生協 公開販売価格",
+      "sourceUrl": "https://netsuper.rakuten.co.jp/izumi-coop/item/0238005000000/",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/260g",
+      "specification": "マルイ元気鶏若鶏モモ皮なし・表示260g",
+      "weightBasis": "edible",
+      "conversionNote": "皮なし明記の別商品。掲載例260g税込556円。見学ページの参考価格で店舗・時期により異なる。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "033",
+      "amount": 342,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products?source=NAV_BAR&sublocationId=84b2d4e2-437f-48f6-9af1-7ba30ecdcc87",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "純輝鶏むねひき肉・表示標準200g",
+      "weightBasis": "edible",
+      "conversionNote": "むね主体のひき肉を一般鶏ひき肉の参考値とする。部位・脂肪率差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "034",
+      "amount": 415,
+      "weight": 300,
+      "edibleRate": 0.7,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products?source=NAV_BAR&sublocationId=84b2d4e2-437f-48f6-9af1-7ba30ecdcc87",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/300g",
+      "specification": "純輝鶏手羽もと・表示標準300g",
+      "weightBasis": "whole",
+      "conversionNote": "骨付き販売重量に成分表の標準可食部率70%を適用。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "035",
+      "amount": 264,
+      "weight": 250,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "いずみ市民生協 公開販売価格",
+      "sourceUrl": "https://netsuper.rakuten.co.jp/izumi-coop/item/0238149000000/",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/250g",
+      "specification": "マルイ元気鶏 若鶏レバー250g",
+      "weightBasis": "edible",
+      "conversionNote": "レバーの生鮮商品。見学ページの参考価格で店舗・時期により異なる。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "036",
+      "amount": 117,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "セントラルフーズ 公開販売価格",
+      "sourceUrl": "https://centralfoods.co.jp/product/otegaru12/",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "地養鳥砂肝",
+      "weightBasis": "edible",
+      "conversionNote": "生の砂肝の公開販売価格。スモークや調味済み商品とは区別。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "037",
+      "amount": 301,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products?sublocationId=def1e40e-6c3f-4297-bab8-0aeb2e6fb306",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "うまみ和豚 国産豚肉ヒレカットステーキ用・表示標準100g",
+      "weightBasis": "edible",
+      "conversionNote": "不定貫70～130g。標準100g税込301円の掲載価格。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "038",
@@ -553,7 +863,8 @@
       "sourceColumn": "E",
       "weightBasis": "edible",
       "conversionNote": "部位が一致する小売統計。脂身の除去条件が未指定のため脂身つきに仮対応。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "039",
@@ -576,7 +887,50 @@
       "sourceColumn": "AQ",
       "weightBasis": "edible",
       "conversionNote": "国産豚バラの販売重量100g。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "040",
+      "amount": 303,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "西島畜産 公開販売価格",
+      "sourceUrl": "https://n-meat.co.jp/store/delivery/delivery-weborder/pork",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "埼玉県産 豚肩ロース肉スライス",
+      "weightBasis": "edible",
+      "conversionNote": "自社配達の店頭通常価格と同一と明記。脂身付きの個別商品。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "041",
+      "amount": 277,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/categories/お肉-お肉加工品/ひき肉-ミンチ/21a2c2d9-0016-4f6d-80af-2b57662fd6bd",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "国産豚ひき肉（解凍）・表示標準200g",
+      "weightBasis": "edible",
+      "conversionNote": "個別商品の公開価格を参考値として換算。送料を含まない。全国平均ではない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "042",
@@ -598,7 +952,29 @@
       "sourceColumn": "C",
       "weightBasis": "edible",
       "conversionNote": "部位を区別できる豪州産かたロースを採用。脂身条件は未指定。米国産との加重平均は算出しない。以前の東京都区部11月の混合部位価格423円に代えて採用。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "043",
+      "amount": 777,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/categories/お肉-お肉加工品/ひき肉-ミンチ/21a2c2d9-0016-4f6d-80af-2b57662fd6bd",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "北海道産キタウシリ 牛ひき肉（赤身90%以上）200g",
+      "weightBasis": "edible",
+      "conversionNote": "冷凍・特売掲載。脂肪率・ブランドの違いを含む個別参考価格。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "044",
@@ -621,7 +997,8 @@
       "sourceColumn": "AT",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "045",
@@ -644,7 +1021,113 @@
       "sourceColumn": "AU",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "046",
+      "amount": 454,
+      "weight": 140,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/121407",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/140g",
+      "specification": "創健社 さば水煮",
+      "weightBasis": "edible",
+      "conversionNote": "内容総量190g、固形量140g。成分表は液汁除去なので1缶の全購入費を固形量140gに対応。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "047",
+      "amount": 443,
+      "weight": 190,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/122253",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/190g",
+      "specification": "創健社 さば味噌煮",
+      "weightBasis": "edible",
+      "conversionNote": "成分表は液汁を含むため内容総量190gを使用。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "048",
+      "amount": 917,
+      "weight": 160,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "有機野菜ネットスーパー北海道 公開販売価格",
+      "sourceUrl": "https://netshop-hokkaido.info/?tab=5",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/160g",
+      "specification": "北海道産（骨なし）秋鮭切身（無塩）約80g×2",
+      "weightBasis": "edible",
+      "conversionNote": "無塩・骨なしの冷凍切身。標準約160gで換算。シロサケの切身参考値。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "049",
+      "amount": 777,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14573304461042/details?list=promotions%3A+on-offer&position=26",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "CAS冷凍 宮城県産銀鮭（養殖）100g×2切",
+      "weightBasis": "edible",
+      "conversionNote": "生原料の無調味冷凍切身。特売掲載価格。切身販売重量を可食部と仮定し、骨の個別歩留まりは未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "050",
+      "amount": 411,
+      "weight": 70,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/121431",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/70g",
+      "specification": "創健社 いわし水煮100g（固形量70g）",
+      "weightBasis": "edible",
+      "conversionNote": "液汁除去の成分表に合わせ、1缶の購入費を固形量70gに対応。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "051",
@@ -667,7 +1150,8 @@
       "sourceColumn": "N",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "052",
@@ -690,7 +1174,8 @@
       "sourceColumn": "S",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "053",
@@ -713,7 +1198,53 @@
       "sourceColumn": "M",
       "weightBasis": "edible",
       "conversionNote": "メバチまたはキハダの混合規格。キハダ単独価格ではない。刺身用のさく100g。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "region": "掲載店舗・通販価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。採価日・価格適用開始日は不明。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "054",
+      "amount": 3680,
+      "weight": 500,
+      "edibleRate": 1,
+      "source": "浜名湖産直マーケット 公式販売価格",
+      "sourceUrl": "https://www.8075.jp/view/item/000000000346",
+      "supportingSourceUrls": [
+        "https://www.8075.jp/view/page/katsuo"
+      ],
+      "originalUnit": "税込円／約500g（約250g×2本）",
+      "specification": "遠州灘産初カツオ・生の身を急速冷凍・春3～6月限定・掲載時売り切れ",
+      "weightBasis": "edible",
+      "conversionNote": "初カツオの刺身用の身約500gとして換算。藁燻し商品とは別商品。約重量であり販売価格は送料込みのため地域店頭相場より高くなり得る。",
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "region": "掲載店舗・通販価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。採価日・価格適用開始日は不明。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "055",
+      "amount": 3499,
+      "weight": 600,
+      "edibleRate": 1,
+      "source": "かねなかや次兵衛 Yahoo!ショッピング公式店舗 公開販売価格",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/kanenakaya-jihee/kirimi-024.html",
+      "originalUnit": "税込円／60g×10切",
+      "specification": "北海道産天然真鱈・無塩・骨取り・未加熱冷凍切り身",
+      "weightBasis": "edible",
+      "conversionNote": "骨取り切り身の販売600gを可食部として換算。丸魚の標準廃棄率は適用しない。送料無料掲載価格。",
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "056",
@@ -732,7 +1263,53 @@
       "sourceFile": "maff-fish-202611.pdf",
       "weightBasis": "edible",
       "conversionNote": "ぶり全体の統計価格を成魚・生の参考値として対応。天然・養殖、切り身の骨などの内訳未取得。販売重量100gを可食部100gと仮定。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "region": "掲載店舗・通販価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。採価日・価格適用開始日は不明。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": null,
+      "foodId": "057",
+      "amount": 1200,
+      "weight": 1000,
+      "edibleRate": 0.5,
+      "source": "釧路和商市場 瀬野商店 公式掲載参考価格（税区分不明）",
+      "sourceUrl": "https://www.seno-946.co.jp/shop/fresh_fish.html",
+      "supportingSourceUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10100_7&MODE=0"
+      ],
+      "originalUnit": "掲載円／約1kg丸魚1尾・1,200円～（税区分不明）",
+      "specification": "釧路産真カレイ・生・大サイズ丸魚・約1kg・価格下限",
+      "weightBasis": "purchased",
+      "conversionNote": "販売重量約1kgを丸魚とし、文科省成分表備考の廃棄率50%で可食部約500gに換算。1,200円～という下限参考価格であり、税区分・採価時期は公式ページに記載なし。税込価格として確認された値ではない。季節・入荷状況で変動する旨あり。通常の確定小売価格と同等に扱わない。",
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "region": "掲載店舗・通販価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。採価日・価格適用開始日は不明。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "058",
+      "amount": 3399,
+      "weight": 500,
+      "edibleRate": 1,
+      "source": "かねなかや次兵衛 Yahoo!ショッピング公式店舗 公開販売価格",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/kanenakaya-jihee/kirimi-014.html",
+      "originalUnit": "税込円／500g",
+      "specification": "国産天然真ホッケ・無塩・骨取り・未加熱冷凍切り身",
+      "weightBasis": "edible",
+      "conversionNote": "骨取りフィレの販売500gを可食部として換算。干物ではない。送料無料掲載価格。",
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "059",
@@ -755,7 +1332,8 @@
       "sourceColumn": "AB",
       "weightBasis": "edible",
       "conversionNote": "しらす干し（並）の乾燥度は指定なし。微乾燥品の参考値として対応。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "060",
@@ -778,7 +1356,32 @@
       "sourceColumn": "AN",
       "weightBasis": "edible",
       "conversionNote": "液汁を含む栄養値と缶の内容量を対応",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "region": "掲載店舗・通販価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。採価日・価格適用開始日は不明。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "061",
+      "amount": 2320,
+      "weight": 600,
+      "edibleRate": 0.85,
+      "source": "特正 公式販売価格",
+      "sourceUrl": "https://tokushou.co.jp/SHOP/202125-6.html",
+      "supportingSourceUrls": [
+        "https://www.pref.tokushima.lg.jp/file/attachment/626877.pdf"
+      ],
+      "originalUnit": "税込円／約200g×3パック",
+      "specification": "海水養殖ブラックタイガー21/25・無頭殻付き・未加熱冷凍・9～12尾×3袋",
+      "weightBasis": "purchased",
+      "conversionNote": "無頭殻付き約600g。標準廃棄率15%（殻・尾部）を用い可食部510gとして換算。徳島県公表の成分表資料でも無頭殻付き可食率85%を確認。送料別。",
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "062",
@@ -801,7 +1404,8 @@
       "sourceColumn": "V",
       "weightBasis": "whole",
       "conversionNote": "スルメイカまたはヤリイカの混合規格。丸の販売重量をスルメイカの標準廃棄率で可食部換算。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "063",
@@ -824,7 +1428,29 @@
       "sourceColumn": "W",
       "weightBasis": "edible",
       "conversionNote": "ゆでまたは蒸したマダコの販売重量100g。ゆでの栄養値に対応。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "064",
+      "amount": 2355,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14589506111487/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "ほたて貝柱 生食用100g×2袋",
+      "weightBasis": "edible",
+      "conversionNote": "無調味の生貝柱を冷凍した商品。殻付きホタテの廃棄率は適用しない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "065",
@@ -847,7 +1473,8 @@
       "sourceColumn": "Y",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "066",
@@ -870,7 +1497,110 @@
       "sourceColumn": "AI",
       "weightBasis": "edible",
       "conversionNote": "焼きちくわの販売重量100g。煮込み用を除く。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "067",
+      "amount": 311,
+      "weight": 600,
+      "edibleRate": 0.5848,
+      "type": "estimated",
+      "sourceKind": "derived",
+      "source": "農林水産省 食品価格動向調査からの重量仮定",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "region": "全国平均・重量換算は仮定",
+      "date": "2026-11-11",
+      "periodLabel": "2026年11月9日～11日",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "円/サイズ混合10個入り",
+      "specification": "鶏卵・サイズ混合10個入り・卵白への推定換算",
+      "weightBasis": "whole",
+      "conversionNote": "混合サイズ10個311円（税込）の公的統計。1個殻付き60g、計600gを仮定（統計の実測重量ではない）。殻除去14%。成分表の卵黄:卵白=32:68で収量を概算。全購入費を卵白に負担させ、他方の利用価値は控除しない。",
+      "taxIncluded": true,
+      "conversionAssumption": {
+        "gramsPerEggWithShell": 60,
+        "eggs": 10,
+        "shellEdibleRate": 0.86,
+        "componentShare": 0.68,
+        "allocation": "全卵の購入費全額"
+      },
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "068",
+      "amount": 311,
+      "weight": 600,
+      "edibleRate": 0.2752,
+      "type": "estimated",
+      "sourceKind": "derived",
+      "source": "農林水産省 食品価格動向調査からの重量仮定",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "region": "全国平均・重量換算は仮定",
+      "date": "2026-11-11",
+      "periodLabel": "2026年11月9日～11日",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "円/サイズ混合10個入り",
+      "specification": "鶏卵・サイズ混合10個入り・卵黄への推定換算",
+      "weightBasis": "whole",
+      "conversionNote": "混合サイズ10個311円（税込）の公的統計。1個殻付き60g、計600gを仮定（統計の実測重量ではない）。殻除去14%。成分表の卵黄:卵白=32:68で収量を概算。全購入費を卵黄に負担させ、他方の利用価値は控除しない。",
+      "taxIncluded": true,
+      "conversionAssumption": {
+        "gramsPerEggWithShell": 60,
+        "eggs": 10,
+        "shellEdibleRate": 0.86,
+        "componentShare": 0.32,
+        "allocation": "全卵の購入費全額"
+      },
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "069",
+      "amount": 246,
+      "weight": 1037,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "よつ葉乳業 公式通販価格",
+      "sourceUrl": "https://www.yotsuba-shop.com/Form/Product/ProductDetail.aspx?cat=000&pid=17425&shop=0",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/1000ml（換算1037g）",
+      "specification": "よつ葉 コクがあっておいしい低脂肪乳1000ml（加工乳）",
+      "weightBasis": "edible",
+      "conversionNote": "加工乳と確認。成分表備考の100ml=103.7gを使い1000ml=1037gに換算。成分調整牛乳・乳飲料は流用しない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "070",
+      "amount": 378,
+      "weight": 400,
+      "edibleRate": 1,
+      "sourceKind": "msrp",
+      "source": "江崎グリコ BifiXヨーグルトα 2026年5月新商品公式発表",
+      "sourceUrl": "https://www.glico.com/assets/files/ipKcrciVxy9UdCUF.pdf",
+      "region": "メーカー希望小売価格（全国平均ではない）",
+      "originalUnit": "378円前後（税込）/400g",
+      "specification": "BifiXヨーグルトα プレーン砂糖不使用・低脂肪400g",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格378円前後を代表値378円として概算。砂糖不使用・脂質0.6g/100gだがイヌリン・乳たんぱく・ゼラチン添加の特定商品であるため一般低脂肪無糖ヨーグルトの推定参考値。栄養値は置換しない。",
+      "supportingUrls": [
+        "https://www.glico.com/jp/product/yogurt_pudding/choshokubifix/47716/"
+      ],
+      "effectiveDate": "2026-05-25",
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "071",
@@ -893,7 +1623,113 @@
       "sourceColumn": "BA",
       "weightBasis": "edible",
       "conversionNote": "とろけるスライスチーズの価格を一般のプロセスチーズの参考値に対応。製品ごとの配合差は未補正。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "072",
+      "amount": 764.64,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イトーヨーカドー 公開販売価格",
+      "sourceUrl": "https://itoyokado-netsuper.jp/products/i-bdnp",
+      "region": "IY相模原店",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "雪印北海道100 カッテージチーズ200g",
+      "weightBasis": "edible",
+      "conversionNote": "IY相模原店の掲載税込価格。全国平均ではない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "073",
+      "amount": 321.84,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/list/100400000/?brand=1&direction=desc&page=2&sort=Products.release_datetime",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "モッツァレラチーズ（フレッシュ）100g（チーズのみ）",
+      "weightBasis": "edible",
+      "conversionNote": "チーズのみ100gと明記されているため漬け液重量を含めない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "074",
+      "amount": 149.04,
+      "weight": 135,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549741028059/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/135g",
+      "specification": "トップバリュ ひきわり納豆45g×3",
+      "weightBasis": "edible",
+      "conversionNote": "納豆本体の計135gで換算。添付たれ・からしは重量に含めないが購入費用には含む。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "075",
+      "amount": 116.64,
+      "weight": 155,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414090574/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/155g",
+      "specification": "料理用大豆水煮195g（固形量約155g）",
+      "weightBasis": "edible",
+      "conversionNote": "公式記載の固形量約155gで換算。液汁を除く成分表に対応。缶詰ではなく袋入り、添加物・加工法の仕様差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "076",
+      "amount": 105.84,
+      "weight": 150,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549741664110/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/150g",
+      "specification": "国産大豆使用厚揚げ2個",
+      "weightBasis": "edible",
+      "conversionNote": "公式栄養表示の1個約75g×2＝約150gを仮定。実測重量ではない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "077",
@@ -916,7 +1752,118 @@
       "sourceColumn": "BK",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "078",
+      "amount": 240,
+      "weight": 82.5,
+      "edibleRate": 1,
+      "sourceKind": "retailer",
+      "source": "ヨドバシ.com：旭松食品 新あさひ豆腐 5個入り82.5g（小売掲載価格）",
+      "sourceUrl": "https://www.yodobashi.com/product/100000001002972709/",
+      "originalUnit": "82.5g・5個入り",
+      "specification": "凍り豆腐・乾。粉末調味料なし。商品スペックの質量84gではなく名称の内容量82.5gを採用。",
+      "weightBasis": "edible",
+      "conversionNote": "240円÷82.5g×100。ポイント還元は控除しない。オープンプライス商品の店舗販売価格。",
+      "type": "estimated",
+      "region": "日本・オンライン掲載価格",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "079",
+      "amount": 130,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "下野豆富 あらた家 公開販売価格",
+      "sourceUrl": "https://arataya.com/item/other/arataya_namaokara/",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "あらた家 生おから200g",
+      "weightBasis": "edible",
+      "conversionNote": "生おからのメーカー直販価格。乾燥おから価格は使わない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "080",
+      "amount": 410.4,
+      "weight": 1000,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "キッコーマン メーカー希望小売価格",
+      "sourceUrl": "https://www.kikkoman.co.jp/products/K58/detail/K580500.html",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税抜380円/1000ml（税込参考410.4円）",
+      "specification": "おいしい無調整豆乳1000ml・税抜希望小売380円",
+      "weightBasis": "edible",
+      "conversionNote": "税抜380円×1.08＝税込参考410.4円。密度の公式値が未確認のため1ml≈1gと仮定し約1000gで概算。実測換算ではない。",
+      "taxIncluded": true,
+      "originalAmount": 380,
+      "originalTaxIncluded": false,
+      "conversionAssumption": {
+        "gramsPerMl": 1,
+        "taxMultiplier": 1.08
+      },
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "081",
+      "amount": 141,
+      "weight": 80,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/130058",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/80g",
+      "specification": "創健社 有機きな粉",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格を個別商品の参考値として換算。有機等の仕様差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "082",
+      "amount": 248,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "フジッコ 公式標準小売価格",
+      "sourceUrl": "https://www.fujicco.co.jp/products/detail/120.html",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "フジッコ ふっくらあずき水煮200g",
+      "weightBasis": "edible",
+      "conversionNote": "砂糖不使用だがデキストリン等を含む加工製品。無糖ゆで小豆の個別参考価格として推定扱い。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "083",
@@ -937,7 +1884,29 @@
       "sourceColumn": "H",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "084",
+      "amount": 495,
+      "weight": 140,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14571512941509/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/140g",
+      "specification": "カゴメ 高リコピンミニトマト140g",
+      "weightBasis": "edible",
+      "conversionNote": "へた取り済み商品のため可食部率を1とする。ブランド・品種差あり。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "085",
@@ -958,7 +1927,8 @@
       "sourceColumn": "D",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "086",
@@ -979,7 +1949,8 @@
       "sourceColumn": "J",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "087",
@@ -1000,7 +1971,8 @@
       "sourceColumn": "K",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "088",
@@ -1023,7 +1995,8 @@
       "sourceColumn": "AW",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "089",
@@ -1046,7 +2019,29 @@
       "sourceColumn": "AZ",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "090",
+      "amount": 542,
+      "weight": 150,
+      "edibleRate": 0.9,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Goodsdetail/01305226?mode=s",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/150g",
+      "specification": "肉厚ジューシーパプリカ150g・赤黄橙混合規格",
+      "weightBasis": "whole",
+      "conversionNote": "色指定不可の混合規格を赤パプリカの推定参考値に対応。成分表の標準可食部率90%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "091",
@@ -1069,7 +2064,8 @@
       "sourceColumn": "AX",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "092",
@@ -1092,7 +2088,8 @@
       "sourceColumn": "AV",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "093",
@@ -1113,7 +2110,29 @@
       "sourceColumn": "C",
       "weightBasis": "whole",
       "conversionNote": "成分表の標準廃棄率で可食部換算。店舗・製品によって変動。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "094",
+      "amount": 349,
+      "weight": 100,
+      "edibleRate": 0.95,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Goodsdetail/01132018",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "ニラ100g",
+      "weightBasis": "whole",
+      "conversionNote": "販売重量から成分表の標準可食部率95%で換算。非会員の掲載価格。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "095",
@@ -1136,7 +2155,8 @@
       "sourceColumn": "AO",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "096",
@@ -1159,7 +2179,53 @@
       "sourceColumn": "AQ",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "097",
+      "amount": 361,
+      "weight": 100,
+      "edibleRate": 0.85,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Goodsdetail/01306018",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "シャキねば・おくら100g",
+      "weightBasis": "whole",
+      "conversionNote": "商品詳細ページ掲載価格。成分表の標準可食部率85%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "098",
+      "amount": 247,
+      "weight": 400,
+      "edibleRate": 0.5,
+      "sourceKind": "retailer",
+      "source": "ベイシアネットスーパー 公開販売価格",
+      "sourceUrl": "https://netsuper.rakuten.co.jp/beisia/search/3000075/",
+      "region": "ベイシア公開見学ページ（店舗・配送地域限定、全国平均ではない）",
+      "originalUnit": "税込247円/400g",
+      "specification": "ベイシア 塩ゆでえだまめ400g",
+      "weightBasis": "whole",
+      "conversionNote": "さや付き塩ゆで品として成分表えだまめゆでの廃棄率50%を適用。塩ゆで・冷凍商品の個別店頭参考値であり一般ゆで枝豆の推定。配送料は含まない。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=06_06016_7"
+      ],
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "099",
@@ -1182,7 +2248,123 @@
       "sourceColumn": "AI",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "100",
+      "amount": 1250,
+      "weight": 1600,
+      "edibleRate": 0.5,
+      "sourceKind": "retailer",
+      "source": "産直アウル 京都山城 秋田農園 産直掲載価格",
+      "sourceUrl": "https://owl-food.com/categories/vegetables/broccoli/cauliflower",
+      "region": "京都府木津川市の生産者個別販売（全国平均ではない）",
+      "originalUnit": "税込1250円/2株1600g・送料別",
+      "specification": "訳あり 京都府産 美味しい山城のカリフラワー2株1600g（販売休止中）",
+      "weightBasis": "whole",
+      "conversionNote": "掲載商品は販売休止中で価格有効時点不明。茎葉を含む全体1600gと仮定し成分表廃棄率50%を適用した保守的推定。実際に整枝済みなら可食量を過小評価する可能性。送料別・訳あり産直の参考値。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06054_8"
+      ],
+      "availability": "販売休止中",
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "101",
+      "amount": 384,
+      "weight": 200,
+      "edibleRate": 0.85,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Goodsdetail/01217116",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "チンゲンサイ200g",
+      "weightBasis": "whole",
+      "conversionNote": "非会員掲載価格。成分表の標準可食部率85%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "102",
+      "amount": 950,
+      "weight": 1000,
+      "edibleRate": 0.96,
+      "sourceKind": "retailer",
+      "source": "産直アウル ポカラカファーム 生産者掲載価格",
+      "sourceUrl": "https://owl-food.com/products/2199",
+      "region": "長野県佐久市の生産者個別販売（全国平均ではない）",
+      "originalUnit": "税込950円/1キロ程度・送料別",
+      "specification": "有機ズッキーニ 大きなサイズ1キロ程度",
+      "weightBasis": "whole",
+      "conversionNote": "概量1キロを1000gとして換算。成分表ズッキーニ生の廃棄率4%を適用。個別有機産直品、送料・冷蔵便代除外の参考値。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06116_7"
+      ],
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "type": "estimated",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページ確認日。価格適用開始日や採価日ではない。",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "foodId": "103",
+      "amount": 410,
+      "weight": 285,
+      "edibleRate": 0.7,
+      "sourceKind": "retailer",
+      "source": "十勝スロウフード 公式オンラインショップ販売価格",
+      "sourceUrl": "https://www.gyutoro.com/SHOP/081310.html",
+      "region": "北海道十勝清水町の個別商品販売（全国平均ではない）",
+      "originalUnit": "税込410円/約285g1本・送料別",
+      "specification": "2025年収穫分 冷凍有機ゆでとうもろこし約285g、原材料とうもろこし・食塩",
+      "weightBasis": "whole",
+      "conversionNote": "穂軸付きゆで品の約285gから成分表ゆでスイートコーン廃棄率30%を引き可食率70%を適用。有機・塩ゆで・冷凍の特定商品の推定参考値。配送料除外。2025年収穫分、商品ページ記載賞味期限2027年2月上旬。",
+      "supportingUrls": [
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06176_7&MODE=0&TYPE=print&WEIGHT=100"
+      ],
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "104",
+      "amount": 591,
+      "weight": 100,
+      "edibleRate": 0.91,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "大地を守る会 公開販売価格",
+      "sourceUrl": "https://takuhai.daichi-m.co.jp/Goodsdetail/01127042",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "青森のにんにく100g",
+      "weightBasis": "whole",
+      "conversionNote": "取扱休止中の公開参考価格。非会員価格。標準可食部率91%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "105",
@@ -1205,7 +2387,8 @@
       "sourceColumn": "AS",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "106",
@@ -1228,7 +2411,29 @@
       "sourceColumn": "BB",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "107",
+      "amount": 193,
+      "weight": 100,
+      "edibleRate": 0.9,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14979754554158/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "雪国まいたけ「極」100g",
+      "weightBasis": "whole",
+      "conversionNote": "パック販売重量に成分表の標準可食部率90%を仮適用。いしづき除去済み商品では異なる。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "108",
@@ -1251,7 +2456,174 @@
       "sourceColumn": "BA",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "109",
+      "amount": 150,
+      "weight": 100,
+      "edibleRate": 0.94,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14979754556381/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "雪国えりんぎ100g",
+      "weightBasis": "whole",
+      "conversionNote": "パック販売重量に成分表の標準可食部率94%を仮適用。基部除去済み商品では異なる。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "110",
+      "amount": 139,
+      "weight": 80,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14580355510063/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/80g",
+      "specification": "有機 割野きのこ組合なめこ80g",
+      "weightBasis": "edible",
+      "conversionNote": "袋詰め市販なめこ。食品成分表備考の「柄の基部を除いた市販品は廃棄率0%」を適用。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "111",
+      "amount": 711,
+      "weight": 200,
+      "edibleRate": 0.95,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14922386100804/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "国内産マッシュルーム200g",
+      "weightBasis": "whole",
+      "conversionNote": "販売重量から成分表の標準可食部率95%で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "112",
+      "amount": 2808,
+      "weight": 2000,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "オーサワジャパン 公式公表価格",
+      "sourceUrl": "https://new.ohsawa-japan.co.jp/index.pl?actmode=ItemDetail&iid=626",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/2000g",
+      "specification": "オーサワの有機玄米（つや姫）国産2kg",
+      "weightBasis": "edible",
+      "conversionNote": "有機・特定品種の玄米の個別参考価格。炊飯前重量。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "113",
+      "amount": 448,
+      "weight": 800,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "石橋工業 メーカー希望小売価格",
+      "sourceUrl": "https://www.mugibijin.co.jp/goods/mugi/detail_kyushusan_oshimugi800.php",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/800g",
+      "specification": "石橋工業 九州産押麦800g",
+      "weightBasis": "edible",
+      "conversionNote": "乾燥押麦のメーカー希望小売価格。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "114",
+      "amount": 850,
+      "weight": 460,
+      "edibleRate": 1,
+      "sourceKind": "retailer",
+      "source": "全粒粉パン工房 ポッポのパン：全粒粉100%角食パン（メーカー直販価格）",
+      "sourceUrl": "https://popponopan.ocnk.net/product/94",
+      "originalUnit": "1個・約460g",
+      "specification": "国産小麦全粒粉100%、天然酵母、天日塩の角食パン。焼成により重量が前後する。",
+      "weightBasis": "edible",
+      "conversionNote": "850円÷約460g×100。460gはメーカー公称の概量で、実測・保証重量ではない。冷蔵/冷凍配送の送料は含めない。",
+      "type": "estimated",
+      "region": "日本・オンライン掲載価格",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "115",
+      "amount": 451,
+      "weight": 160,
+      "edibleRate": 1,
+      "sourceKind": "retailer",
+      "source": "Oisix：北海道産小麦・生クリームのこだわりバターロール（小売掲載価格）",
+      "sourceUrl": "https://www.oisix.com/ShouhinShousai.ss3-8759.htm",
+      "originalUnit": "40g×4個",
+      "specification": "焼成済み冷凍バターロール。中身のクリーム・マーガリンサンドなし。生地に生クリーム、バター、バニラビーンズ使用。一般的なロールパンとの配合差を含む参考値。",
+      "weightBasis": "edible",
+      "conversionNote": "直商品ページの税込451円を採用。検索抜粋の税込446円とは異なる。451円÷(40g×4)×100。送料は含めない。",
+      "type": "estimated",
+      "region": "日本・オンライン掲載価格",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "116",
+      "amount": 257.04,
+      "weight": 540,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/list/100525200/?brand=2",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/540g",
+      "specification": "信州そば3食540g",
+      "weightBasis": "edible",
+      "conversionNote": "ゆで・冷凍の麺のみの製品重量。そば粉割合・冷凍加工の仕様差は未補正。乾麺重量は流用しない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "117",
@@ -1274,7 +2646,29 @@
       "sourceColumn": "T",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "118",
+      "amount": 151,
+      "weight": 120,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "オイシックス 公開販売価格",
+      "sourceUrl": "https://www.oisix.com/ShouhinShousai.ss6-7412.htm",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/120g",
+      "specification": "三段もみ生中華麺120g",
+      "weightBasis": "edible",
+      "conversionNote": "生麺のみの製品重量。ゆで・蒸し・スープ付き麺の重量を使わない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "119",
@@ -1297,7 +2691,8 @@
       "sourceColumn": "S",
       "weightBasis": "edible",
       "conversionNote": "手延べそうめん300gの小売価格を一般の乾そうめんの参考値に対応。製法・銘柄の価格差は未補正。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "120",
@@ -1320,7 +2715,8 @@
       "sourceColumn": "AJ",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "121",
@@ -1343,7 +2739,8 @@
       "sourceColumn": "AL",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "122",
@@ -1366,7 +2763,8 @@
       "sourceColumn": "AR",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "123",
@@ -1389,7 +2787,29 @@
       "sourceColumn": "BM",
       "weightBasis": "edible",
       "conversionNote": "",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "124",
+      "amount": 235.44,
+      "weight": 150,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414090574/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/150g",
+      "specification": "国産小結しらたき150g（6個入）",
+      "weightBasis": "edible",
+      "conversionNote": "公式ページ関連商品の標準小売価格。糸こんにゃくの製品重量で換算。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "125",
@@ -1412,7 +2832,8 @@
       "sourceColumn": "BT",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "126",
@@ -1435,7 +2856,8 @@
       "sourceColumn": "BF",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "127",
@@ -1458,7 +2880,8 @@
       "sourceColumn": "BG",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "128",
@@ -1481,7 +2904,29 @@
       "sourceColumn": "BQ",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "129",
+      "amount": 538,
+      "weight": 125,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン グリーンビーンズ 公開販売価格",
+      "sourceUrl": "https://greenbeans.com/products/14549414352914/details",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/125g",
+      "specification": "アメリカ産ブルーベリー125g",
+      "weightBasis": "edible",
+      "conversionNote": "生果実の掲載価格。冷凍・ジャムは使わない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "130",
@@ -1504,7 +2949,8 @@
       "sourceColumn": "BV",
       "weightBasis": "edible",
       "conversionNote": "カットパインの販売重量のため丸ごとの廃棄率を適用しない",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "131",
@@ -1527,7 +2973,31 @@
       "sourceColumn": "BJ",
       "weightBasis": "whole",
       "conversionNote": "デラウェアの季節価格を皮なしぶどうの参考値に対応。成分表の標準廃棄率で換算。品種指定・最新調査月を確認。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "132",
+      "amount": 197,
+      "weight": 300,
+      "edibleRate": 0.7,
+      "sourceKind": "retailer",
+      "source": "おいしいなショップ：輸入グレープフルーツ〈ホワイト〉（小売掲載価格・概量換算）",
+      "sourceUrl": "https://www.oishiina-shop.com/SHOP/ku-ka-010.html",
+      "originalUnit": "1個・300～400g前後",
+      "specification": "輸入・白肉種。タイトル規格300～400gの下限300gを保守的仮定。自社詳細表に赤ピーマンの誤記があるが、同店楽天の商品番号ku-ka-010の名称と規格は白肉グレープフルーツ300～400gで一致。",
+      "weightBasis": "whole",
+      "conversionNote": "197円÷(下限仮定300g×公式可食率0.7)×100。下限は実測でなく範囲内の仮定、重量・仕入で変動。税込表記197円をそのまま採用（併記税抜179円から再計算しない）。自社詳細表の誤記に注意。",
+      "supportingSourceUrls": [
+        "https://item.rakuten.co.jp/oishiina/10000563/"
+      ],
+      "type": "estimated",
+      "region": "おいしいなショップ・オンライン販売（輸入品）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "133",
@@ -1550,7 +3020,111 @@
       "sourceColumn": "BU",
       "weightBasis": "whole",
       "conversionNote": "販売重量から成分表の標準廃棄率で可食部換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "134",
+      "amount": 998,
+      "weight": 500,
+      "edibleRate": 0.97,
+      "sourceKind": "retailer",
+      "source": "坂ノ途中：レモン500g（小売掲載価格）",
+      "sourceUrl": "https://www.on-the-slope.com/shop/products/337/?data-from=new-items&data-place=products_category",
+      "originalUnit": "500g・2～4個程度",
+      "specification": "広島県・香川県・愛媛県・和歌山県ほか。果皮を含む生果実。季節によりグリーンレモン。",
+      "weightBasis": "whole",
+      "conversionNote": "998円÷(500g×公式可食率0.97)×100。query付き商品ページの2026-12-02検索取得表示を採用。queryなし旧取得ページには税込950円表示もあるため掲載時点差あり。全国平均ではない。送料は含めない。",
+      "type": "estimated",
+      "region": "坂ノ途中オンライン販売（国産）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "135",
+      "amount": 259,
+      "weight": 112,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "フジッコ 公式標準小売価格",
+      "sourceUrl": "https://www.fujicco.co.jp/products/detail/121.html",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/112g",
+      "specification": "ふっくらひじき水煮120g（固形量112g）",
+      "weightBasis": "edible",
+      "conversionNote": "標準小売価格税込259円。液汁を除く固形量112gで換算。ステンレス釜ゆでの成分値に対し水煮商品の参考価格。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "136",
+      "amount": 950,
+      "weight": 30,
+      "edibleRate": 1,
+      "sourceKind": "standard_retail",
+      "source": "オーサワジャパン：オーサワ焼のり（三重県桑名産）（公式掲載価格）",
+      "sourceUrl": "https://new.ohsawa-japan.co.jp/?actmode=ItemDetail&iid=1312",
+      "originalUnit": "板のり10枚・30g",
+      "specification": "商品コード009393。三重県桑名産乾海苔。味付けなしの焼きのり。公式栄養成分表示に板のり10枚30gと明記。",
+      "weightBasis": "edible",
+      "conversionNote": "950円÷30g×100。枚数のみから一般的な重量を推測せず、この商品の公式表示30gを採用。",
+      "type": "estimated",
+      "region": "日本・オンライン掲載価格",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "retrievedDate": "2026-12-02",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "137",
+      "amount": 319.68,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "イオン北海道 ネットスーパー掲載価格",
+      "sourceUrl": "https://ec.aeon-hokkaido.jp/rakutaku/item/detail.aspx?ct=810&dv=10&gr=200&no=2752890000200&sc=4200&tcd=6356",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "沖縄県産もずく（解凍）200g",
+      "weightBasis": "edible",
+      "conversionNote": "店舗掲載の無味付けもずく。成分表の塩蔵・塩抜きに対し解凍品を代用。沖縄産商品の種類・加工状態の差は補正していない。送料別。 計量商品は200g前後40gの変動あり。表示単価は本体148円/100gで、税込159.84円/100g。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "138",
+      "amount": 330,
+      "weight": 100,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "retailer",
+      "source": "カネリョウ海藻 公式通販価格",
+      "sourceUrl": "https://kaneryo.okagesamanet.com/Form/Product/ProductDetail.aspx?advc=DM640&pid=0141",
+      "region": "掲載店舗・配送地域限定（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/100g",
+      "specification": "島原産たたきめかぶ100g・無味付け・冷凍",
+      "weightBasis": "edible",
+      "conversionNote": "公式通販の税込330円/100g。加熱殺菌処理済み・pH調整剤入りで、成分表の生めかぶと加工状態に差があるため近似参考値。送料別。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "139",
@@ -1573,7 +3147,176 @@
       "sourceColumn": "BT",
       "weightBasis": "edible",
       "conversionNote": "袋入りアーモンドの統計は塩・焙煎の指定がないため、いり・無塩への仮対応。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
+    },
+    {
+      "foodId": "140",
+      "amount": 753.84,
+      "weight": 200,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414358131/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "素焼きくるみ200g",
+      "weightBasis": "edible",
+      "conversionNote": "殻なし・ロースト品の重量。殻付きの廃棄率は適用しない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "141",
+      "amount": 354.24,
+      "weight": 102,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/list/100575350/?brand=1&direction=desc&sort=Products.release_datetime",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/102g",
+      "specification": "カシューナッツ 塩味102g",
+      "weightBasis": "edible",
+      "conversionNote": "食塩・油脂添加条件は個別製品と成分表で異なる可能性があるため推定参考値。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "142",
+      "amount": 321.84,
+      "weight": 200,
+      "edibleRate": 0.7,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/list/100575000/?brand=5&direction=desc&page=2&sort=Products.release_datetime",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/200g",
+      "specification": "オーガニック 香ばしく焼き上げたからつき落花生200g",
+      "weightBasis": "whole",
+      "conversionNote": "殻付き販売重量に成分表の標準可食部率70%を適用。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "143",
+      "amount": 183,
+      "weight": 80,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "加藤産業 メーカー希望小売価格",
+      "sourceUrl": "https://www.katosangyo.co.jp/product/detail/302/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/80g",
+      "specification": "カンピー いりごま（白）チャック付",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格を個別商品の参考値として換算。有機等の仕様差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "144",
+      "amount": 1361,
+      "weight": 80,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://www.sokensha.co.jp/products/product_detail/080920",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/80g",
+      "specification": "創健社 有機栽培カカオ豆100％使用 ココア",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格を個別商品の参考値として換算。有機等の仕様差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "145",
+      "amount": 753.84,
+      "weight": 500,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "standard_retail",
+      "source": "トップバリュ 公式標準小売価格",
+      "sourceUrl": "https://www.topvalu.net/items/detail/4549414276619/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/500g",
+      "specification": "純粋アカシアはちみつ500g",
+      "weightBasis": "edible",
+      "conversionNote": "商品詳細ページの掲載価格を優先。カテゴリ一覧に別規格価格が混在するためJANを固定。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "146",
+      "amount": 1177,
+      "weight": 228,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "加藤産業 メーカー希望小売価格",
+      "sourceUrl": "https://www.katosangyo.co.jp/product/detail/369/",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/228g",
+      "specification": "カンピー エキストラバージンオリーブオイル228g",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格は税抜1090円・税込1177円。実売価格・全国平均ではない。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
+    },
+    {
+      "foodId": "147",
+      "amount": 638,
+      "weight": 150,
+      "edibleRate": 1,
+      "type": "estimated",
+      "sourceKind": "msrp",
+      "source": "創健社 メーカー希望小売価格",
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/100099",
+      "region": "メーカー公表価格（全国平均ではない）",
+      "date": "2026-12-02",
+      "periodLabel": "2026-12-02 掲載価格確認",
+      "dateMeaning": "公開ページの確認日。価格適用開始日・採価日を表さない。",
+      "retrievedDate": "2026-12-02",
+      "originalUnit": "税込円/150g",
+      "specification": "創健社 一番しぼりのごま油",
+      "weightBasis": "edible",
+      "conversionNote": "メーカー希望小売価格を個別商品の参考値として換算。有機等の仕様差は未補正。",
+      "taxIncluded": true,
+      "sourceFile": "expanded-retail-20261202.json"
     },
     {
       "foodId": "148",
@@ -1596,7 +3339,8 @@
       "sourceColumn": "BY",
       "weightBasis": "edible",
       "conversionNote": "米みその価格を淡色辛みその参考値へ対応（色の指定なし）",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "149",
@@ -1619,7 +3363,8 @@
       "sourceColumn": "BX",
       "weightBasis": "edible",
       "conversionNote": "450mLを成分表備考の100mL=118.1gで換算",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     },
     {
       "foodId": "150",
@@ -1642,7 +3387,8 @@
       "sourceColumn": "AK",
       "weightBasis": "edible",
       "conversionNote": "かつおかれぶし削りぶしの小売価格を一般のかつお節の参考値に対応。加工規格の差は未補正。",
-      "taxIncluded": true
+      "taxIncluded": true,
+      "sourceKind": "public_statistics"
     }
   ]
 }

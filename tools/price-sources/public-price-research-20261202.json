@@ -1,0 +1,944 @@
+{
+  "reviewedDate": "2026-12-02",
+  "scope": "前回未取得77食材について、自治体調査・消費生活モニター・産品資料・POS指数・卸売調査・過去統計へ検索範囲を拡張。各食材の公的資料が存在しないと断定するものではない。",
+  "pricedBefore": 73,
+  "pricedAfter": 73,
+  "newAdoptedPrices": 0,
+  "missingBefore": 77,
+  "missingAfter": 77,
+  "pricesSha256": "3cc68fb7d0c5ff7fc01863d628c8dfc9827a416ad2a0165c4d000770092ec9f3",
+  "sources": [
+    {
+      "id": "sapporo-retail",
+      "publisher": "札幌市",
+      "title": "生活関連商品小売価格調査・2026年11月",
+      "url": "https://www.city.sapporo.jp/documents/161904/20261112_seikatsu.pdf",
+      "landingUrl": "https://www.city.sapporo.jp/s378/161904.html",
+      "kind": "retail_survey",
+      "period": "2026年11月",
+      "result": "市内30店舗の通常販売価格・税込。新規候補のラーメンは3食入り1袋133円だがg重量が不明。既登録の野菜・肉等は今回置き換えない。"
+    },
+    {
+      "id": "obihiro-retail",
+      "publisher": "帯広市",
+      "title": "令和8年度小売価格調査結果・11月10日現在",
+      "url": "https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/002/422/r8kourikakaku11-2.xlsx",
+      "landingUrl": "https://www.city.obihiro.hokkaido.jp/kurashi/shohi/kouri/1002422.html",
+      "kind": "retail_survey",
+      "period": "2026年11月10日",
+      "result": "Excelの11月シートを確認。豆腐は木綿400g・161.6円で、絹ごしへ転用できない。牛肉は国産もも／輸入ステーキ用で、掲載の輸入牛もも赤肉とは条件が異なる。"
+    },
+    {
+      "id": "saitama-yearbook",
+      "publisher": "さいたま市",
+      "title": "さいたま市統計書令和7年版・10-3主要品目の小売物価",
+      "url": "https://www.city.saitama.lg.jp/006/013/001/005/p129912_d/fil/10.xlsx",
+      "landingUrl": "https://www.city.saitama.lg.jp/006/013/001/005/p129912.html",
+      "kind": "retail_survey_reprint",
+      "period": "2024年",
+      "result": "10-3シートの全銘柄を確認。掲載年は2025年版だが価格の対象年は2024年。検索結果に出た旧版の絹ごし豆腐と混同しない。"
+    },
+    {
+      "id": "fukui-retail",
+      "publisher": "福井県",
+      "title": "生活関連物資価格調査結果表・令和8年9月",
+      "url": "https://www.pref.fukui.lg.jp/doc/kenan/kakakucyousa/kakaku08-09.html",
+      "kind": "retail_survey_reprint",
+      "period": "2026年9月",
+      "result": "小売物価統計の再掲を含む。チーズはとろけるプロセスチーズ、トマトはミニトマトを除く。同じ基礎資料を別の新規調査と数えない。"
+    },
+    {
+      "id": "hokkaido-monitor",
+      "publisher": "北海道",
+      "title": "消費生活モニター価格動向調査・令和8年9月",
+      "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/2/1/9/6/2/_/03_kakaku0809.pdf",
+      "landingUrl": "https://www.pref.hokkaido.lg.jp/ks/ask/indexbukka.html",
+      "kind": "retail_survey",
+      "period": "2026年9月",
+      "result": "豆腐300～400g程度等は重量が範囲指定。既存品との規格差を残したまま100g価格に換算しない。"
+    },
+    {
+      "id": "saitama-necessities",
+      "publisher": "埼玉県",
+      "title": "生活必需物資価格調査結果一覧表",
+      "url": "https://www.pref.saitama.lg.jp/documents/216215/02ichiranhyou202603.pdf",
+      "kind": "retail_survey",
+      "period": "2026年3月まで",
+      "result": "食品は平均通常価格（税抜）。豆腐は1丁、葉物は1束など、単位重量と種類の確認が必要。税抜を税込と誤登録しない。"
+    },
+    {
+      "id": "caa-pos",
+      "publisher": "消費者庁",
+      "title": "生活関連物資の価格動向",
+      "url": "https://www.caa.go.jp/policies/policy/consumer_partnerships/price_measures/trends/trends_survey_001",
+      "kind": "price_index",
+      "period": "2026年11月10日更新",
+      "result": "POSデータによる26品目の価格指数。100g当たりの小売価格ではなく、豆腐・豆腐製品等は混合区分。指数から任意の円価格を逆算しない。"
+    },
+    {
+      "id": "maff-wholesale",
+      "publisher": "農林水産省",
+      "title": "生鮮食料品流通情報調査の概要",
+      "url": "https://www.maff.go.jp/j/tokei/kouhyou/seisen/gaiyou/index.html",
+      "kind": "wholesale",
+      "period": null,
+      "result": "こまつな・ミニトマト・にら・チンゲンサイ・まいたけ・なめこ・にんにく等、および鶏きも・すなぎも・手羽もとの卸売統計は存在する。小売の比較値へ転用しない。"
+    },
+    {
+      "id": "saitama-komatsuna",
+      "publisher": "埼玉県",
+      "title": "埼玉農産物・商談シート こまつな",
+      "url": "https://www.pref.saitama.lg.jp/documents/280222/komatsuna.pdf",
+      "kind": "manufacturer_suggested_retail",
+      "period": null,
+      "result": "200g/袋・税込希望小売108～162円。価格幅があり、採価日・調査平均なし。"
+    },
+    {
+      "id": "akita-maitake",
+      "publisher": "秋田県の県産品情報サイト",
+      "title": "白神まいたけ",
+      "url": "https://shoku-web.pref.akita.lg.jp/search/53",
+      "kind": "manufacturer_suggested_retail",
+      "period": null,
+      "result": "100g・希望小売220円（税込）。高付加価値の特定商品で、価格時点・店頭実売調査なし。"
+    },
+    {
+      "id": "sorachi-oatmeal",
+      "publisher": "北海道空知総合振興局",
+      "title": "由仁町の産品資料・日食プレミアムピュアオートミール",
+      "url": "https://www.sorachi.pref.hokkaido.lg.jp/fs/1/3/1/0/8/1/6/6/_/14%20%E7%94%B1%E4%BB%81%E7%94%BA.pdf",
+      "kind": "manufacturer_suggested_retail",
+      "period": null,
+      "result": "340g・378円（希望小売価格）。本文で税込・税抜と価格基準日を確認できず、現在の店頭価格として登録しない。"
+    },
+    {
+      "id": "tokyo-honey",
+      "publisher": "東京都地域特産品認証食品",
+      "title": "東京多摩のはちみつ",
+      "url": "https://www.e-mark-iishina.metro.tokyo.lg.jp/foods/detail/id=191",
+      "kind": "manufacturer_suggested_retail",
+      "period": "ページ情報時点2025年2月14日（採価日ではない）",
+      "result": "220g・税込希望小売2,203円。国産ブランド商品の希望価格であり全国小売平均ではない。"
+    },
+    {
+      "id": "hiroshima-lemon",
+      "publisher": "広島市",
+      "title": "広島レモン「赤秀」",
+      "url": "https://www.city.hiroshima.lg.jp/hiroshima-brand/tokusan/1026502/1026503/1014673.html",
+      "kind": "product_retail_range",
+      "period": "ページ更新2025年8月27日（採価日ではない）",
+      "result": "1個80～140g・86～270円（税込）。重量と価格の個別対応がないため、範囲の中点を100g価格として登録しない。"
+    },
+    {
+      "id": "kashima-atsuage",
+      "publisher": "鹿島市",
+      "title": "まぼろしの厚揚",
+      "url": "https://www.city.saga-kashima.lg.jp/main/24439.html",
+      "kind": "manufacturer_suggested_retail",
+      "period": "2024年2月現在",
+      "result": "希望小売450円・4個入り、2024年2月現在。g重量・税区分をそろえられず100g価格へ換算しない。"
+    },
+    {
+      "id": "oita-hijiki",
+      "publisher": "大分県",
+      "title": "ヒジキの資源保護と有効利用",
+      "url": "https://www.pref.oita.jp/uploaded/attachment/2099134.pdf",
+      "kind": "historical_retail_survey",
+      "period": "2016年3月",
+      "result": "市販ヒジキの小売価格を掲載。ただし乾燥商品を含む約10年前の調査で、掲載食材のゆでひじきに転用できない。"
+    },
+    {
+      "id": "estat-grapefruit",
+      "publisher": "総務省・e-Stat",
+      "title": "小売物価統計調査 品目一覧",
+      "url": "https://www.e-stat.go.jp/stat-search/database?layout=dataset&lid=000001060282&statdisp_id=0003421913",
+      "kind": "historical_retail_survey",
+      "period": "グレープフルーツは2021年12月調査終了",
+      "result": "公的な小売価格の過去データは存在する。2026年価格として採用しない。"
+    }
+  ],
+  "candidates": [
+    {
+      "foodId": "025",
+      "name": "小松菜",
+      "sourceId": "saitama-komatsuna",
+      "amountRange": [
+        108,
+        162
+      ],
+      "weight": 200,
+      "taxIncluded": true,
+      "reason": "希望小売価格の範囲。採価日・代表値なし。"
+    },
+    {
+      "foodId": "107",
+      "name": "まいたけ",
+      "sourceId": "akita-maitake",
+      "amount": 220,
+      "weight": 100,
+      "taxIncluded": true,
+      "reason": "特定ブランドの希望小売価格。採価日・通常実売平均なし。"
+    },
+    {
+      "foodId": "017",
+      "name": "オートミール",
+      "sourceId": "sorachi-oatmeal",
+      "amount": 378,
+      "weight": 340,
+      "taxIncluded": null,
+      "reason": "希望小売価格。税区分・価格基準日未確認。"
+    },
+    {
+      "foodId": "145",
+      "name": "はちみつ",
+      "sourceId": "tokyo-honey",
+      "amount": 2203,
+      "weight": 220,
+      "taxIncluded": true,
+      "reason": "特定ブランドの希望小売価格。店頭平均と区別が必要。"
+    },
+    {
+      "foodId": "134",
+      "name": "レモン",
+      "sourceId": "hiroshima-lemon",
+      "amountRange": [
+        86,
+        270
+      ],
+      "weightRange": [
+        80,
+        140
+      ],
+      "taxIncluded": true,
+      "reason": "価格範囲と重量範囲が個別対応せず、平均・採価日なし。"
+    },
+    {
+      "foodId": "076",
+      "name": "厚揚げ",
+      "sourceId": "kashima-atsuage",
+      "amount": 450,
+      "weight": null,
+      "taxIncluded": null,
+      "reason": "希望小売価格。重量・税区分・価格時点未確認。",
+      "originalUnit": "4個入り"
+    },
+    {
+      "foodId": "118",
+      "name": "中華麺",
+      "sourceId": "sapporo-retail",
+      "amount": 133,
+      "weight": null,
+      "taxIncluded": true,
+      "originalUnit": "3食・スープなし 1袋",
+      "reason": "小売調査はあるがg重量が不明。3食の重量を仮定しない。"
+    },
+    {
+      "foodId": "132",
+      "name": "グレープフルーツ",
+      "sourceId": "estat-grapefruit",
+      "amount": null,
+      "weight": null,
+      "taxIncluded": null,
+      "reason": "公的な過去データはあるが2021年12月に調査終了。"
+    },
+    {
+      "foodId": "135",
+      "name": "ひじき",
+      "sourceId": "oita-hijiki",
+      "amount": null,
+      "weight": null,
+      "taxIncluded": null,
+      "reason": "2016年の小売調査。乾燥とゆでの重量基準が異なる。"
+    }
+  ],
+  "foods": [
+    {
+      "foodId": "001",
+      "name": "鶏むね肉（皮なし）",
+      "previousReason": "鶏の皮なしは皮あり購入後の歩留まりを確認できないため、皮指定のない価格を転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "032",
+      "name": "鶏もも肉（皮なし）",
+      "previousReason": "鶏の皮なしは皮あり購入後の歩留まりを確認できないため、皮指定のない価格を転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "033",
+      "name": "鶏ひき肉",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "034",
+      "name": "鶏手羽元",
+      "previousReason": "ALICは手羽類の合算で、手羽元単独ではなく骨付き重量も異なるため未採用。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "035",
+      "name": "鶏レバー",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "036",
+      "name": "砂肝",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "037",
+      "name": "豚ヒレ肉",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "040",
+      "name": "豚肩ロース肉",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "041",
+      "name": "豚ひき肉",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "043",
+      "name": "牛ひき肉",
+      "previousReason": "今回確認した公的な小売価格表に、この部位・ひき肉の独立した価格なし。豚の「かた」は「肩ロース」と区別。卸売価格は混在させない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "046",
+      "name": "サバ水煮缶",
+      "previousReason": "確認した缶詰の統計銘柄はツナ油漬け。魚種・水煮・みそ煮の状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "047",
+      "name": "サバ味噌煮缶",
+      "previousReason": "確認した缶詰の統計銘柄はツナ油漬け。魚種・水煮・みそ煮の状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "048",
+      "name": "シロサケ",
+      "previousReason": "生さけの統計はトラウト／アトランティック等。塩さけはギンザケだが調理状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "049",
+      "name": "ギンザケ",
+      "previousReason": "生さけの統計はトラウト／アトランティック等。塩さけはギンザケだが調理状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "050",
+      "name": "イワシ水煮缶",
+      "previousReason": "確認した缶詰の統計銘柄はツナ油漬け。魚種・水煮・みそ煮の状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "054",
+      "name": "カツオ",
+      "previousReason": "統計はかつおのたたき。掲載食材の春獲り・生と異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "055",
+      "name": "マダラ",
+      "previousReason": "今回確認した小売価格表に対応する魚種・生の規格なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "057",
+      "name": "カレイ",
+      "previousReason": "今回確認した小売価格表に対応する魚種・生の規格なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "058",
+      "name": "ホッケ",
+      "previousReason": "今回確認した小売価格表に対応する魚種・生の規格なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "014",
+      "name": "ツナ水煮缶",
+      "previousReason": "確認した缶詰の統計銘柄はツナ油漬け。魚種・水煮・みそ煮の状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "061",
+      "name": "ブラックタイガー",
+      "previousReason": "えびの統計は輸入・冷凍・無頭で、ブラックタイガーの魚種と可食部重量が確定しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "064",
+      "name": "ホタテ",
+      "previousReason": "統計はゆで／蒸しのむき身で、掲載食材は生の貝柱。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "006",
+      "name": "鶏卵（全卵）",
+      "previousReason": "10個入りの価格はあるが卵重が範囲指定で実重量が不明。重量を仮定しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "067",
+      "name": "卵白",
+      "previousReason": "全卵から卵白・卵黄への重量配分と単独小売価格を確認できない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "068",
+      "name": "卵黄",
+      "previousReason": "全卵から卵白・卵黄への重量配分と単独小売価格を確認できない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "069",
+      "name": "低脂肪牛乳",
+      "previousReason": "通常の牛乳・ヨーグルトや別種チーズを、低脂肪・異なるチーズ種へ転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "070",
+      "name": "低脂肪ヨーグルト（無糖）",
+      "previousReason": "通常の牛乳・ヨーグルトや別種チーズを、低脂肪・異なるチーズ種へ転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "072",
+      "name": "カッテージチーズ",
+      "previousReason": "通常の牛乳・ヨーグルトや別種チーズを、低脂肪・異なるチーズ種へ転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "073",
+      "name": "モッツァレラチーズ",
+      "previousReason": "通常の牛乳・ヨーグルトや別種チーズを、低脂肪・異なるチーズ種へ転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "009",
+      "name": "絹ごし豆腐",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "074",
+      "name": "ひきわり納豆",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "075",
+      "name": "大豆（水煮）",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "076",
+      "name": "厚揚げ",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "kashima-atsuage"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "078",
+      "name": "高野豆腐",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "079",
+      "name": "おから",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "080",
+      "name": "無調整豆乳",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "081",
+      "name": "きな粉",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "082",
+      "name": "あずき（ゆで）",
+      "previousReason": "木綿豆腐・丸大豆納豆・調製豆乳等の銘柄と、掲載食材の種類または加工状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "084",
+      "name": "ミニトマト",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "025",
+      "name": "小松菜",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "saitama-komatsuna",
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "090",
+      "name": "赤パプリカ",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "094",
+      "name": "ニラ",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "097",
+      "name": "オクラ",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "098",
+      "name": "枝豆",
+      "previousReason": "生の販売価格をゆで状態へ換算する歩留まりが不明。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "100",
+      "name": "カリフラワー",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "101",
+      "name": "チンゲンサイ",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "102",
+      "name": "ズッキーニ",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "103",
+      "name": "スイートコーン",
+      "previousReason": "生の販売価格をゆで状態へ換算する歩留まりが不明。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "104",
+      "name": "にんにく",
+      "previousReason": "今回確認した小売価格表に独立した同一野菜・品種の銘柄なし。一般トマト・緑ピーマン等は転用しない。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "107",
+      "name": "まいたけ",
+      "previousReason": "今回確認した小売価格表に独立した同一きのこの銘柄なし。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "akita-maitake",
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "109",
+      "name": "エリンギ",
+      "previousReason": "今回確認した小売価格表に独立した同一きのこの銘柄なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "110",
+      "name": "なめこ",
+      "previousReason": "今回確認した小売価格表に独立した同一きのこの銘柄なし。",
+      "reviewResult": "卸売資料あり・小売へ未採用",
+      "sourceIds": [
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "111",
+      "name": "マッシュルーム",
+      "previousReason": "今回確認した小売価格表に独立した同一きのこの銘柄なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "112",
+      "name": "玄米",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "017",
+      "name": "オートミール",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "sorachi-oatmeal"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "113",
+      "name": "押し麦",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "114",
+      "name": "全粒粉パン",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "115",
+      "name": "ロールパン",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "116",
+      "name": "そば",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "118",
+      "name": "中華麺",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "sapporo-retail"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "124",
+      "name": "しらたき",
+      "previousReason": "米・グラノーラ・食パン・蒸し焼きそば・板こんにゃく等と、掲載食材の種類または状態が異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "129",
+      "name": "ブルーベリー",
+      "previousReason": "今回確認した小売価格表に対応する果実の銘柄なし。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "132",
+      "name": "グレープフルーツ",
+      "previousReason": "今回確認した小売価格表に対応する果実の銘柄なし。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "estat-grapefruit",
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "134",
+      "name": "レモン",
+      "previousReason": "今回確認した小売価格表に対応する果実の銘柄なし。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "hiroshima-lemon",
+        "maff-wholesale"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "030",
+      "name": "わかめ",
+      "previousReason": "乾燥・塩蔵・水戻し・ゆで状態が異なり、戻し倍率・歩留まりが不明。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "135",
+      "name": "ひじき",
+      "previousReason": "乾燥・塩蔵・水戻し・ゆで状態が異なり、戻し倍率・歩留まりが不明。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "oita-hijiki"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "136",
+      "name": "焼きのり",
+      "previousReason": "焼きのり10枚の価格はあるが重量指定なし。枚数からgを仮定しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "137",
+      "name": "もずく",
+      "previousReason": "乾燥・塩蔵・水戻し・ゆで状態が異なり、戻し倍率・歩留まりが不明。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "138",
+      "name": "めかぶ",
+      "previousReason": "乾燥・塩蔵・水戻し・ゆで状態が異なり、戻し倍率・歩留まりが不明。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "140",
+      "name": "くるみ",
+      "previousReason": "くるみ・カシューナッツ・ごまの同一銘柄なし。落花生統計はバターピーナッツでいり落花生と異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "141",
+      "name": "カシューナッツ",
+      "previousReason": "くるみ・カシューナッツ・ごまの同一銘柄なし。落花生統計はバターピーナッツでいり落花生と異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "142",
+      "name": "落花生",
+      "previousReason": "くるみ・カシューナッツ・ごまの同一銘柄なし。落花生統計はバターピーナッツでいり落花生と異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "143",
+      "name": "ごま",
+      "previousReason": "くるみ・カシューナッツ・ごまの同一銘柄なし。落花生統計はバターピーナッツでいり落花生と異なる。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "144",
+      "name": "純ココア",
+      "previousReason": "今回確認した小売価格表に同一食品の銘柄なし。加糖ココア・キャノーラ油等は転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "145",
+      "name": "はちみつ",
+      "previousReason": "今回確認した小売価格表に同一食品の銘柄なし。加糖ココア・キャノーラ油等は転用しない。",
+      "reviewResult": "候補資料あり・自動採用の条件未達",
+      "sourceIds": [
+        "tokyo-honey"
+      ],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "146",
+      "name": "オリーブオイル",
+      "previousReason": "今回確認した小売価格表に同一食品の銘柄なし。加糖ココア・キャノーラ油等は転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    },
+    {
+      "foodId": "147",
+      "name": "ごま油",
+      "previousReason": "今回確認した小売価格表に同一食品の銘柄なし。加糖ココア・キャノーラ油等は転用しない。",
+      "reviewResult": "追加資料の確認範囲では同一規格の換算可能な小売価格を確定できず",
+      "sourceIds": [],
+      "decision": "価格未取得を維持"
+    }
+  ],
+  "savedFiles": [
+    {
+      "file": "research-20261202/obihiro-202611-rows.json",
+      "sha256": "890d9806008b52619f597bb29a9b965c1848fda9c2823a5a4f9d5958419cee6f"
+    },
+    {
+      "file": "research-20261202/obihiro-202611.xlsx",
+      "sha256": "94bc5e68e95bc30e10deece57d40511313e1982bb1d017375a34e6f62ee2293b"
+    },
+    {
+      "file": "research-20261202/saitama-2025-rows.json",
+      "sha256": "02705f7726cc01ae13225565b11c2d7388e4f9acc18a030f18744536c99acb0b"
+    },
+    {
+      "file": "research-20261202/saitama-2025.xlsx",
+      "sha256": "ac0a4e08d557fe0670fa3255e10a7451e82520826f758be87ce5b314d48e6ce6"
+    },
+    {
+      "file": "research-20261202/saitama-komatsuna.pdf",
+      "sha256": "536fd0c4863dfb26d996f448e289f409e2e5106e8bcecdf7b0ef1c489c6dffc9"
+    },
+    {
+      "file": "research-20261202/sapporo-202611.pdf",
+      "sha256": "07381805ab1e3849bf29862b2a2d758a763082ef97e7ac70c21d7246fe4c177f"
+    },
+    {
+      "file": "research-20261202/sorachi-yuni.pdf",
+      "sha256": "0199e31e95d0df9c2b57d2a5c23b9e9a18533e24fdbae94ce7dfd51933791be8"
+    }
+  ]
+}

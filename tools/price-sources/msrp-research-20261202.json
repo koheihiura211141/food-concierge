@@ -1,0 +1,132 @@
+{
+  "reviewedDate": "2026-12-02",
+  "scope": "未取得食品についてメーカー公式の希望小売価格を追加調査。全77食品の網羅的調査ではない。",
+  "sourceKind": "manufacturer_suggested_retail_price",
+  "publicStatistic": false,
+  "appliedToApp": false,
+  "notes": [
+    "店頭実売価格・全国平均小売価格とは異なる。",
+    "価格の適用開始日は各商品ページで確認できず、effectiveDateをnullとして確認日と区別する。",
+    "有機・ブランド商品は一般食材の市場価格を代表しない。"
+  ],
+  "candidates": [
+    {
+      "foodId": "080",
+      "foodName": "無調整豆乳",
+      "productName": "キッコーマン おいしい無調整豆乳",
+      "netQuantity": 1000,
+      "netUnit": "ml",
+      "price": 380,
+      "currency": "JPY",
+      "taxIncluded": false,
+      "sourceUrl": "https://www.kikkoman.co.jp/products/K58/detail/K580500.html",
+      "effectiveDate": null,
+      "matchingNotes": "容量からgへの換算はしない。500mlは215円、200mlは125円（いずれも税抜）。"
+    },
+    {
+      "foodId": "143",
+      "foodName": "ごま",
+      "productName": "カンピー いりごま（白）チャック付",
+      "netQuantity": 80,
+      "netUnit": "g",
+      "price": 183,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://www.katosangyo.co.jp/product/detail/302/",
+      "effectiveDate": null,
+      "matchingNotes": "税抜170円。税込価格はメーカー表記をそのまま記録。"
+    },
+    {
+      "foodId": "081",
+      "foodName": "きな粉",
+      "productName": "創健社 有機きな粉",
+      "netQuantity": 80,
+      "netUnit": "g",
+      "price": 141,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/130058",
+      "effectiveDate": null,
+      "matchingNotes": "有機商品の個別価格。商品重量86gではなく内容量80g。"
+    },
+    {
+      "foodId": "144",
+      "foodName": "純ココア",
+      "productName": "創健社 有機栽培カカオ豆100％使用 ココア",
+      "netQuantity": 80,
+      "netUnit": "g",
+      "price": 1361,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://www.sokensha.co.jp/products/product_detail/080920",
+      "effectiveDate": null,
+      "matchingNotes": "有機・カカオ100％。商品重量122gではなく内容量80g。"
+    },
+    {
+      "foodId": "147",
+      "foodName": "ごま油",
+      "productName": "創健社 一番しぼりのごま油",
+      "netQuantity": 150,
+      "netUnit": "g",
+      "price": 638,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/100099",
+      "effectiveDate": null,
+      "matchingNotes": "純正ごま油。容器込み商品重量354gは使用しない。"
+    },
+    {
+      "foodId": "146",
+      "foodName": "オリーブオイル",
+      "productName": "シマムラ オリーブオイル",
+      "netQuantity": 275,
+      "netUnit": "g",
+      "price": 1836,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://shimamura1842.jp/item/cooking_olive/",
+      "effectiveDate": null,
+      "matchingNotes": "精製油とエキストラバージンのブレンド。457g2484円、1000g4212円も掲載。"
+    },
+    {
+      "foodId": "046",
+      "foodName": "サバ水煮缶",
+      "productName": "創健社 さば水煮",
+      "netQuantity": 190,
+      "netUnit": "g",
+      "price": 454,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/121407",
+      "effectiveDate": null,
+      "matchingNotes": "固形量140g。缶汁を含めるか食品の価格基準を確認してから換算する。"
+    },
+    {
+      "foodId": "047",
+      "foodName": "サバ味噌煮缶",
+      "productName": "創健社 さば味噌煮",
+      "netQuantity": 190,
+      "netUnit": "g",
+      "price": 443,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "sourceUrl": "https://sokensha.co.jp/products/product_detail/122253",
+      "effectiveDate": null,
+      "matchingNotes": "固形量140g。缶汁・調味液を含む価格と魚固形分価格を区別する。"
+    }
+  ],
+  "otherFindings": [
+    {
+      "foodId": "017",
+      "productName": "パストデコ オートミール150g",
+      "result": "オープンプライスのため希望小売価格の数値なし",
+      "sourceUrl": "https://www.tomato-corporation.co.jp/product.php?n=160"
+    },
+    {
+      "foodId": "072",
+      "result": "雪印メグミルクの2023年価格改定資料は見つかったが、現在価格としては採用しない。検索結果の更新日と資料本体の日付を区別。",
+      "sourceUrl": "https://www.meg-snow.com/files_publish/contents/17117/766b871e81322fe56ea50de6a7d4a0cc-2.pdf"
+    }
+  ],
+  "pricesSha256": "3cc68fb7d0c5ff7fc01863d628c8dfc9827a416ad2a0165c4d000770092ec9f3"
+}
