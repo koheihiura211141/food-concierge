@@ -17,7 +17,8 @@
 /* 上半身の画像も全体を収め、顔の見た目の大きさを全身画像に合わせる。 */
 .purpose-image[src$="purpose-saving.png"]{height:160px}
 .purpose-image[src$="purpose-fiber.png"]{height:154px}
-.purpose-image[src$="purpose-nutrition.png"]{height:144px}
+.purpose[href$="goal=nutrition"]{grid-template-columns:minmax(0,1fr) 164px;gap:12px}
+.purpose-image[src$="purpose-nutrition.png"]{width:100%;height:151.2px;object-position:right bottom}
 .purpose-copy{grid-column:1;grid-row:1;position:relative}
 .purpose-copy h3{color:#263024;font-weight:800;margin-bottom:6px;text-wrap:balance}
 .purpose-copy p{color:#596151;text-wrap:pretty}
@@ -27,4 +28,6 @@
 @media(min-width:768px) and (max-width:1023px){.purpose{grid-template-columns:minmax(0,1fr) 88px;gap:10px}.purpose-visual{height:144px}.purpose-image{height:132px}.purpose-badge{width:32px;height:32px;margin-bottom:8px}.purpose-badge svg{width:21px;height:21px}}
 @media(max-width:1023px){.purpose-visual{width:calc(100% + 12px);margin-right:-12px;margin-bottom:-12px}}
 @media(max-width:359px){.purpose{grid-template-columns:minmax(0,1fr) 112px;gap:12px}}
-@media(min-width:768px) and (max-width:1023px){.purpose-image[src$="purpose-saving.png"]{height:124px}.purpose-image[src$="purpose-fiber.png"]{height:118px}.purpose-image[src$="purpose-nutrition.png"]{height:110px}}
+@media(max-width:767px){.purpose-image[src$="purpose-nutrition.png"]{height:143.85px}}
+@media(min-width:768px) and (max-width:1023px){.purpose-image[src$="purpose-saving.png"]{height:124px}.purpose-image[src$="purpose-fiber.png"]{height:118px}.purpose[href$="goal=nutrition"]{grid-template-columns:minmax(0,1fr) 100px;gap:10px}.purpose-image[src$="purpose-nutrition.png"]{height:102.9px}}
+@media(max-width:359px){.purpose[href$="goal=nutrition"]{grid-template-columns:minmax(0,1fr) 136px}.purpose-image[src$="purpose-nutrition.png"]{height:128.1px}}
