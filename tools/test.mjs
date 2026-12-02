@@ -1,0 +1,81 @@
+import assert from 'node:assert/strict';
+import {readFile,readdir,stat} from 'node:fs/promises';
+import path from 'node:path';
+import vm from 'node:vm';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
+import * as food from '../assets/js/food-service.js';
+import * as validation from '../assets/js/validation.js';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+export async function runTests(baseURL){const results=[];const test=(name,fn)=>{fn();results.push(name)};const raw=JSON.parse(await readFile(path.join(root,'assets/data/foods.json'),'utf8'));const foods=food.withPrices(raw.map((f,i)=>({...f,referencePrice:40+i,priceType:'estimated',priceSource:'テスト専用の固定価格'})));const officialFoods=food.withPrices(raw);
+ test('100円・20g → 20g/100円',()=>assert.equal(food.nutrientPer100(20,100),20));
+ test('50円・20g → 40g/100円',()=>assert.equal(food.nutrientPer100(20,50),40));
+ test('100円・20g → タンパク質10gは50円',()=>assert.equal(food.proteinCost(100,20),50));
+ test('300円・500g → 60円/100g',()=>assert.equal(food.unitPrice(300,500),60));
+ for(const n of [0,-1,NaN,Infinity,null,undefined,'100'])test('無効価格 '+String(n),()=>assert.equal(food.nutrientPer100(20,n),null));
+ test('ゼロタンパク質で除算しない',()=>assert.equal(food.proteinCost(100,0),null));
+ test('栄養の欠損は0にしない',()=>assert.equal(food.nutrientPer100(null,100),null));
+ test('栄養0は有効',()=>assert.equal(food.nutrientPer100(0,100),0));
+ test('負の栄養は除外',()=>assert.equal(food.nutrientPer100(-1,100),null));
+ test('重量0は無効',()=>assert.equal(food.unitPrice(100,0),null));
+ test('オーバーフローは無効',()=>assert.equal(food.nutrientPer100(1,Number.MIN_VALUE),null));
+ test('150食材・ID重複なし',()=>{assert.equal(raw.length,150);assert.equal(new Set(raw.map(f=>f.id)).size,150)});
+ test('公式出典と未取得価格を区別',()=>raw.forEach(f=>{assert.equal(f.priceSource,'未取得');assert.equal(f.priceDate,null);assert.equal(f.referencePrice,null);assert.equal(f.nutritionDate,'2026-12-02');assert.match(f.foodNumber,/^\d{5}$/);assert.match(f.nutritionSource,/日本食品標準成分表/)}));
+ test('無効価格・欠損値を順位から除く',()=>assert.deepEqual(food.rank([{id:'1',price:0,protein:10},{id:'2',price:50,protein:null},{id:'3',price:50,protein:10}]).map(f=>f.id),['3']));
+ test('栄養ランキング降順',()=>{const r=food.rank(foods);assert.ok(r.every((x,i)=>!i||r[i-1].value>=x.value))});
+ test('価格ランキング昇順',()=>{const r=food.rank(foods,'price');assert.ok(r.every((x,i)=>!i||r[i-1].value<=x.value))});
+ test('10g必要金額は昇順',()=>{const r=food.rank(foods,'proteinCost');assert.ok(r.every((x,i)=>!i||r[i-1].value<=x.value))});
+ test('丸め前の数値で順位決定',()=>assert.equal(food.rank([{id:'1',price:100,protein:20.01},{id:'2',price:100,protein:20.02}])[0].id,'2'));
+ const id=raw[0].id;const purchases=[{foodId:id,price:300,weight:500,date:'2026-11-01',updatedAt:'1'},{foodId:id,price:200,weight:500,date:'2026-11-02',updatedAt:'2'},{foodId:id,price:0,weight:500,date:'2026-11-03',updatedAt:'3'},{foodId:id,price:10,weight:1,date:'2026-02-31',updatedAt:'4'}];
+ test('最新の有効な購入価格を優先',()=>assert.equal(food.withPrices(raw,purchases)[0].price,40));
+ test('未購入は参考価格',()=>assert.equal(food.withPrices(raw,purchases)[1].price,raw[1].referencePrice));
+ test('標準ランキングは購入価格を参照しない',()=>assert.equal(food.withPrices(raw)[0].price,raw[0].referencePrice));
+ test('同じ購入日なら更新日時で決定',()=>assert.equal(food.withPrices(raw,[{...purchases[0],date:'2026-11-02'},{...purchases[1]}])[0].price,40));
+ test('複数条件をANDで適用',()=>{const c={maxPrice:80,minProtein:5,maxFat:6,excluded:'豆腐'};const r=food.filterFoods(foods,c);assert.ok(r.length);assert.ok(r.every(f=>f.price<=80&&f.protein>=5&&f.fat<=6&&!f.name.includes('豆腐')))});
+ test('検索0件を返せる',()=>assert.equal(food.filterFoods(foods,{q:'存在しない食材'}).length,0));
+ test('カテゴリ条件',()=>assert.ok(food.filterFoods(foods,{category:'肉類'}).every(f=>f.category==='肉類')));
+ for(const goal of Object.keys(food.goals))test('目的別提案 '+goal,()=>{const r=food.recommend(foods,{goal});assert.ok(r.length);assert.ok(r.every(f=>Number.isFinite(f.score)&&typeof f.reason==='string'))});
+ test('ビタミン欠損を提案から除く',()=>assert.ok(food.recommend(foods,{goal:'nutrition',nutrient:'vitaminC'}).every(f=>f.vitaminC!==null)));
+ test('不正な栄養パラメータでも表示可能',()=>assert.ok(food.recommend(foods,{goal:'nutrition',nutrient:'invalid'}).length));
+ test('無効な日付を除外',()=>{assert.equal(validation.validDate('2026-02-31'),false);assert.equal(validation.validDate('2026-02-28'),true);assert.equal(validation.validDate('2026-13-01'),false)});
+ test('購入の必須項目検証',()=>assert.equal(Object.keys(validation.purchaseErrors({})).length,4));
+ test('正しい購入の検証',()=>assert.deepEqual(validation.purchaseErrors({foodId:id,price:300,weight:500,date:validation.today()}),{}));
+ const map=new Map();const local={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v),removeItem:k=>map.delete(k)};
+ const document={body:{dataset:{page:'index'}}};const context=vm.createContext({console,URL,URLSearchParams,Date,Intl,Math,crypto:globalThis.crypto,localStorage:local,document});const cache=new Map();
+ async function load(file){file=path.resolve(file);if(cache.has(file))return cache.get(file);const source=await readFile(file,'utf8');const m=new vm.SourceTextModule(source,{context,identifier:file,initializeImportMeta(meta){meta.url=pathToFileURL(file).href}});cache.set(file,m);await m.link((spec,ref)=>load(path.resolve(path.dirname(ref.identifier),spec)));return m}
+ const storageModule=await load(path.join(root,'assets/js/storage.js'));await storageModule.evaluate();const storage=storageModule.namespace;
+ test('初回は空データ',()=>assert.deepEqual(JSON.parse(JSON.stringify(storage.read('purchases'))),[]));
+ test('保存・再読み込み',()=>{assert.equal(storage.save('session',true),true);assert.equal(storage.read('session'),true)});
+ test('不正JSONから復帰',()=>{map.set('food-concierge:v1:settings','{broken');assert.equal(storage.read('settings').displayName,'ゲスト');assert.ok(storage.storageError())});
+ test('型が破損した購入データから復帰',()=>{map.set('food-concierge:v1:purchases','[{"id":"x","foodId":"001"}]');assert.equal(storage.read('purchases').length,0)});
+ test('初期化は専用キーだけを削除',()=>{map.set('other-app','keep');storage.reset();assert.equal(map.get('other-app'),'keep');assert.equal(storage.read('session'),false)});
+ test('既存データがあっても保存失敗時は一時値を優先',()=>{storage.reset();storage.save('session',false);local.setItem=()=>{throw Error('denied')};assert.equal(storage.save('session',true),false);assert.equal(storage.read('session'),true);local.setItem=(k,v)=>map.set(k,v);storage.reset()});
+ test('保存不可時は失敗を通知し一時値を保持',()=>{local.setItem=()=>{throw Error('denied')};assert.equal(storage.save('session',true),false);assert.equal(storage.read('session'),true);assert.match(storage.storageError(),/保存できません/);local.setItem=(k,v)=>map.set(k,v)});
+ const pub=await load(path.join(root,'assets/js/pages/public.js'));await pub.evaluate();const extras=await load(path.join(root,'assets/js/pages/extras.js'));await extras.evaluate();const common=cache.get(path.join(root,'assets/js/common.js')).namespace;
+ test('ユーザー文字列をエスケープ',()=>assert.equal(common.esc('<img src=x onerror="x">'), '&lt;img src=x onerror=&quot;x&quot;&gt;'));
+ test('期限切れ・残量0を手持ちから除く',()=>{const stock=extras.namespace.usableStock([{foodId:'001',quantity:100,expiry:'2026-12-01'},{foodId:'001',quantity:50,expiry:'2026-12-03'},{foodId:'002',quantity:0,expiry:'2026-12-03'}],'2026-12-02');assert.equal(stock['001'],50);assert.equal(stock['002'],undefined)});
+ test('レシピの不足量と費用を計算',()=>{const r=extras.namespace.recipes[0];const info=extras.namespace.recipeInfo(r,foods,[]);assert.equal(info.missing.length,r.ingredients.length);assert.ok(info.price>0);assert.ok(info.protein>0)});
+ test('ホームのプレビューは共通ランキング使用',()=>{const html=pub.namespace.home(foods);const ranking=pub.namespace.rankingTable(foods,'protein',3);assert.ok(html.includes(ranking));assert.equal((html.match(/<h1[ >]/g)||[]).length,1)});
+ test('無効な食材IDの案内',()=>{context.location={search:'?id=invalid'};const main={innerHTML:''};pub.namespace.detail(main,foods);assert.match(main.innerHTML,/食材が見つかりません/)});
+ test('有効な食材詳細と出典表示',()=>{context.location={search:'?id=001'};const main={innerHTML:''};pub.namespace.detail(main,foods);assert.match(main.innerHTML,/鶏むね肉/);assert.match(main.innerHTML,/未取得/)});
+ const files=[];async function walk(dir){for(const entry of await readdir(dir,{withFileTypes:true})){if(entry.name.startsWith('.')||entry.name==='node_modules')continue;const p=path.join(dir,entry.name);if(entry.isDirectory())await walk(p);else files.push(p)}}await walk(root);
+ const js=files.filter(f=>f.endsWith('.js'));for(const f of js){new vm.SourceTextModule(await readFile(f,'utf8'),{context});results.push('構文 '+path.relative(root,f));const source=await readFile(f,'utf8');for(const match of source.matchAll(/(?:from\s+|import\s*)['"](\.[^'"]+)['"]/g))await stat(path.resolve(path.dirname(f),match[1]))}
+ const htmls=files.filter(f=>f.endsWith('.html')&&!f.includes(path.sep+'docs'+path.sep));assert.equal(htmls.length,23);for(const f of htmls){const html=await readFile(f,'utf8');assert.match(html,/<html lang="ja">/);assert.match(html,/<meta name="viewport"/);assert.equal((html.match(/<h1[ >]/g)||[]).length,1);for(const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)){if(/^(?:https?:|data:)/.test(match[1]))continue;await stat(path.resolve(path.dirname(f),match[1].split('?')[0]))}results.push('HTML・参照パス '+path.relative(root,f));if(baseURL){const r=await fetch(baseURL+'/'+path.relative(root,f).split(path.sep).join('/'));assert.equal(r.status,200)}}
+ const rendered=[pub.namespace.home(foods),pub.namespace.about(),pub.namespace.rankingTable(foods)];context.location={search:'?id=001'};const detailOutput={innerHTML:''};pub.namespace.detail(detailOutput,foods);rendered.push(detailOutput.innerHTML);context.location={search:'?id=r01'};extras.namespace.recipeDetail(detailOutput,foods);rendered.push(detailOutput.innerHTML);for(const html of rendered)for(const match of html.matchAll(/(?:href|src)="([^"#]+)"/g)){if(/^(https?:|data:)/.test(match[1]))continue;const target=decodeURIComponent(match[1].split(/[?#]/)[0]);await stat(path.resolve(root,target))}results.push('生成した公開画面・献立詳細のリンク先');
+ const before=JSON.parse(await readFile(path.join(root,'tools/doc-hashes.json'),'utf8'));for(const [name,hash] of Object.entries(before)){assert.equal(createHash('sha256').update(await readFile(path.join(root,'docs',name))).digest('hex'),hash);results.push('資料原本維持 '+name)}
+ if(baseURL)for(const file of files.filter(f=>/\.(?:js|css|json|svg)$/.test(f)&&!f.includes(path.sep+'tools'+path.sep))){const response=await fetch(baseURL+'/'+path.relative(root,file).split(path.sep).join('/'));assert.equal(response.status,200);if(file.endsWith('.js'))assert.match(response.headers.get('content-type'),/javascript/)}
+
+ const bootstrap=await readFile(path.join(root,'assets/js/bootstrap.js'),'utf8');
+ async function startup(protocol,fail=false){
+  function element(tag){return {tag,children:[],dataset:{},textContent:'',append(...nodes){this.children.push(...nodes)},setAttribute(){},remove(){this.removed=true},querySelector(selector){if(selector==='.loading')return this.children.find(x=>x.tag==='loading'&&!x.removed)??null;if(selector==='[data-startup-message]')return this.children.find(x=>x.dataset.startupMessage&&!x.removed)??null;return null}}}
+  const main=element('main');main.append(element('loading'));let imports=0;let cleared=false;let timer=null;
+  const c=vm.createContext({URL,location:{protocol},document:{currentScript:{src:protocol+'//example/assets/js/bootstrap.js'},querySelector:()=>main,createElement:element},setTimeout:fn=>{timer=fn;return 1},clearTimeout:()=>{cleared=true}});
+  const script=new vm.Script(bootstrap,{importModuleDynamically:async()=>{imports++;if(fail)throw Error('module unavailable');const m=new vm.SourceTextModule('export const ready=Promise.resolve();',{context:c});await m.link(()=>{});await m.evaluate();return m}});
+  script.runInContext(c);await new Promise(resolve=>setTimeout(resolve,0));return {main,imports,cleared,timer};
+ }
+ const direct=await startup('file:');test('直接開いたら読み込みを止めてHTTP起動方法を表示',()=>{assert.equal(direct.imports,0);assert.equal(direct.main.querySelector('.loading'),null);const panel=direct.main.querySelector('[data-startup-message]');assert.equal(panel.children[0].textContent,'HTTPサーバーで開いてください');assert.equal(panel.children[2].tag,'ol')});
+ const failed=await startup('http:',true);test('モジュール取得失敗でも読み込み中のままにしない',()=>{assert.equal(failed.imports,1);assert.equal(failed.main.querySelector('.loading'),null);assert.equal(failed.main.querySelector('[data-startup-message]').children[0].textContent,'アプリを読み込めませんでした');assert.equal(failed.cleared,true)});
+ const success=await startup('http:');test('HTTP起動時はモジュール完了を待って診断タイマーを解除',()=>{assert.equal(success.imports,1);assert.equal(success.cleared,true);assert.equal(success.main.querySelector('[data-startup-message]'),null)});
+ return {passed:results.length,checks:results,browser:'未検証：Computer Use native pipe unavailable'};
+}
+if(typeof process!=='undefined'&&process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){const result=await runTests();console.log(JSON.stringify(result,null,2))}

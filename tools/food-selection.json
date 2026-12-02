@@ -1,0 +1,1899 @@
+[
+  {
+    "id": "001",
+    "name": "鶏むね肉（皮なし）",
+    "foodNumber": "11220",
+    "category": "肉類",
+    "state": "若どり・むね・皮なし・生",
+    "aliases": [
+      "鶏胸肉",
+      "とりむね",
+      "鶏むね肉"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生"
+  },
+  {
+    "id": "031",
+    "name": "鶏むね肉（皮あり）",
+    "foodNumber": "11219",
+    "category": "肉類",
+    "state": "若どり・むね・皮つき・生",
+    "aliases": [
+      "鶏胸肉",
+      "とりむね"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮つき　生"
+  },
+  {
+    "id": "032",
+    "name": "鶏もも肉（皮なし）",
+    "foodNumber": "11224",
+    "category": "肉類",
+    "state": "若どり・もも・皮なし・生",
+    "aliases": [
+      "鶏腿肉",
+      "とりもも"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮なし　生"
+  },
+  {
+    "id": "002",
+    "name": "鶏もも肉（皮あり）",
+    "foodNumber": "11221",
+    "category": "肉類",
+    "state": "若どり・もも・皮つき・生",
+    "aliases": [
+      "鶏腿肉",
+      "とりもも",
+      "鶏もも肉"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮つき　生"
+  },
+  {
+    "id": "003",
+    "name": "鶏ささみ",
+    "foodNumber": "11227",
+    "category": "肉類",
+    "state": "若どり・ささみ・生",
+    "aliases": [
+      "ササミ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生"
+  },
+  {
+    "id": "033",
+    "name": "鶏ひき肉",
+    "foodNumber": "11230",
+    "category": "肉類",
+    "state": "ひき肉・生",
+    "aliases": [
+      "鶏挽肉",
+      "鶏ミンチ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［二次品目］　ひき肉　生"
+  },
+  {
+    "id": "034",
+    "name": "鶏手羽元",
+    "foodNumber": "11286",
+    "category": "肉類",
+    "state": "若どり・手羽もと・皮つき・生",
+    "aliases": [
+      "手羽元"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　手羽もと　皮つき　生"
+  },
+  {
+    "id": "035",
+    "name": "鶏レバー",
+    "foodNumber": "11232",
+    "category": "肉類",
+    "state": "肝臓・生",
+    "aliases": [
+      "とりレバー"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［副品目］　肝臓　生"
+  },
+  {
+    "id": "036",
+    "name": "砂肝",
+    "foodNumber": "11233",
+    "category": "肉類",
+    "state": "すなぎも・生",
+    "aliases": [
+      "砂ずり",
+      "すなぎも"
+    ],
+    "mappingNote": "",
+    "officialName": "＜鳥肉類＞　にわとり　［副品目］　すなぎも　生"
+  },
+  {
+    "id": "037",
+    "name": "豚ヒレ肉",
+    "foodNumber": "11140",
+    "category": "肉類",
+    "state": "大型種・ヒレ・赤肉・生",
+    "aliases": [
+      "豚フィレ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ヒレ　赤肉　生"
+  },
+  {
+    "id": "004",
+    "name": "豚ロース肉",
+    "foodNumber": "11123",
+    "category": "肉類",
+    "state": "大型種・ロース・脂身つき・生",
+    "aliases": [
+      "豚肉",
+      "豚ロース"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ロース　脂身つき　生"
+  },
+  {
+    "id": "038",
+    "name": "豚もも肉",
+    "foodNumber": "11130",
+    "category": "肉類",
+    "state": "大型種・もも・脂身つき・生",
+    "aliases": [
+      "豚腿肉"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　もも　脂身つき　生"
+  },
+  {
+    "id": "039",
+    "name": "豚バラ肉",
+    "foodNumber": "11129",
+    "category": "肉類",
+    "state": "大型種・ばら・脂身つき・生",
+    "aliases": [
+      "豚ばら"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ばら　脂身つき　生"
+  },
+  {
+    "id": "040",
+    "name": "豚肩ロース肉",
+    "foodNumber": "11119",
+    "category": "肉類",
+    "state": "大型種・かたロース・脂身つき・生",
+    "aliases": [
+      "豚肩ロース"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　かたロース　脂身つき　生"
+  },
+  {
+    "id": "041",
+    "name": "豚ひき肉",
+    "foodNumber": "11163",
+    "category": "肉類",
+    "state": "ひき肉・生",
+    "aliases": [
+      "豚挽肉",
+      "豚ミンチ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［ひき肉］　生"
+  },
+  {
+    "id": "005",
+    "name": "牛もも肉（赤身）",
+    "foodNumber": "11077",
+    "category": "肉類",
+    "state": "輸入牛肉・もも・赤肉・生",
+    "aliases": [
+      "牛肉",
+      "牛もも"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生"
+  },
+  {
+    "id": "042",
+    "name": "牛肩ロース肉",
+    "foodNumber": "11064",
+    "category": "肉類",
+    "state": "輸入牛肉・かたロース・脂身つき・生",
+    "aliases": [
+      "牛肩ロース"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　かたロース　脂身つき　生"
+  },
+  {
+    "id": "043",
+    "name": "牛ひき肉",
+    "foodNumber": "11089",
+    "category": "肉類",
+    "state": "ひき肉・生",
+    "aliases": [
+      "牛挽肉",
+      "牛ミンチ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　うし　［ひき肉］　生"
+  },
+  {
+    "id": "044",
+    "name": "ロースハム",
+    "foodNumber": "11176",
+    "category": "肉類",
+    "state": "ロースハム・製品状態",
+    "aliases": [
+      "ハム"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［ハム類］　ロースハム　ロースハム"
+  },
+  {
+    "id": "045",
+    "name": "ウインナー",
+    "foodNumber": "11186",
+    "category": "肉類",
+    "state": "ウインナーソーセージ・製品状態",
+    "aliases": [
+      "ソーセージ",
+      "ウィンナー"
+    ],
+    "mappingNote": "",
+    "officialName": "＜畜肉類＞　ぶた　［ソーセージ類］　ウインナーソーセージ　ウインナーソーセージ"
+  },
+  {
+    "id": "012",
+    "name": "マサバ",
+    "foodNumber": "10154",
+    "category": "魚介類",
+    "state": "まさば・生",
+    "aliases": [
+      "サバ",
+      "鯖"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（さば類）　まさば　生"
+  },
+  {
+    "id": "046",
+    "name": "サバ水煮缶",
+    "foodNumber": "10164",
+    "category": "魚介類",
+    "state": "缶詰・水煮",
+    "aliases": [
+      "鯖缶",
+      "サバ缶"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（さば類）　缶詰　水煮"
+  },
+  {
+    "id": "047",
+    "name": "サバ味噌煮缶",
+    "foodNumber": "10165",
+    "category": "魚介類",
+    "state": "缶詰・みそ煮",
+    "aliases": [
+      "鯖缶",
+      "サバ缶"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（さば類）　缶詰　みそ煮"
+  },
+  {
+    "id": "048",
+    "name": "シロサケ",
+    "foodNumber": "10134",
+    "category": "魚介類",
+    "state": "しろさけ・生",
+    "aliases": [
+      "鮭",
+      "白鮭",
+      "秋鮭"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生"
+  },
+  {
+    "id": "049",
+    "name": "ギンザケ",
+    "foodNumber": "10130",
+    "category": "魚介類",
+    "state": "ぎんざけ・養殖・生",
+    "aliases": [
+      "銀鮭",
+      "鮭"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（さけ・ます類）　ぎんざけ　養殖　生"
+  },
+  {
+    "id": "013",
+    "name": "マイワシ",
+    "foodNumber": "10047",
+    "category": "魚介類",
+    "state": "まいわし・生",
+    "aliases": [
+      "イワシ",
+      "鰯"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（いわし類）　まいわし　生"
+  },
+  {
+    "id": "050",
+    "name": "イワシ水煮缶",
+    "foodNumber": "10060",
+    "category": "魚介類",
+    "state": "缶詰・水煮",
+    "aliases": [
+      "いわし缶"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（いわし類）　缶詰　水煮"
+  },
+  {
+    "id": "051",
+    "name": "マアジ",
+    "foodNumber": "10003",
+    "category": "魚介類",
+    "state": "まあじ・皮つき・生",
+    "aliases": [
+      "アジ",
+      "鯵"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（あじ類）　まあじ　皮つき　生"
+  },
+  {
+    "id": "052",
+    "name": "サンマ",
+    "foodNumber": "10173",
+    "category": "魚介類",
+    "state": "さんま・皮つき・生",
+    "aliases": [
+      "秋刀魚"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　さんま　皮つき　生"
+  },
+  {
+    "id": "053",
+    "name": "キハダマグロ",
+    "foodNumber": "10252",
+    "category": "魚介類",
+    "state": "きはだ・生",
+    "aliases": [
+      "まぐろ",
+      "鮪"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（まぐろ類）　きはだ　生"
+  },
+  {
+    "id": "054",
+    "name": "カツオ",
+    "foodNumber": "10086",
+    "category": "魚介類",
+    "state": "かつお・春獲り・生",
+    "aliases": [
+      "鰹",
+      "初鰹"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（かつお類）　かつお　春獲り　生"
+  },
+  {
+    "id": "055",
+    "name": "マダラ",
+    "foodNumber": "10205",
+    "category": "魚介類",
+    "state": "まだら・生",
+    "aliases": [
+      "タラ",
+      "鱈"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（たら類）　まだら　生"
+  },
+  {
+    "id": "056",
+    "name": "ブリ",
+    "foodNumber": "10241",
+    "category": "魚介類",
+    "state": "ぶり・成魚・生",
+    "aliases": [
+      "鰤"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　ぶり　成魚　生"
+  },
+  {
+    "id": "057",
+    "name": "カレイ",
+    "foodNumber": "10100",
+    "category": "魚介類",
+    "state": "まがれい・生",
+    "aliases": [
+      "真鰈"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（かれい類）　まがれい　生"
+  },
+  {
+    "id": "058",
+    "name": "ホッケ",
+    "foodNumber": "10246",
+    "category": "魚介類",
+    "state": "ほっけ・生",
+    "aliases": [
+      "ほっけ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　ほっけ　生"
+  },
+  {
+    "id": "059",
+    "name": "シラス干し",
+    "foodNumber": "10055",
+    "category": "魚介類",
+    "state": "しらす干し・微乾燥品",
+    "aliases": [
+      "しらす",
+      "ちりめん"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（いわし類）　しらす干し　微乾燥品"
+  },
+  {
+    "id": "014",
+    "name": "ツナ水煮缶",
+    "foodNumber": "10260",
+    "category": "魚介類",
+    "state": "まぐろ缶詰・水煮・フレーク・ライト",
+    "aliases": [
+      "ツナ缶",
+      "ノンオイルツナ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（まぐろ類）　缶詰　水煮　フレーク　ライト"
+  },
+  {
+    "id": "060",
+    "name": "ツナ油漬け缶",
+    "foodNumber": "10263",
+    "category": "魚介類",
+    "state": "まぐろ缶詰・油漬・フレーク・ライト",
+    "aliases": [
+      "ツナ缶"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（まぐろ類）　缶詰　油漬　フレーク　ライト"
+  },
+  {
+    "id": "061",
+    "name": "ブラックタイガー",
+    "foodNumber": "10329",
+    "category": "魚介類",
+    "state": "養殖・生",
+    "aliases": [
+      "エビ",
+      "えび",
+      "海老"
+    ],
+    "mappingNote": "",
+    "officialName": "＜えび・かに類＞　（えび類）　ブラックタイガー　養殖　生"
+  },
+  {
+    "id": "062",
+    "name": "スルメイカ",
+    "foodNumber": "10345",
+    "category": "魚介類",
+    "state": "するめいか・生",
+    "aliases": [
+      "いか",
+      "イカ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いか・たこ類＞　（いか類）　するめいか　生"
+  },
+  {
+    "id": "063",
+    "name": "マダコ",
+    "foodNumber": "10362",
+    "category": "魚介類",
+    "state": "まだこ・ゆで",
+    "aliases": [
+      "たこ",
+      "タコ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いか・たこ類＞　（たこ類）　まだこ　ゆで"
+  },
+  {
+    "id": "064",
+    "name": "ホタテ",
+    "foodNumber": "10313",
+    "category": "魚介類",
+    "state": "ほたてがい・貝柱・生",
+    "aliases": [
+      "帆立",
+      "ほたて"
+    ],
+    "mappingNote": "",
+    "officialName": "＜貝類＞　ほたてがい　貝柱　生"
+  },
+  {
+    "id": "065",
+    "name": "アサリ",
+    "foodNumber": "10281",
+    "category": "魚介類",
+    "state": "あさり・生",
+    "aliases": [
+      "浅蜊"
+    ],
+    "mappingNote": "",
+    "officialName": "＜貝類＞　あさり　生"
+  },
+  {
+    "id": "066",
+    "name": "ちくわ",
+    "foodNumber": "10381",
+    "category": "魚介類",
+    "state": "焼き竹輪・製品状態",
+    "aliases": [
+      "竹輪"
+    ],
+    "mappingNote": "",
+    "officialName": "＜水産練り製品＞　焼き竹輪"
+  },
+  {
+    "id": "006",
+    "name": "鶏卵（全卵）",
+    "foodNumber": "12004",
+    "category": "卵・乳製品",
+    "state": "全卵・生",
+    "aliases": [
+      "卵",
+      "たまご",
+      "玉子"
+    ],
+    "mappingNote": "",
+    "officialName": "鶏卵　全卵　生"
+  },
+  {
+    "id": "067",
+    "name": "卵白",
+    "foodNumber": "12014",
+    "category": "卵・乳製品",
+    "state": "卵白・生",
+    "aliases": [
+      "白身"
+    ],
+    "mappingNote": "",
+    "officialName": "鶏卵　卵白　生"
+  },
+  {
+    "id": "068",
+    "name": "卵黄",
+    "foodNumber": "12010",
+    "category": "卵・乳製品",
+    "state": "卵黄・生",
+    "aliases": [
+      "黄身"
+    ],
+    "mappingNote": "",
+    "officialName": "鶏卵　卵黄　生"
+  },
+  {
+    "id": "010",
+    "name": "普通牛乳",
+    "foodNumber": "13003",
+    "category": "卵・乳製品",
+    "state": "普通牛乳・製品状態",
+    "aliases": [
+      "牛乳",
+      "ミルク"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳"
+  },
+  {
+    "id": "069",
+    "name": "低脂肪牛乳",
+    "foodNumber": "13005",
+    "category": "卵・乳製品",
+    "state": "加工乳・低脂肪・製品状態",
+    "aliases": [
+      "低脂肪乳"
+    ],
+    "mappingNote": "成分表の「加工乳・低脂肪」に対応。法令上の「低脂肪牛乳」とは区分が異なるため、購入製品の表示を確認してください。",
+    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　低脂肪"
+  },
+  {
+    "id": "011",
+    "name": "無糖ヨーグルト",
+    "foodNumber": "13025",
+    "category": "卵・乳製品",
+    "state": "全脂無糖・製品状態",
+    "aliases": [
+      "ヨーグルト",
+      "プレーンヨーグルト"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖"
+  },
+  {
+    "id": "070",
+    "name": "低脂肪ヨーグルト（無糖）",
+    "foodNumber": "13053",
+    "category": "卵・乳製品",
+    "state": "低脂肪無糖・製品状態",
+    "aliases": [
+      "プレーンヨーグルト"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　低脂肪無糖"
+  },
+  {
+    "id": "071",
+    "name": "プロセスチーズ",
+    "foodNumber": "13040",
+    "category": "卵・乳製品",
+    "state": "製品状態",
+    "aliases": [
+      "チーズ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　プロセスチーズ"
+  },
+  {
+    "id": "072",
+    "name": "カッテージチーズ",
+    "foodNumber": "13033",
+    "category": "卵・乳製品",
+    "state": "ナチュラルチーズ・カテージ",
+    "aliases": [
+      "カテージチーズ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　カテージ"
+  },
+  {
+    "id": "073",
+    "name": "モッツァレラチーズ",
+    "foodNumber": "13056",
+    "category": "卵・乳製品",
+    "state": "ナチュラルチーズ・モッツァレラ",
+    "aliases": [
+      "モッツァレラ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　モッツァレラ"
+  },
+  {
+    "id": "008",
+    "name": "木綿豆腐",
+    "foodNumber": "04032",
+    "category": "豆類・大豆製品",
+    "state": "木綿豆腐・製品状態",
+    "aliases": [
+      "豆腐",
+      "とうふ"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐"
+  },
+  {
+    "id": "009",
+    "name": "絹ごし豆腐",
+    "foodNumber": "04033",
+    "category": "豆類・大豆製品",
+    "state": "絹ごし豆腐・製品状態",
+    "aliases": [
+      "豆腐",
+      "とうふ",
+      "絹豆腐"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［豆腐・油揚げ類］　絹ごし豆腐"
+  },
+  {
+    "id": "007",
+    "name": "納豆",
+    "foodNumber": "04046",
+    "category": "豆類・大豆製品",
+    "state": "糸引き納豆・製品状態",
+    "aliases": [
+      "なっとう"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［納豆類］　糸引き納豆"
+  },
+  {
+    "id": "074",
+    "name": "ひきわり納豆",
+    "foodNumber": "04047",
+    "category": "豆類・大豆製品",
+    "state": "挽きわり納豆・製品状態",
+    "aliases": [
+      "ひき割り納豆"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［納豆類］　挽きわり納豆"
+  },
+  {
+    "id": "075",
+    "name": "大豆（水煮）",
+    "foodNumber": "04028",
+    "category": "豆類・大豆製品",
+    "state": "黄大豆・水煮缶詰",
+    "aliases": [
+      "大豆水煮"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［全粒・全粒製品］　水煮缶詰　黄大豆"
+  },
+  {
+    "id": "076",
+    "name": "厚揚げ",
+    "foodNumber": "04039",
+    "category": "豆類・大豆製品",
+    "state": "生揚げ・製品状態",
+    "aliases": [
+      "生揚げ",
+      "あつあげ"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［豆腐・油揚げ類］　生揚げ"
+  },
+  {
+    "id": "077",
+    "name": "油揚げ",
+    "foodNumber": "04040",
+    "category": "豆類・大豆製品",
+    "state": "油揚げ・油抜きなし",
+    "aliases": [
+      "あぶらあげ"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［豆腐・油揚げ類］　油揚げ　生"
+  },
+  {
+    "id": "078",
+    "name": "高野豆腐",
+    "foodNumber": "04042",
+    "category": "豆類・大豆製品",
+    "state": "凍り豆腐・乾",
+    "aliases": [
+      "こうや豆腐",
+      "凍り豆腐"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［豆腐・油揚げ類］　凍り豆腐　乾"
+  },
+  {
+    "id": "079",
+    "name": "おから",
+    "foodNumber": "04051",
+    "category": "豆類・大豆製品",
+    "state": "おから・生",
+    "aliases": [
+      "卯の花"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［その他］　おから　生"
+  },
+  {
+    "id": "080",
+    "name": "無調整豆乳",
+    "foodNumber": "04052",
+    "category": "豆類・大豆製品",
+    "state": "豆乳・製品状態",
+    "aliases": [
+      "豆乳"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［その他］　豆乳　豆乳"
+  },
+  {
+    "id": "081",
+    "name": "きな粉",
+    "foodNumber": "04029",
+    "category": "豆類・大豆製品",
+    "state": "黄大豆・全粒大豆",
+    "aliases": [
+      "きなこ"
+    ],
+    "mappingNote": "",
+    "officialName": "だいず　［全粒・全粒製品］　きな粉　黄大豆　全粒大豆"
+  },
+  {
+    "id": "082",
+    "name": "あずき（ゆで）",
+    "foodNumber": "04002",
+    "category": "豆類・大豆製品",
+    "state": "全粒・ゆで・無糖",
+    "aliases": [
+      "小豆",
+      "あずき"
+    ],
+    "mappingNote": "",
+    "officialName": "あずき　全粒　ゆで"
+  },
+  {
+    "id": "019",
+    "name": "キャベツ",
+    "foodNumber": "06061",
+    "category": "野菜類",
+    "state": "結球葉・生",
+    "aliases": [
+      "きゃべつ"
+    ],
+    "mappingNote": "",
+    "officialName": "（キャベツ類）　キャベツ　結球葉　生"
+  },
+  {
+    "id": "020",
+    "name": "もやし",
+    "foodNumber": "06291",
+    "category": "野菜類",
+    "state": "りょくとうもやし・生",
+    "aliases": [
+      "モヤシ",
+      "緑豆もやし"
+    ],
+    "mappingNote": "",
+    "officialName": "（もやし類）　りょくとうもやし　生"
+  },
+  {
+    "id": "021",
+    "name": "ブロッコリー",
+    "foodNumber": "06263",
+    "category": "野菜類",
+    "state": "花序・生",
+    "aliases": [
+      "ぶろっこりー"
+    ],
+    "mappingNote": "",
+    "officialName": "ブロッコリー　花序　生"
+  },
+  {
+    "id": "083",
+    "name": "トマト",
+    "foodNumber": "06182",
+    "category": "野菜類",
+    "state": "赤色トマト・果実・生",
+    "aliases": [
+      "とまと"
+    ],
+    "mappingNote": "",
+    "officialName": "（トマト類）　赤色トマト　果実　生"
+  },
+  {
+    "id": "084",
+    "name": "ミニトマト",
+    "foodNumber": "06183",
+    "category": "野菜類",
+    "state": "赤色ミニトマト・果実・生",
+    "aliases": [
+      "プチトマト"
+    ],
+    "mappingNote": "",
+    "officialName": "（トマト類）　赤色ミニトマト　果実　生"
+  },
+  {
+    "id": "085",
+    "name": "レタス",
+    "foodNumber": "06312",
+    "category": "野菜類",
+    "state": "土耕栽培・結球葉・生",
+    "aliases": [
+      "れたす"
+    ],
+    "mappingNote": "",
+    "officialName": "（レタス類）　レタス　土耕栽培　結球葉　生"
+  },
+  {
+    "id": "023",
+    "name": "たまねぎ",
+    "foodNumber": "06153",
+    "category": "野菜類",
+    "state": "りん茎・生",
+    "aliases": [
+      "玉ねぎ",
+      "玉葱",
+      "タマネギ"
+    ],
+    "mappingNote": "",
+    "officialName": "（たまねぎ類）　たまねぎ　りん茎　生"
+  },
+  {
+    "id": "022",
+    "name": "にんじん",
+    "foodNumber": "06214",
+    "category": "野菜類",
+    "state": "根・皮なし・生",
+    "aliases": [
+      "人参",
+      "ニンジン"
+    ],
+    "mappingNote": "",
+    "officialName": "（にんじん類）　にんじん　根　皮なし　生"
+  },
+  {
+    "id": "026",
+    "name": "ほうれん草",
+    "foodNumber": "06267",
+    "category": "野菜類",
+    "state": "葉・通年平均・生",
+    "aliases": [
+      "ほうれんそう",
+      "ホウレンソウ"
+    ],
+    "mappingNote": "",
+    "officialName": "ほうれんそう　葉　通年平均　生"
+  },
+  {
+    "id": "025",
+    "name": "小松菜",
+    "foodNumber": "06086",
+    "category": "野菜類",
+    "state": "葉・生",
+    "aliases": [
+      "こまつな",
+      "コマツナ"
+    ],
+    "mappingNote": "",
+    "officialName": "こまつな　葉　生"
+  },
+  {
+    "id": "086",
+    "name": "白菜",
+    "foodNumber": "06233",
+    "category": "野菜類",
+    "state": "結球葉・生",
+    "aliases": [
+      "はくさい",
+      "ハクサイ"
+    ],
+    "mappingNote": "",
+    "officialName": "はくさい　結球葉　生"
+  },
+  {
+    "id": "087",
+    "name": "大根",
+    "foodNumber": "06134",
+    "category": "野菜類",
+    "state": "根・皮なし・生",
+    "aliases": [
+      "だいこん",
+      "ダイコン"
+    ],
+    "mappingNote": "",
+    "officialName": "（だいこん類）　だいこん　根　皮なし　生"
+  },
+  {
+    "id": "088",
+    "name": "きゅうり",
+    "foodNumber": "06065",
+    "category": "野菜類",
+    "state": "果実・生",
+    "aliases": [
+      "胡瓜",
+      "キュウリ"
+    ],
+    "mappingNote": "",
+    "officialName": "きゅうり　果実　生"
+  },
+  {
+    "id": "089",
+    "name": "ピーマン",
+    "foodNumber": "06245",
+    "category": "野菜類",
+    "state": "青ピーマン・果実・生",
+    "aliases": [
+      "ぴーまん"
+    ],
+    "mappingNote": "",
+    "officialName": "（ピーマン類）　青ピーマン　果実　生"
+  },
+  {
+    "id": "090",
+    "name": "赤パプリカ",
+    "foodNumber": "06247",
+    "category": "野菜類",
+    "state": "赤ピーマン・果実・生",
+    "aliases": [
+      "赤ピーマン",
+      "パプリカ"
+    ],
+    "mappingNote": "",
+    "officialName": "（ピーマン類）　赤ピーマン　果実　生"
+  },
+  {
+    "id": "091",
+    "name": "なす",
+    "foodNumber": "06191",
+    "category": "野菜類",
+    "state": "果実・生",
+    "aliases": [
+      "茄子",
+      "ナス"
+    ],
+    "mappingNote": "",
+    "officialName": "（なす類）　なす　果実　生"
+  },
+  {
+    "id": "092",
+    "name": "西洋かぼちゃ",
+    "foodNumber": "06048",
+    "category": "野菜類",
+    "state": "果実・生",
+    "aliases": [
+      "かぼちゃ",
+      "カボチャ",
+      "南瓜"
+    ],
+    "mappingNote": "",
+    "officialName": "（かぼちゃ類）　西洋かぼちゃ　果実　生"
+  },
+  {
+    "id": "093",
+    "name": "長ねぎ",
+    "foodNumber": "06226",
+    "category": "野菜類",
+    "state": "根深ねぎ・葉・軟白・生",
+    "aliases": [
+      "長ネギ",
+      "白ねぎ",
+      "ねぎ"
+    ],
+    "mappingNote": "",
+    "officialName": "（ねぎ類）　根深ねぎ　葉　軟白　生"
+  },
+  {
+    "id": "094",
+    "name": "ニラ",
+    "foodNumber": "06207",
+    "category": "野菜類",
+    "state": "葉・生",
+    "aliases": [
+      "にら",
+      "韮"
+    ],
+    "mappingNote": "",
+    "officialName": "（にら類）　にら　葉　生"
+  },
+  {
+    "id": "095",
+    "name": "ごぼう",
+    "foodNumber": "06084",
+    "category": "野菜類",
+    "state": "根・生",
+    "aliases": [
+      "牛蒡",
+      "ゴボウ"
+    ],
+    "mappingNote": "",
+    "officialName": "（ごぼう類）　ごぼう　根　生"
+  },
+  {
+    "id": "096",
+    "name": "れんこん",
+    "foodNumber": "06317",
+    "category": "野菜類",
+    "state": "根茎・生",
+    "aliases": [
+      "蓮根",
+      "レンコン"
+    ],
+    "mappingNote": "",
+    "officialName": "れんこん　根茎　生"
+  },
+  {
+    "id": "097",
+    "name": "オクラ",
+    "foodNumber": "06032",
+    "category": "野菜類",
+    "state": "果実・生",
+    "aliases": [
+      "おくら"
+    ],
+    "mappingNote": "",
+    "officialName": "オクラ　果実　生"
+  },
+  {
+    "id": "098",
+    "name": "枝豆",
+    "foodNumber": "06016",
+    "category": "野菜類",
+    "state": "ゆで",
+    "aliases": [
+      "えだまめ",
+      "エダマメ"
+    ],
+    "mappingNote": "",
+    "officialName": "えだまめ　ゆで"
+  },
+  {
+    "id": "099",
+    "name": "アスパラガス",
+    "foodNumber": "06007",
+    "category": "野菜類",
+    "state": "若茎・生",
+    "aliases": [
+      "アスパラ"
+    ],
+    "mappingNote": "",
+    "officialName": "アスパラガス　若茎　生"
+  },
+  {
+    "id": "100",
+    "name": "カリフラワー",
+    "foodNumber": "06054",
+    "category": "野菜類",
+    "state": "花序・生",
+    "aliases": [
+      "かりふらわー"
+    ],
+    "mappingNote": "",
+    "officialName": "カリフラワー　花序　生"
+  },
+  {
+    "id": "101",
+    "name": "チンゲンサイ",
+    "foodNumber": "06160",
+    "category": "野菜類",
+    "state": "葉・生",
+    "aliases": [
+      "青梗菜"
+    ],
+    "mappingNote": "",
+    "officialName": "チンゲンサイ　葉　生"
+  },
+  {
+    "id": "102",
+    "name": "ズッキーニ",
+    "foodNumber": "06116",
+    "category": "野菜類",
+    "state": "果実・生",
+    "aliases": [
+      "ずっきーに"
+    ],
+    "mappingNote": "",
+    "officialName": "ズッキーニ　果実　生"
+  },
+  {
+    "id": "103",
+    "name": "スイートコーン",
+    "foodNumber": "06176",
+    "category": "野菜類",
+    "state": "未熟種子・ゆで",
+    "aliases": [
+      "とうもろこし",
+      "コーン"
+    ],
+    "mappingNote": "",
+    "officialName": "（とうもろこし類）　スイートコーン　未熟種子　ゆで"
+  },
+  {
+    "id": "104",
+    "name": "にんにく",
+    "foodNumber": "06223",
+    "category": "野菜類",
+    "state": "りん茎・生",
+    "aliases": [
+      "ニンニク",
+      "大蒜"
+    ],
+    "mappingNote": "",
+    "officialName": "（にんにく類）　にんにく　りん茎　生"
+  },
+  {
+    "id": "105",
+    "name": "しょうが",
+    "foodNumber": "06103",
+    "category": "野菜類",
+    "state": "根茎・皮なし・生",
+    "aliases": [
+      "生姜",
+      "ショウガ"
+    ],
+    "mappingNote": "",
+    "officialName": "（しょうが類）　しょうが　根茎　皮なし　生"
+  },
+  {
+    "id": "106",
+    "name": "えのき",
+    "foodNumber": "08001",
+    "category": "きのこ類",
+    "state": "生",
+    "aliases": [
+      "えのきたけ",
+      "エノキ"
+    ],
+    "mappingNote": "",
+    "officialName": "えのきたけ　生"
+  },
+  {
+    "id": "029",
+    "name": "ぶなしめじ",
+    "foodNumber": "08016",
+    "category": "きのこ類",
+    "state": "生",
+    "aliases": [
+      "しめじ",
+      "シメジ"
+    ],
+    "mappingNote": "",
+    "officialName": "（しめじ類）　ぶなしめじ　生"
+  },
+  {
+    "id": "107",
+    "name": "まいたけ",
+    "foodNumber": "08028",
+    "category": "きのこ類",
+    "state": "生",
+    "aliases": [
+      "舞茸",
+      "マイタケ"
+    ],
+    "mappingNote": "",
+    "officialName": "まいたけ　生"
+  },
+  {
+    "id": "108",
+    "name": "しいたけ",
+    "foodNumber": "08039",
+    "category": "きのこ類",
+    "state": "菌床栽培・生",
+    "aliases": [
+      "椎茸",
+      "シイタケ"
+    ],
+    "mappingNote": "",
+    "officialName": "しいたけ　生しいたけ　菌床栽培　生"
+  },
+  {
+    "id": "109",
+    "name": "エリンギ",
+    "foodNumber": "08025",
+    "category": "きのこ類",
+    "state": "生",
+    "aliases": [
+      "えりんぎ"
+    ],
+    "mappingNote": "",
+    "officialName": "（ひらたけ類）　エリンギ　生"
+  },
+  {
+    "id": "110",
+    "name": "なめこ",
+    "foodNumber": "08020",
+    "category": "きのこ類",
+    "state": "株採り・生",
+    "aliases": [
+      "ナメコ"
+    ],
+    "mappingNote": "",
+    "officialName": "なめこ　株採り　生"
+  },
+  {
+    "id": "111",
+    "name": "マッシュルーム",
+    "foodNumber": "08031",
+    "category": "きのこ類",
+    "state": "生",
+    "aliases": [
+      "まっしゅるーむ"
+    ],
+    "mappingNote": "",
+    "officialName": "マッシュルーム　生"
+  },
+  {
+    "id": "015",
+    "name": "白米",
+    "foodNumber": "01083",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "精白米・うるち米・炊飯前",
+    "aliases": [
+      "米",
+      "精米",
+      "こめ"
+    ],
+    "mappingNote": "",
+    "officialName": "こめ　［水稲穀粒］　精白米　うるち米"
+  },
+  {
+    "id": "112",
+    "name": "玄米",
+    "foodNumber": "01080",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "水稲穀粒・炊飯前",
+    "aliases": [
+      "げんまい"
+    ],
+    "mappingNote": "",
+    "officialName": "こめ　［水稲穀粒］　玄米"
+  },
+  {
+    "id": "017",
+    "name": "オートミール",
+    "foodNumber": "01004",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "乾燥・未調理",
+    "aliases": [
+      "オーツ",
+      "えんばく"
+    ],
+    "mappingNote": "",
+    "officialName": "えんばく　オートミール"
+  },
+  {
+    "id": "113",
+    "name": "押し麦",
+    "foodNumber": "01006",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "乾",
+    "aliases": [
+      "押麦",
+      "大麦"
+    ],
+    "mappingNote": "",
+    "officialName": "おおむぎ　押麦　乾"
+  },
+  {
+    "id": "016",
+    "name": "食パン",
+    "foodNumber": "01026",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "角形食パン・焼く前",
+    "aliases": [
+      "しょくぱん"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［パン類］　角形食パン　食パン"
+  },
+  {
+    "id": "114",
+    "name": "全粒粉パン",
+    "foodNumber": "01208",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "製品状態",
+    "aliases": [
+      "ぜんりゅうふんパン"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［パン類］　全粒粉パン"
+  },
+  {
+    "id": "115",
+    "name": "ロールパン",
+    "foodNumber": "01034",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "製品状態",
+    "aliases": [
+      "バターロール"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［パン類］　ロールパン"
+  },
+  {
+    "id": "018",
+    "name": "うどん",
+    "foodNumber": "01039",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "ゆで",
+    "aliases": [
+      "ウドン"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［うどん・そうめん類］　うどん　ゆで"
+  },
+  {
+    "id": "116",
+    "name": "そば",
+    "foodNumber": "01128",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "ゆで",
+    "aliases": [
+      "蕎麦",
+      "ソバ"
+    ],
+    "mappingNote": "",
+    "officialName": "そば　そば　ゆで"
+  },
+  {
+    "id": "117",
+    "name": "スパゲッティ",
+    "foodNumber": "01063",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "乾",
+    "aliases": [
+      "パスタ",
+      "スパゲティ"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾"
+  },
+  {
+    "id": "118",
+    "name": "中華麺",
+    "foodNumber": "01047",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "生",
+    "aliases": [
+      "中華めん",
+      "ラーメン"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［中華めん類］　中華めん　生"
+  },
+  {
+    "id": "119",
+    "name": "そうめん",
+    "foodNumber": "01043",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "乾",
+    "aliases": [
+      "素麺",
+      "ソーメン"
+    ],
+    "mappingNote": "",
+    "officialName": "こむぎ　［うどん・そうめん類］　そうめん・ひやむぎ　乾"
+  },
+  {
+    "id": "024",
+    "name": "じゃがいも",
+    "foodNumber": "02017",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "塊茎・皮なし・生",
+    "aliases": [
+      "ジャガイモ",
+      "馬鈴薯"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　生"
+  },
+  {
+    "id": "120",
+    "name": "さつまいも",
+    "foodNumber": "02006",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "塊根・皮なし・生",
+    "aliases": [
+      "サツマイモ",
+      "薩摩芋"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　生"
+  },
+  {
+    "id": "121",
+    "name": "里芋",
+    "foodNumber": "02010",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "球茎・生",
+    "aliases": [
+      "さといも",
+      "サトイモ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　（さといも類）　さといも　球茎　生"
+  },
+  {
+    "id": "122",
+    "name": "長芋",
+    "foodNumber": "02023",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "塊根・生",
+    "aliases": [
+      "ながいも",
+      "ナガイモ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生"
+  },
+  {
+    "id": "123",
+    "name": "こんにゃく",
+    "foodNumber": "02003",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "板こんにゃく・精粉こんにゃく",
+    "aliases": [
+      "コンニャク"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　こんにゃく　板こんにゃく　精粉こんにゃく"
+  },
+  {
+    "id": "124",
+    "name": "しらたき",
+    "foodNumber": "02005",
+    "category": "穀類・いも類・こんにゃく",
+    "state": "製品状態",
+    "aliases": [
+      "糸こんにゃく"
+    ],
+    "mappingNote": "",
+    "officialName": "＜いも類＞　こんにゃく　しらたき"
+  },
+  {
+    "id": "027",
+    "name": "バナナ",
+    "foodNumber": "07107",
+    "category": "果実類",
+    "state": "生",
+    "aliases": [
+      "ばなな"
+    ],
+    "mappingNote": "",
+    "officialName": "バナナ　生"
+  },
+  {
+    "id": "028",
+    "name": "りんご",
+    "foodNumber": "07148",
+    "category": "果実類",
+    "state": "皮なし・生",
+    "aliases": [
+      "林檎",
+      "リンゴ"
+    ],
+    "mappingNote": "",
+    "officialName": "りんご　皮なし　生"
+  },
+  {
+    "id": "125",
+    "name": "キウイフルーツ",
+    "foodNumber": "07054",
+    "category": "果実類",
+    "state": "緑肉種・生",
+    "aliases": [
+      "キウイ",
+      "グリーンキウイ"
+    ],
+    "mappingNote": "",
+    "officialName": "キウイフルーツ　緑肉種　生"
+  },
+  {
+    "id": "126",
+    "name": "みかん",
+    "foodNumber": "07027",
+    "category": "果実類",
+    "state": "うんしゅうみかん・じょうのう・普通・生",
+    "aliases": [
+      "ミカン",
+      "蜜柑"
+    ],
+    "mappingNote": "",
+    "officialName": "（かんきつ類）　うんしゅうみかん　じょうのう　普通　生"
+  },
+  {
+    "id": "127",
+    "name": "オレンジ",
+    "foodNumber": "07040",
+    "category": "果実類",
+    "state": "ネーブル・砂じょう・生",
+    "aliases": [
+      "ネーブル"
+    ],
+    "mappingNote": "",
+    "officialName": "（かんきつ類）　オレンジ　ネーブル　砂じょう　生"
+  },
+  {
+    "id": "128",
+    "name": "いちご",
+    "foodNumber": "07012",
+    "category": "果実類",
+    "state": "生",
+    "aliases": [
+      "苺",
+      "イチゴ"
+    ],
+    "mappingNote": "",
+    "officialName": "いちご　生"
+  },
+  {
+    "id": "129",
+    "name": "ブルーベリー",
+    "foodNumber": "07124",
+    "category": "果実類",
+    "state": "生",
+    "aliases": [
+      "ぶるーべりー"
+    ],
+    "mappingNote": "",
+    "officialName": "ブルーベリー　生"
+  },
+  {
+    "id": "130",
+    "name": "パイナップル",
+    "foodNumber": "07097",
+    "category": "果実類",
+    "state": "生",
+    "aliases": [
+      "パインアップル",
+      "パイン"
+    ],
+    "mappingNote": "",
+    "officialName": "パインアップル　生"
+  },
+  {
+    "id": "131",
+    "name": "ぶどう",
+    "foodNumber": "07116",
+    "category": "果実類",
+    "state": "皮なし・生",
+    "aliases": [
+      "葡萄",
+      "ブドウ"
+    ],
+    "mappingNote": "",
+    "officialName": "ぶどう　皮なし　生"
+  },
+  {
+    "id": "132",
+    "name": "グレープフルーツ",
+    "foodNumber": "07062",
+    "category": "果実類",
+    "state": "白肉種・砂じょう・生",
+    "aliases": [
+      "ぐれーぷふるーつ"
+    ],
+    "mappingNote": "",
+    "officialName": "（かんきつ類）　グレープフルーツ　白肉種　砂じょう　生"
+  },
+  {
+    "id": "133",
+    "name": "アボカド",
+    "foodNumber": "07006",
+    "category": "果実類",
+    "state": "生",
+    "aliases": [
+      "あぼかど"
+    ],
+    "mappingNote": "",
+    "officialName": "アボカド　生"
+  },
+  {
+    "id": "134",
+    "name": "レモン",
+    "foodNumber": "07155",
+    "category": "果実類",
+    "state": "全果・生",
+    "aliases": [
+      "れもん"
+    ],
+    "mappingNote": "",
+    "officialName": "（かんきつ類）　レモン　全果　生"
+  },
+  {
+    "id": "030",
+    "name": "わかめ",
+    "foodNumber": "09041",
+    "category": "海藻類",
+    "state": "乾燥わかめ・素干し・水戻し",
+    "aliases": [
+      "ワカメ"
+    ],
+    "mappingNote": "",
+    "officialName": "わかめ　乾燥わかめ　素干し　水戻し"
+  },
+  {
+    "id": "135",
+    "name": "ひじき",
+    "foodNumber": "09051",
+    "category": "海藻類",
+    "state": "ほしひじき・ステンレス釜・ゆで",
+    "aliases": [
+      "ヒジキ"
+    ],
+    "mappingNote": "",
+    "officialName": "ひじき　ほしひじき　ステンレス釜　ゆで"
+  },
+  {
+    "id": "136",
+    "name": "焼きのり",
+    "foodNumber": "09004",
+    "category": "海藻類",
+    "state": "焼きのり・乾燥製品",
+    "aliases": [
+      "焼き海苔",
+      "のり",
+      "海苔"
+    ],
+    "mappingNote": "",
+    "officialName": "あまのり　焼きのり"
+  },
+  {
+    "id": "137",
+    "name": "もずく",
+    "foodNumber": "09038",
+    "category": "海藻類",
+    "state": "塩蔵・塩抜き",
+    "aliases": [
+      "モズク"
+    ],
+    "mappingNote": "",
+    "officialName": "（もずく類）　もずく　塩蔵　塩抜き"
+  },
+  {
+    "id": "138",
+    "name": "めかぶ",
+    "foodNumber": "09047",
+    "category": "海藻類",
+    "state": "めかぶわかめ・生",
+    "aliases": [
+      "メカブ"
+    ],
+    "mappingNote": "",
+    "officialName": "わかめ　めかぶわかめ　生"
+  },
+  {
+    "id": "139",
+    "name": "アーモンド",
+    "foodNumber": "05040",
+    "category": "ナッツ・種実類",
+    "state": "いり・無塩",
+    "aliases": [
+      "あーもんど"
+    ],
+    "mappingNote": "",
+    "officialName": "アーモンド　いり　無塩"
+  },
+  {
+    "id": "140",
+    "name": "くるみ",
+    "foodNumber": "05014",
+    "category": "ナッツ・種実類",
+    "state": "いり",
+    "aliases": [
+      "胡桃",
+      "クルミ"
+    ],
+    "mappingNote": "",
+    "officialName": "くるみ　いり"
+  },
+  {
+    "id": "141",
+    "name": "カシューナッツ",
+    "foodNumber": "05005",
+    "category": "ナッツ・種実類",
+    "state": "フライ・味付け",
+    "aliases": [
+      "カシュー"
+    ],
+    "mappingNote": "",
+    "officialName": "カシューナッツ　フライ　味付け"
+  },
+  {
+    "id": "142",
+    "name": "落花生",
+    "foodNumber": "05035",
+    "category": "ナッツ・種実類",
+    "state": "大粒種・いり",
+    "aliases": [
+      "ピーナッツ",
+      "らっかせい"
+    ],
+    "mappingNote": "",
+    "officialName": "らっかせい　大粒種　いり"
+  },
+  {
+    "id": "143",
+    "name": "ごま",
+    "foodNumber": "05018",
+    "category": "ナッツ・種実類",
+    "state": "いり",
+    "aliases": [
+      "胡麻",
+      "ゴマ"
+    ],
+    "mappingNote": "",
+    "officialName": "ごま　いり"
+  },
+  {
+    "id": "144",
+    "name": "純ココア",
+    "foodNumber": "16048",
+    "category": "その他・調味料・製菓材料",
+    "state": "ピュアココア・粉末",
+    "aliases": [
+      "ココア",
+      "ピュアココア"
+    ],
+    "mappingNote": "",
+    "officialName": "＜コーヒー・ココア類＞　ココア　ピュアココア"
+  },
+  {
+    "id": "145",
+    "name": "はちみつ",
+    "foodNumber": "03022",
+    "category": "その他・調味料・製菓材料",
+    "state": "製品状態",
+    "aliases": [
+      "蜂蜜",
+      "ハチミツ"
+    ],
+    "mappingNote": "",
+    "officialName": "（その他）　はちみつ"
+  },
+  {
+    "id": "146",
+    "name": "オリーブオイル",
+    "foodNumber": "14001",
+    "category": "その他・調味料・製菓材料",
+    "state": "オリーブ油",
+    "aliases": [
+      "オリーブ油"
+    ],
+    "mappingNote": "",
+    "officialName": "（植物油脂類）　オリーブ油"
+  },
+  {
+    "id": "147",
+    "name": "ごま油",
+    "foodNumber": "14002",
+    "category": "その他・調味料・製菓材料",
+    "state": "ごま油",
+    "aliases": [
+      "ゴマ油"
+    ],
+    "mappingNote": "",
+    "officialName": "（植物油脂類）　ごま油"
+  },
+  {
+    "id": "148",
+    "name": "米みそ",
+    "foodNumber": "17045",
+    "category": "その他・調味料・製菓材料",
+    "state": "淡色辛みそ",
+    "aliases": [
+      "味噌",
+      "米味噌",
+      "みそ"
+    ],
+    "mappingNote": "",
+    "officialName": "＜調味料類＞　（みそ類）　米みそ　淡色辛みそ"
+  },
+  {
+    "id": "149",
+    "name": "こいくちしょうゆ",
+    "foodNumber": "17007",
+    "category": "その他・調味料・製菓材料",
+    "state": "こいくちしょうゆ",
+    "aliases": [
+      "濃口醤油",
+      "しょうゆ",
+      "醤油"
+    ],
+    "mappingNote": "",
+    "officialName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ"
+  },
+  {
+    "id": "150",
+    "name": "かつお節",
+    "foodNumber": "10091",
+    "category": "その他・調味料・製菓材料",
+    "state": "かつお節",
+    "aliases": [
+      "鰹節",
+      "かつおぶし"
+    ],
+    "mappingNote": "",
+    "officialName": "＜魚類＞　（かつお類）　加工品　かつお節"
+  }
+]
