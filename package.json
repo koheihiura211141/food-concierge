@@ -4,6 +4,8 @@
   "type": "module",
   "scripts": {
     "start": "node tools/serve.mjs",
-    "test": "node --experimental-vm-modules tools/test.mjs"
+    "test": "node --experimental-vm-modules tools/run-tests.mjs",
+    "data:build": "node tools/import-foods.mjs",
+    "prices:build": "node tools/import-prices.mjs"
   }
 }

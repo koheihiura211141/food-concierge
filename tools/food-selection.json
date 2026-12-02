@@ -11,7 +11,8 @@
       "鶏むね肉"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "031",
@@ -24,7 +25,8 @@
       "とりむね"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮つき　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮つき　生",
+    "imagePath": null
   },
   {
     "id": "032",
@@ -37,7 +39,8 @@
       "とりもも"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮なし　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "002",
@@ -51,7 +54,8 @@
       "鶏もも肉"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮つき　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮つき　生",
+    "imagePath": null
   },
   {
     "id": "003",
@@ -63,7 +67,8 @@
       "ササミ"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生",
+    "imagePath": null
   },
   {
     "id": "033",
@@ -76,7 +81,8 @@
       "鶏ミンチ"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［二次品目］　ひき肉　生"
+    "officialName": "＜鳥肉類＞　にわとり　［二次品目］　ひき肉　生",
+    "imagePath": null
   },
   {
     "id": "034",
@@ -88,7 +94,8 @@
       "手羽元"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　手羽もと　皮つき　生"
+    "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　手羽もと　皮つき　生",
+    "imagePath": null
   },
   {
     "id": "035",
@@ -100,7 +107,8 @@
       "とりレバー"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［副品目］　肝臓　生"
+    "officialName": "＜鳥肉類＞　にわとり　［副品目］　肝臓　生",
+    "imagePath": null
   },
   {
     "id": "036",
@@ -113,7 +121,8 @@
       "すなぎも"
     ],
     "mappingNote": "",
-    "officialName": "＜鳥肉類＞　にわとり　［副品目］　すなぎも　生"
+    "officialName": "＜鳥肉類＞　にわとり　［副品目］　すなぎも　生",
+    "imagePath": null
   },
   {
     "id": "037",
@@ -125,7 +134,8 @@
       "豚フィレ"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ヒレ　赤肉　生"
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ヒレ　赤肉　生",
+    "imagePath": null
   },
   {
     "id": "004",
@@ -138,7 +148,8 @@
       "豚ロース"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ロース　脂身つき　生"
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ロース　脂身つき　生",
+    "imagePath": null
   },
   {
     "id": "038",
@@ -150,7 +161,8 @@
       "豚腿肉"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　もも　脂身つき　生"
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　もも　脂身つき　生",
+    "imagePath": null
   },
   {
     "id": "039",
@@ -162,7 +174,8 @@
       "豚ばら"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ばら　脂身つき　生"
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ばら　脂身つき　生",
+    "imagePath": null
   },
   {
     "id": "040",
@@ -174,7 +187,8 @@
       "豚肩ロース"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　かたロース　脂身つき　生"
+    "officialName": "＜畜肉類＞　ぶた　［大型種肉］　かたロース　脂身つき　生",
+    "imagePath": null
   },
   {
     "id": "041",
@@ -187,7 +201,8 @@
       "豚ミンチ"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［ひき肉］　生"
+    "officialName": "＜畜肉類＞　ぶた　［ひき肉］　生",
+    "imagePath": null
   },
   {
     "id": "005",
@@ -200,7 +215,8 @@
       "牛もも"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生"
+    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生",
+    "imagePath": null
   },
   {
     "id": "042",
@@ -212,7 +228,8 @@
       "牛肩ロース"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　かたロース　脂身つき　生"
+    "officialName": "＜畜肉類＞　うし　［輸入牛肉］　かたロース　脂身つき　生",
+    "imagePath": null
   },
   {
     "id": "043",
@@ -225,7 +242,8 @@
       "牛ミンチ"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　うし　［ひき肉］　生"
+    "officialName": "＜畜肉類＞　うし　［ひき肉］　生",
+    "imagePath": null
   },
   {
     "id": "044",
@@ -237,7 +255,8 @@
       "ハム"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［ハム類］　ロースハム　ロースハム"
+    "officialName": "＜畜肉類＞　ぶた　［ハム類］　ロースハム　ロースハム",
+    "imagePath": null
   },
   {
     "id": "045",
@@ -250,7 +269,8 @@
       "ウィンナー"
     ],
     "mappingNote": "",
-    "officialName": "＜畜肉類＞　ぶた　［ソーセージ類］　ウインナーソーセージ　ウインナーソーセージ"
+    "officialName": "＜畜肉類＞　ぶた　［ソーセージ類］　ウインナーソーセージ　ウインナーソーセージ",
+    "imagePath": null
   },
   {
     "id": "012",
@@ -263,7 +283,8 @@
       "鯖"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（さば類）　まさば　生"
+    "officialName": "＜魚類＞　（さば類）　まさば　生",
+    "imagePath": null
   },
   {
     "id": "046",
@@ -276,7 +297,8 @@
       "サバ缶"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（さば類）　缶詰　水煮"
+    "officialName": "＜魚類＞　（さば類）　缶詰　水煮",
+    "imagePath": null
   },
   {
     "id": "047",
@@ -289,7 +311,8 @@
       "サバ缶"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（さば類）　缶詰　みそ煮"
+    "officialName": "＜魚類＞　（さば類）　缶詰　みそ煮",
+    "imagePath": null
   },
   {
     "id": "048",
@@ -303,7 +326,8 @@
       "秋鮭"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生"
+    "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生",
+    "imagePath": null
   },
   {
     "id": "049",
@@ -316,7 +340,8 @@
       "鮭"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（さけ・ます類）　ぎんざけ　養殖　生"
+    "officialName": "＜魚類＞　（さけ・ます類）　ぎんざけ　養殖　生",
+    "imagePath": null
   },
   {
     "id": "013",
@@ -329,7 +354,8 @@
       "鰯"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（いわし類）　まいわし　生"
+    "officialName": "＜魚類＞　（いわし類）　まいわし　生",
+    "imagePath": null
   },
   {
     "id": "050",
@@ -341,7 +367,8 @@
       "いわし缶"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（いわし類）　缶詰　水煮"
+    "officialName": "＜魚類＞　（いわし類）　缶詰　水煮",
+    "imagePath": null
   },
   {
     "id": "051",
@@ -354,7 +381,8 @@
       "鯵"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（あじ類）　まあじ　皮つき　生"
+    "officialName": "＜魚類＞　（あじ類）　まあじ　皮つき　生",
+    "imagePath": null
   },
   {
     "id": "052",
@@ -366,7 +394,8 @@
       "秋刀魚"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　さんま　皮つき　生"
+    "officialName": "＜魚類＞　さんま　皮つき　生",
+    "imagePath": null
   },
   {
     "id": "053",
@@ -379,7 +408,8 @@
       "鮪"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（まぐろ類）　きはだ　生"
+    "officialName": "＜魚類＞　（まぐろ類）　きはだ　生",
+    "imagePath": null
   },
   {
     "id": "054",
@@ -392,7 +422,8 @@
       "初鰹"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（かつお類）　かつお　春獲り　生"
+    "officialName": "＜魚類＞　（かつお類）　かつお　春獲り　生",
+    "imagePath": null
   },
   {
     "id": "055",
@@ -405,7 +436,8 @@
       "鱈"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（たら類）　まだら　生"
+    "officialName": "＜魚類＞　（たら類）　まだら　生",
+    "imagePath": null
   },
   {
     "id": "056",
@@ -417,7 +449,8 @@
       "鰤"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　ぶり　成魚　生"
+    "officialName": "＜魚類＞　ぶり　成魚　生",
+    "imagePath": null
   },
   {
     "id": "057",
@@ -429,7 +462,8 @@
       "真鰈"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（かれい類）　まがれい　生"
+    "officialName": "＜魚類＞　（かれい類）　まがれい　生",
+    "imagePath": null
   },
   {
     "id": "058",
@@ -441,7 +475,8 @@
       "ほっけ"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　ほっけ　生"
+    "officialName": "＜魚類＞　ほっけ　生",
+    "imagePath": null
   },
   {
     "id": "059",
@@ -454,7 +489,8 @@
       "ちりめん"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（いわし類）　しらす干し　微乾燥品"
+    "officialName": "＜魚類＞　（いわし類）　しらす干し　微乾燥品",
+    "imagePath": null
   },
   {
     "id": "014",
@@ -467,7 +503,8 @@
       "ノンオイルツナ"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（まぐろ類）　缶詰　水煮　フレーク　ライト"
+    "officialName": "＜魚類＞　（まぐろ類）　缶詰　水煮　フレーク　ライト",
+    "imagePath": null
   },
   {
     "id": "060",
@@ -479,7 +516,8 @@
       "ツナ缶"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（まぐろ類）　缶詰　油漬　フレーク　ライト"
+    "officialName": "＜魚類＞　（まぐろ類）　缶詰　油漬　フレーク　ライト",
+    "imagePath": null
   },
   {
     "id": "061",
@@ -493,7 +531,8 @@
       "海老"
     ],
     "mappingNote": "",
-    "officialName": "＜えび・かに類＞　（えび類）　ブラックタイガー　養殖　生"
+    "officialName": "＜えび・かに類＞　（えび類）　ブラックタイガー　養殖　生",
+    "imagePath": null
   },
   {
     "id": "062",
@@ -506,7 +545,8 @@
       "イカ"
     ],
     "mappingNote": "",
-    "officialName": "＜いか・たこ類＞　（いか類）　するめいか　生"
+    "officialName": "＜いか・たこ類＞　（いか類）　するめいか　生",
+    "imagePath": null
   },
   {
     "id": "063",
@@ -519,7 +559,8 @@
       "タコ"
     ],
     "mappingNote": "",
-    "officialName": "＜いか・たこ類＞　（たこ類）　まだこ　ゆで"
+    "officialName": "＜いか・たこ類＞　（たこ類）　まだこ　ゆで",
+    "imagePath": null
   },
   {
     "id": "064",
@@ -532,7 +573,8 @@
       "ほたて"
     ],
     "mappingNote": "",
-    "officialName": "＜貝類＞　ほたてがい　貝柱　生"
+    "officialName": "＜貝類＞　ほたてがい　貝柱　生",
+    "imagePath": null
   },
   {
     "id": "065",
@@ -544,7 +586,8 @@
       "浅蜊"
     ],
     "mappingNote": "",
-    "officialName": "＜貝類＞　あさり　生"
+    "officialName": "＜貝類＞　あさり　生",
+    "imagePath": null
   },
   {
     "id": "066",
@@ -556,7 +599,8 @@
       "竹輪"
     ],
     "mappingNote": "",
-    "officialName": "＜水産練り製品＞　焼き竹輪"
+    "officialName": "＜水産練り製品＞　焼き竹輪",
+    "imagePath": null
   },
   {
     "id": "006",
@@ -570,7 +614,8 @@
       "玉子"
     ],
     "mappingNote": "",
-    "officialName": "鶏卵　全卵　生"
+    "officialName": "鶏卵　全卵　生",
+    "imagePath": null
   },
   {
     "id": "067",
@@ -582,7 +627,8 @@
       "白身"
     ],
     "mappingNote": "",
-    "officialName": "鶏卵　卵白　生"
+    "officialName": "鶏卵　卵白　生",
+    "imagePath": null
   },
   {
     "id": "068",
@@ -594,7 +640,8 @@
       "黄身"
     ],
     "mappingNote": "",
-    "officialName": "鶏卵　卵黄　生"
+    "officialName": "鶏卵　卵黄　生",
+    "imagePath": null
   },
   {
     "id": "010",
@@ -607,7 +654,8 @@
       "ミルク"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳"
+    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳",
+    "imagePath": null
   },
   {
     "id": "069",
@@ -619,7 +667,8 @@
       "低脂肪乳"
     ],
     "mappingNote": "成分表の「加工乳・低脂肪」に対応。法令上の「低脂肪牛乳」とは区分が異なるため、購入製品の表示を確認してください。",
-    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　低脂肪"
+    "officialName": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　低脂肪",
+    "imagePath": null
   },
   {
     "id": "011",
@@ -632,7 +681,8 @@
       "プレーンヨーグルト"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖"
+    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖",
+    "imagePath": null
   },
   {
     "id": "070",
@@ -644,7 +694,8 @@
       "プレーンヨーグルト"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　低脂肪無糖"
+    "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　低脂肪無糖",
+    "imagePath": null
   },
   {
     "id": "071",
@@ -656,7 +707,8 @@
       "チーズ"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　プロセスチーズ"
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　プロセスチーズ",
+    "imagePath": null
   },
   {
     "id": "072",
@@ -668,7 +720,8 @@
       "カテージチーズ"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　カテージ"
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　カテージ",
+    "imagePath": null
   },
   {
     "id": "073",
@@ -680,7 +733,8 @@
       "モッツァレラ"
     ],
     "mappingNote": "",
-    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　モッツァレラ"
+    "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　モッツァレラ",
+    "imagePath": null
   },
   {
     "id": "008",
@@ -693,7 +747,8 @@
       "とうふ"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐"
+    "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐",
+    "imagePath": null
   },
   {
     "id": "009",
@@ -707,7 +762,8 @@
       "絹豆腐"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［豆腐・油揚げ類］　絹ごし豆腐"
+    "officialName": "だいず　［豆腐・油揚げ類］　絹ごし豆腐",
+    "imagePath": null
   },
   {
     "id": "007",
@@ -719,7 +775,8 @@
       "なっとう"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［納豆類］　糸引き納豆"
+    "officialName": "だいず　［納豆類］　糸引き納豆",
+    "imagePath": null
   },
   {
     "id": "074",
@@ -731,7 +788,8 @@
       "ひき割り納豆"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［納豆類］　挽きわり納豆"
+    "officialName": "だいず　［納豆類］　挽きわり納豆",
+    "imagePath": null
   },
   {
     "id": "075",
@@ -743,7 +801,8 @@
       "大豆水煮"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［全粒・全粒製品］　水煮缶詰　黄大豆"
+    "officialName": "だいず　［全粒・全粒製品］　水煮缶詰　黄大豆",
+    "imagePath": null
   },
   {
     "id": "076",
@@ -756,7 +815,8 @@
       "あつあげ"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［豆腐・油揚げ類］　生揚げ"
+    "officialName": "だいず　［豆腐・油揚げ類］　生揚げ",
+    "imagePath": null
   },
   {
     "id": "077",
@@ -768,7 +828,8 @@
       "あぶらあげ"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［豆腐・油揚げ類］　油揚げ　生"
+    "officialName": "だいず　［豆腐・油揚げ類］　油揚げ　生",
+    "imagePath": null
   },
   {
     "id": "078",
@@ -781,7 +842,8 @@
       "凍り豆腐"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［豆腐・油揚げ類］　凍り豆腐　乾"
+    "officialName": "だいず　［豆腐・油揚げ類］　凍り豆腐　乾",
+    "imagePath": null
   },
   {
     "id": "079",
@@ -793,7 +855,8 @@
       "卯の花"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［その他］　おから　生"
+    "officialName": "だいず　［その他］　おから　生",
+    "imagePath": null
   },
   {
     "id": "080",
@@ -805,7 +868,8 @@
       "豆乳"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［その他］　豆乳　豆乳"
+    "officialName": "だいず　［その他］　豆乳　豆乳",
+    "imagePath": null
   },
   {
     "id": "081",
@@ -817,7 +881,8 @@
       "きなこ"
     ],
     "mappingNote": "",
-    "officialName": "だいず　［全粒・全粒製品］　きな粉　黄大豆　全粒大豆"
+    "officialName": "だいず　［全粒・全粒製品］　きな粉　黄大豆　全粒大豆",
+    "imagePath": null
   },
   {
     "id": "082",
@@ -830,7 +895,8 @@
       "あずき"
     ],
     "mappingNote": "",
-    "officialName": "あずき　全粒　ゆで"
+    "officialName": "あずき　全粒　ゆで",
+    "imagePath": null
   },
   {
     "id": "019",
@@ -842,7 +908,8 @@
       "きゃべつ"
     ],
     "mappingNote": "",
-    "officialName": "（キャベツ類）　キャベツ　結球葉　生"
+    "officialName": "（キャベツ類）　キャベツ　結球葉　生",
+    "imagePath": null
   },
   {
     "id": "020",
@@ -855,7 +922,8 @@
       "緑豆もやし"
     ],
     "mappingNote": "",
-    "officialName": "（もやし類）　りょくとうもやし　生"
+    "officialName": "（もやし類）　りょくとうもやし　生",
+    "imagePath": null
   },
   {
     "id": "021",
@@ -867,7 +935,8 @@
       "ぶろっこりー"
     ],
     "mappingNote": "",
-    "officialName": "ブロッコリー　花序　生"
+    "officialName": "ブロッコリー　花序　生",
+    "imagePath": null
   },
   {
     "id": "083",
@@ -879,7 +948,8 @@
       "とまと"
     ],
     "mappingNote": "",
-    "officialName": "（トマト類）　赤色トマト　果実　生"
+    "officialName": "（トマト類）　赤色トマト　果実　生",
+    "imagePath": null
   },
   {
     "id": "084",
@@ -891,7 +961,8 @@
       "プチトマト"
     ],
     "mappingNote": "",
-    "officialName": "（トマト類）　赤色ミニトマト　果実　生"
+    "officialName": "（トマト類）　赤色ミニトマト　果実　生",
+    "imagePath": null
   },
   {
     "id": "085",
@@ -903,7 +974,8 @@
       "れたす"
     ],
     "mappingNote": "",
-    "officialName": "（レタス類）　レタス　土耕栽培　結球葉　生"
+    "officialName": "（レタス類）　レタス　土耕栽培　結球葉　生",
+    "imagePath": null
   },
   {
     "id": "023",
@@ -917,7 +989,8 @@
       "タマネギ"
     ],
     "mappingNote": "",
-    "officialName": "（たまねぎ類）　たまねぎ　りん茎　生"
+    "officialName": "（たまねぎ類）　たまねぎ　りん茎　生",
+    "imagePath": null
   },
   {
     "id": "022",
@@ -930,7 +1003,8 @@
       "ニンジン"
     ],
     "mappingNote": "",
-    "officialName": "（にんじん類）　にんじん　根　皮なし　生"
+    "officialName": "（にんじん類）　にんじん　根　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "026",
@@ -943,7 +1017,8 @@
       "ホウレンソウ"
     ],
     "mappingNote": "",
-    "officialName": "ほうれんそう　葉　通年平均　生"
+    "officialName": "ほうれんそう　葉　通年平均　生",
+    "imagePath": null
   },
   {
     "id": "025",
@@ -956,7 +1031,8 @@
       "コマツナ"
     ],
     "mappingNote": "",
-    "officialName": "こまつな　葉　生"
+    "officialName": "こまつな　葉　生",
+    "imagePath": null
   },
   {
     "id": "086",
@@ -969,7 +1045,8 @@
       "ハクサイ"
     ],
     "mappingNote": "",
-    "officialName": "はくさい　結球葉　生"
+    "officialName": "はくさい　結球葉　生",
+    "imagePath": null
   },
   {
     "id": "087",
@@ -982,7 +1059,8 @@
       "ダイコン"
     ],
     "mappingNote": "",
-    "officialName": "（だいこん類）　だいこん　根　皮なし　生"
+    "officialName": "（だいこん類）　だいこん　根　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "088",
@@ -995,7 +1073,8 @@
       "キュウリ"
     ],
     "mappingNote": "",
-    "officialName": "きゅうり　果実　生"
+    "officialName": "きゅうり　果実　生",
+    "imagePath": null
   },
   {
     "id": "089",
@@ -1007,7 +1086,8 @@
       "ぴーまん"
     ],
     "mappingNote": "",
-    "officialName": "（ピーマン類）　青ピーマン　果実　生"
+    "officialName": "（ピーマン類）　青ピーマン　果実　生",
+    "imagePath": null
   },
   {
     "id": "090",
@@ -1020,7 +1100,8 @@
       "パプリカ"
     ],
     "mappingNote": "",
-    "officialName": "（ピーマン類）　赤ピーマン　果実　生"
+    "officialName": "（ピーマン類）　赤ピーマン　果実　生",
+    "imagePath": null
   },
   {
     "id": "091",
@@ -1033,7 +1114,8 @@
       "ナス"
     ],
     "mappingNote": "",
-    "officialName": "（なす類）　なす　果実　生"
+    "officialName": "（なす類）　なす　果実　生",
+    "imagePath": null
   },
   {
     "id": "092",
@@ -1047,7 +1129,8 @@
       "南瓜"
     ],
     "mappingNote": "",
-    "officialName": "（かぼちゃ類）　西洋かぼちゃ　果実　生"
+    "officialName": "（かぼちゃ類）　西洋かぼちゃ　果実　生",
+    "imagePath": null
   },
   {
     "id": "093",
@@ -1061,7 +1144,8 @@
       "ねぎ"
     ],
     "mappingNote": "",
-    "officialName": "（ねぎ類）　根深ねぎ　葉　軟白　生"
+    "officialName": "（ねぎ類）　根深ねぎ　葉　軟白　生",
+    "imagePath": null
   },
   {
     "id": "094",
@@ -1074,7 +1158,8 @@
       "韮"
     ],
     "mappingNote": "",
-    "officialName": "（にら類）　にら　葉　生"
+    "officialName": "（にら類）　にら　葉　生",
+    "imagePath": null
   },
   {
     "id": "095",
@@ -1087,7 +1172,8 @@
       "ゴボウ"
     ],
     "mappingNote": "",
-    "officialName": "（ごぼう類）　ごぼう　根　生"
+    "officialName": "（ごぼう類）　ごぼう　根　生",
+    "imagePath": null
   },
   {
     "id": "096",
@@ -1100,7 +1186,8 @@
       "レンコン"
     ],
     "mappingNote": "",
-    "officialName": "れんこん　根茎　生"
+    "officialName": "れんこん　根茎　生",
+    "imagePath": null
   },
   {
     "id": "097",
@@ -1112,7 +1199,8 @@
       "おくら"
     ],
     "mappingNote": "",
-    "officialName": "オクラ　果実　生"
+    "officialName": "オクラ　果実　生",
+    "imagePath": null
   },
   {
     "id": "098",
@@ -1125,7 +1213,8 @@
       "エダマメ"
     ],
     "mappingNote": "",
-    "officialName": "えだまめ　ゆで"
+    "officialName": "えだまめ　ゆで",
+    "imagePath": null
   },
   {
     "id": "099",
@@ -1137,7 +1226,8 @@
       "アスパラ"
     ],
     "mappingNote": "",
-    "officialName": "アスパラガス　若茎　生"
+    "officialName": "アスパラガス　若茎　生",
+    "imagePath": null
   },
   {
     "id": "100",
@@ -1149,7 +1239,8 @@
       "かりふらわー"
     ],
     "mappingNote": "",
-    "officialName": "カリフラワー　花序　生"
+    "officialName": "カリフラワー　花序　生",
+    "imagePath": null
   },
   {
     "id": "101",
@@ -1161,7 +1252,8 @@
       "青梗菜"
     ],
     "mappingNote": "",
-    "officialName": "チンゲンサイ　葉　生"
+    "officialName": "チンゲンサイ　葉　生",
+    "imagePath": null
   },
   {
     "id": "102",
@@ -1173,7 +1265,8 @@
       "ずっきーに"
     ],
     "mappingNote": "",
-    "officialName": "ズッキーニ　果実　生"
+    "officialName": "ズッキーニ　果実　生",
+    "imagePath": null
   },
   {
     "id": "103",
@@ -1186,7 +1279,8 @@
       "コーン"
     ],
     "mappingNote": "",
-    "officialName": "（とうもろこし類）　スイートコーン　未熟種子　ゆで"
+    "officialName": "（とうもろこし類）　スイートコーン　未熟種子　ゆで",
+    "imagePath": null
   },
   {
     "id": "104",
@@ -1199,7 +1293,8 @@
       "大蒜"
     ],
     "mappingNote": "",
-    "officialName": "（にんにく類）　にんにく　りん茎　生"
+    "officialName": "（にんにく類）　にんにく　りん茎　生",
+    "imagePath": null
   },
   {
     "id": "105",
@@ -1212,7 +1307,8 @@
       "ショウガ"
     ],
     "mappingNote": "",
-    "officialName": "（しょうが類）　しょうが　根茎　皮なし　生"
+    "officialName": "（しょうが類）　しょうが　根茎　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "106",
@@ -1225,7 +1321,8 @@
       "エノキ"
     ],
     "mappingNote": "",
-    "officialName": "えのきたけ　生"
+    "officialName": "えのきたけ　生",
+    "imagePath": null
   },
   {
     "id": "029",
@@ -1238,7 +1335,8 @@
       "シメジ"
     ],
     "mappingNote": "",
-    "officialName": "（しめじ類）　ぶなしめじ　生"
+    "officialName": "（しめじ類）　ぶなしめじ　生",
+    "imagePath": null
   },
   {
     "id": "107",
@@ -1251,7 +1349,8 @@
       "マイタケ"
     ],
     "mappingNote": "",
-    "officialName": "まいたけ　生"
+    "officialName": "まいたけ　生",
+    "imagePath": null
   },
   {
     "id": "108",
@@ -1264,7 +1363,8 @@
       "シイタケ"
     ],
     "mappingNote": "",
-    "officialName": "しいたけ　生しいたけ　菌床栽培　生"
+    "officialName": "しいたけ　生しいたけ　菌床栽培　生",
+    "imagePath": null
   },
   {
     "id": "109",
@@ -1276,7 +1376,8 @@
       "えりんぎ"
     ],
     "mappingNote": "",
-    "officialName": "（ひらたけ類）　エリンギ　生"
+    "officialName": "（ひらたけ類）　エリンギ　生",
+    "imagePath": null
   },
   {
     "id": "110",
@@ -1288,7 +1389,8 @@
       "ナメコ"
     ],
     "mappingNote": "",
-    "officialName": "なめこ　株採り　生"
+    "officialName": "なめこ　株採り　生",
+    "imagePath": null
   },
   {
     "id": "111",
@@ -1300,7 +1402,8 @@
       "まっしゅるーむ"
     ],
     "mappingNote": "",
-    "officialName": "マッシュルーム　生"
+    "officialName": "マッシュルーム　生",
+    "imagePath": null
   },
   {
     "id": "015",
@@ -1314,7 +1417,8 @@
       "こめ"
     ],
     "mappingNote": "",
-    "officialName": "こめ　［水稲穀粒］　精白米　うるち米"
+    "officialName": "こめ　［水稲穀粒］　精白米　うるち米",
+    "imagePath": null
   },
   {
     "id": "112",
@@ -1326,7 +1430,8 @@
       "げんまい"
     ],
     "mappingNote": "",
-    "officialName": "こめ　［水稲穀粒］　玄米"
+    "officialName": "こめ　［水稲穀粒］　玄米",
+    "imagePath": null
   },
   {
     "id": "017",
@@ -1339,7 +1444,8 @@
       "えんばく"
     ],
     "mappingNote": "",
-    "officialName": "えんばく　オートミール"
+    "officialName": "えんばく　オートミール",
+    "imagePath": null
   },
   {
     "id": "113",
@@ -1352,7 +1458,8 @@
       "大麦"
     ],
     "mappingNote": "",
-    "officialName": "おおむぎ　押麦　乾"
+    "officialName": "おおむぎ　押麦　乾",
+    "imagePath": null
   },
   {
     "id": "016",
@@ -1364,7 +1471,8 @@
       "しょくぱん"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［パン類］　角形食パン　食パン"
+    "officialName": "こむぎ　［パン類］　角形食パン　食パン",
+    "imagePath": null
   },
   {
     "id": "114",
@@ -1376,7 +1484,8 @@
       "ぜんりゅうふんパン"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［パン類］　全粒粉パン"
+    "officialName": "こむぎ　［パン類］　全粒粉パン",
+    "imagePath": null
   },
   {
     "id": "115",
@@ -1388,7 +1497,8 @@
       "バターロール"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［パン類］　ロールパン"
+    "officialName": "こむぎ　［パン類］　ロールパン",
+    "imagePath": null
   },
   {
     "id": "018",
@@ -1400,7 +1510,8 @@
       "ウドン"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［うどん・そうめん類］　うどん　ゆで"
+    "officialName": "こむぎ　［うどん・そうめん類］　うどん　ゆで",
+    "imagePath": null
   },
   {
     "id": "116",
@@ -1413,7 +1524,8 @@
       "ソバ"
     ],
     "mappingNote": "",
-    "officialName": "そば　そば　ゆで"
+    "officialName": "そば　そば　ゆで",
+    "imagePath": null
   },
   {
     "id": "117",
@@ -1426,7 +1538,8 @@
       "スパゲティ"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾"
+    "officialName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾",
+    "imagePath": null
   },
   {
     "id": "118",
@@ -1439,7 +1552,8 @@
       "ラーメン"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［中華めん類］　中華めん　生"
+    "officialName": "こむぎ　［中華めん類］　中華めん　生",
+    "imagePath": null
   },
   {
     "id": "119",
@@ -1452,7 +1566,8 @@
       "ソーメン"
     ],
     "mappingNote": "",
-    "officialName": "こむぎ　［うどん・そうめん類］　そうめん・ひやむぎ　乾"
+    "officialName": "こむぎ　［うどん・そうめん類］　そうめん・ひやむぎ　乾",
+    "imagePath": null
   },
   {
     "id": "024",
@@ -1465,7 +1580,8 @@
       "馬鈴薯"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　生"
+    "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "120",
@@ -1478,7 +1594,8 @@
       "薩摩芋"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　生"
+    "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "121",
@@ -1491,7 +1608,8 @@
       "サトイモ"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　（さといも類）　さといも　球茎　生"
+    "officialName": "＜いも類＞　（さといも類）　さといも　球茎　生",
+    "imagePath": null
   },
   {
     "id": "122",
@@ -1504,7 +1622,8 @@
       "ナガイモ"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生"
+    "officialName": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生",
+    "imagePath": null
   },
   {
     "id": "123",
@@ -1516,7 +1635,8 @@
       "コンニャク"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　こんにゃく　板こんにゃく　精粉こんにゃく"
+    "officialName": "＜いも類＞　こんにゃく　板こんにゃく　精粉こんにゃく",
+    "imagePath": null
   },
   {
     "id": "124",
@@ -1528,7 +1648,8 @@
       "糸こんにゃく"
     ],
     "mappingNote": "",
-    "officialName": "＜いも類＞　こんにゃく　しらたき"
+    "officialName": "＜いも類＞　こんにゃく　しらたき",
+    "imagePath": null
   },
   {
     "id": "027",
@@ -1540,7 +1661,8 @@
       "ばなな"
     ],
     "mappingNote": "",
-    "officialName": "バナナ　生"
+    "officialName": "バナナ　生",
+    "imagePath": null
   },
   {
     "id": "028",
@@ -1553,7 +1675,8 @@
       "リンゴ"
     ],
     "mappingNote": "",
-    "officialName": "りんご　皮なし　生"
+    "officialName": "りんご　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "125",
@@ -1566,7 +1689,8 @@
       "グリーンキウイ"
     ],
     "mappingNote": "",
-    "officialName": "キウイフルーツ　緑肉種　生"
+    "officialName": "キウイフルーツ　緑肉種　生",
+    "imagePath": null
   },
   {
     "id": "126",
@@ -1579,7 +1703,8 @@
       "蜜柑"
     ],
     "mappingNote": "",
-    "officialName": "（かんきつ類）　うんしゅうみかん　じょうのう　普通　生"
+    "officialName": "（かんきつ類）　うんしゅうみかん　じょうのう　普通　生",
+    "imagePath": null
   },
   {
     "id": "127",
@@ -1591,7 +1716,8 @@
       "ネーブル"
     ],
     "mappingNote": "",
-    "officialName": "（かんきつ類）　オレンジ　ネーブル　砂じょう　生"
+    "officialName": "（かんきつ類）　オレンジ　ネーブル　砂じょう　生",
+    "imagePath": null
   },
   {
     "id": "128",
@@ -1604,7 +1730,8 @@
       "イチゴ"
     ],
     "mappingNote": "",
-    "officialName": "いちご　生"
+    "officialName": "いちご　生",
+    "imagePath": null
   },
   {
     "id": "129",
@@ -1616,7 +1743,8 @@
       "ぶるーべりー"
     ],
     "mappingNote": "",
-    "officialName": "ブルーベリー　生"
+    "officialName": "ブルーベリー　生",
+    "imagePath": null
   },
   {
     "id": "130",
@@ -1629,7 +1757,8 @@
       "パイン"
     ],
     "mappingNote": "",
-    "officialName": "パインアップル　生"
+    "officialName": "パインアップル　生",
+    "imagePath": null
   },
   {
     "id": "131",
@@ -1642,7 +1771,8 @@
       "ブドウ"
     ],
     "mappingNote": "",
-    "officialName": "ぶどう　皮なし　生"
+    "officialName": "ぶどう　皮なし　生",
+    "imagePath": null
   },
   {
     "id": "132",
@@ -1654,7 +1784,8 @@
       "ぐれーぷふるーつ"
     ],
     "mappingNote": "",
-    "officialName": "（かんきつ類）　グレープフルーツ　白肉種　砂じょう　生"
+    "officialName": "（かんきつ類）　グレープフルーツ　白肉種　砂じょう　生",
+    "imagePath": null
   },
   {
     "id": "133",
@@ -1666,7 +1797,8 @@
       "あぼかど"
     ],
     "mappingNote": "",
-    "officialName": "アボカド　生"
+    "officialName": "アボカド　生",
+    "imagePath": null
   },
   {
     "id": "134",
@@ -1678,7 +1810,8 @@
       "れもん"
     ],
     "mappingNote": "",
-    "officialName": "（かんきつ類）　レモン　全果　生"
+    "officialName": "（かんきつ類）　レモン　全果　生",
+    "imagePath": null
   },
   {
     "id": "030",
@@ -1690,7 +1823,8 @@
       "ワカメ"
     ],
     "mappingNote": "",
-    "officialName": "わかめ　乾燥わかめ　素干し　水戻し"
+    "officialName": "わかめ　乾燥わかめ　素干し　水戻し",
+    "imagePath": null
   },
   {
     "id": "135",
@@ -1702,7 +1836,8 @@
       "ヒジキ"
     ],
     "mappingNote": "",
-    "officialName": "ひじき　ほしひじき　ステンレス釜　ゆで"
+    "officialName": "ひじき　ほしひじき　ステンレス釜　ゆで",
+    "imagePath": null
   },
   {
     "id": "136",
@@ -1716,7 +1851,8 @@
       "海苔"
     ],
     "mappingNote": "",
-    "officialName": "あまのり　焼きのり"
+    "officialName": "あまのり　焼きのり",
+    "imagePath": null
   },
   {
     "id": "137",
@@ -1728,7 +1864,8 @@
       "モズク"
     ],
     "mappingNote": "",
-    "officialName": "（もずく類）　もずく　塩蔵　塩抜き"
+    "officialName": "（もずく類）　もずく　塩蔵　塩抜き",
+    "imagePath": null
   },
   {
     "id": "138",
@@ -1740,7 +1877,8 @@
       "メカブ"
     ],
     "mappingNote": "",
-    "officialName": "わかめ　めかぶわかめ　生"
+    "officialName": "わかめ　めかぶわかめ　生",
+    "imagePath": null
   },
   {
     "id": "139",
@@ -1752,7 +1890,8 @@
       "あーもんど"
     ],
     "mappingNote": "",
-    "officialName": "アーモンド　いり　無塩"
+    "officialName": "アーモンド　いり　無塩",
+    "imagePath": null
   },
   {
     "id": "140",
@@ -1765,7 +1904,8 @@
       "クルミ"
     ],
     "mappingNote": "",
-    "officialName": "くるみ　いり"
+    "officialName": "くるみ　いり",
+    "imagePath": null
   },
   {
     "id": "141",
@@ -1777,7 +1917,8 @@
       "カシュー"
     ],
     "mappingNote": "",
-    "officialName": "カシューナッツ　フライ　味付け"
+    "officialName": "カシューナッツ　フライ　味付け",
+    "imagePath": null
   },
   {
     "id": "142",
@@ -1790,7 +1931,8 @@
       "らっかせい"
     ],
     "mappingNote": "",
-    "officialName": "らっかせい　大粒種　いり"
+    "officialName": "らっかせい　大粒種　いり",
+    "imagePath": null
   },
   {
     "id": "143",
@@ -1803,7 +1945,8 @@
       "ゴマ"
     ],
     "mappingNote": "",
-    "officialName": "ごま　いり"
+    "officialName": "ごま　いり",
+    "imagePath": null
   },
   {
     "id": "144",
@@ -1816,7 +1959,8 @@
       "ピュアココア"
     ],
     "mappingNote": "",
-    "officialName": "＜コーヒー・ココア類＞　ココア　ピュアココア"
+    "officialName": "＜コーヒー・ココア類＞　ココア　ピュアココア",
+    "imagePath": null
   },
   {
     "id": "145",
@@ -1829,7 +1973,8 @@
       "ハチミツ"
     ],
     "mappingNote": "",
-    "officialName": "（その他）　はちみつ"
+    "officialName": "（その他）　はちみつ",
+    "imagePath": null
   },
   {
     "id": "146",
@@ -1841,7 +1986,8 @@
       "オリーブ油"
     ],
     "mappingNote": "",
-    "officialName": "（植物油脂類）　オリーブ油"
+    "officialName": "（植物油脂類）　オリーブ油",
+    "imagePath": null
   },
   {
     "id": "147",
@@ -1853,7 +1999,8 @@
       "ゴマ油"
     ],
     "mappingNote": "",
-    "officialName": "（植物油脂類）　ごま油"
+    "officialName": "（植物油脂類）　ごま油",
+    "imagePath": null
   },
   {
     "id": "148",
@@ -1867,7 +2014,8 @@
       "みそ"
     ],
     "mappingNote": "",
-    "officialName": "＜調味料類＞　（みそ類）　米みそ　淡色辛みそ"
+    "officialName": "＜調味料類＞　（みそ類）　米みそ　淡色辛みそ",
+    "imagePath": null
   },
   {
     "id": "149",
@@ -1881,7 +2029,8 @@
       "醤油"
     ],
     "mappingNote": "",
-    "officialName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ"
+    "officialName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ",
+    "imagePath": null
   },
   {
     "id": "150",
@@ -1894,6 +2043,7 @@
       "かつおぶし"
     ],
     "mappingNote": "",
-    "officialName": "＜魚類＞　（かつお類）　加工品　かつお節"
+    "officialName": "＜魚類＞　（かつお類）　加工品　かつお節",
+    "imagePath": null
   }
 ]

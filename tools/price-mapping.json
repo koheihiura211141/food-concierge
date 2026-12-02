@@ -1,0 +1,470 @@
+[
+  {
+    "foodId": "015",
+    "name": "白米",
+    "code": "1002",
+    "weight": 5000,
+    "basis": "edible",
+    "note": "コシヒカリ以外の単一原料米の参考値",
+    "type": "verified"
+  },
+  {
+    "foodId": "016",
+    "name": "食パン",
+    "code": "1021",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "018",
+    "name": "うどん",
+    "code": "1031",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "117",
+    "name": "スパゲッティ",
+    "code": "1042",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "044",
+    "name": "ロースハム",
+    "code": "1252",
+    "weight": 100,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "045",
+    "name": "ウインナー",
+    "code": "1261",
+    "weight": 100,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "011",
+    "name": "無糖ヨーグルト",
+    "code": "1333",
+    "weight": 400,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "060",
+    "name": "ツナ油漬け缶",
+    "code": "1173",
+    "weight": 70,
+    "basis": "edible",
+    "note": "液汁を含む栄養値と缶の内容量を対応",
+    "type": "verified"
+  },
+  {
+    "foodId": "077",
+    "name": "油揚げ",
+    "code": "1472",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "123",
+    "name": "こんにゃく",
+    "code": "1481",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "",
+    "type": "verified"
+  },
+  {
+    "foodId": "007",
+    "name": "納豆",
+    "code": "1473",
+    "weight": 135,
+    "basis": "edible",
+    "note": "調査銘柄は45g×3または50g×3。小さい135gを仮定した推定単価（統計から重量別内訳は取得不可）",
+    "type": "estimated"
+  },
+  {
+    "foodId": "148",
+    "name": "米みそ",
+    "code": "1631",
+    "weight": 750,
+    "basis": "edible",
+    "note": "米みその価格を淡色辛みその参考値へ対応（色の指定なし）",
+    "type": "estimated"
+  },
+  {
+    "foodId": "010",
+    "name": "普通牛乳",
+    "code": "1303",
+    "weight": 1032,
+    "basis": "edible",
+    "note": "1000mLを成分表備考の100mL=103.2gで換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "149",
+    "name": "こいくちしょうゆ",
+    "code": "1621",
+    "weight": 531.45,
+    "basis": "edible",
+    "note": "450mLを成分表備考の100mL=118.1gで換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "051",
+    "name": "マアジ",
+    "code": "1102",
+    "weight": 100,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "013",
+    "name": "マイワシ",
+    "code": "1103",
+    "weight": 100,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "052",
+    "name": "サンマ",
+    "code": "1108",
+    "weight": 100,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "065",
+    "name": "アサリ",
+    "code": "1131",
+    "weight": 100,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "020",
+    "name": "もやし",
+    "code": "1407",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "021",
+    "name": "ブロッコリー",
+    "code": "1409",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "099",
+    "name": "アスパラガス",
+    "code": "1410",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "120",
+    "name": "さつまいも",
+    "code": "1411",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "024",
+    "name": "じゃがいも",
+    "code": "1412",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "121",
+    "name": "里芋",
+    "code": "1413",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "095",
+    "name": "ごぼう",
+    "code": "1416",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "096",
+    "name": "れんこん",
+    "code": "1419",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "122",
+    "name": "長芋",
+    "code": "1420",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "105",
+    "name": "しょうが",
+    "code": "1421",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "092",
+    "name": "西洋かぼちゃ",
+    "code": "1433",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "088",
+    "name": "きゅうり",
+    "code": "1434",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "091",
+    "name": "なす",
+    "code": "1435",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "089",
+    "name": "ピーマン",
+    "code": "1437",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "108",
+    "name": "しいたけ",
+    "code": "1438",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "106",
+    "name": "えのき",
+    "code": "1442",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "029",
+    "name": "ぶなしめじ",
+    "code": "1443",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "028",
+    "name": "りんご",
+    "code": "1502",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "126",
+    "name": "みかん",
+    "code": "1511",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "127",
+    "name": "オレンジ",
+    "code": "1515",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "128",
+    "name": "いちご",
+    "code": "1571",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "027",
+    "name": "バナナ",
+    "code": "1581",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "125",
+    "name": "キウイフルーツ",
+    "code": "1582",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "133",
+    "name": "アボカド",
+    "code": "1583",
+    "weight": 1000,
+    "basis": "whole",
+    "note": "販売重量から成分表の標準廃棄率で可食部換算",
+    "type": "verified"
+  },
+  {
+    "foodId": "130",
+    "name": "パイナップル",
+    "code": "1584",
+    "weight": 1000,
+    "basis": "edible",
+    "note": "カットパインの販売重量のため丸ごとの廃棄率を適用しない",
+    "type": "verified"
+  },
+  {
+    "foodId": "005",
+    "name": "牛もも肉（赤身）",
+    "code": "1203",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "輸入牛の肩ロースまたはももの混合規格。もも赤肉専用の価格ではなく、脂身除去による歩留まり補正なし。"
+  },
+  {
+    "foodId": "042",
+    "name": "牛肩ロース肉",
+    "code": "1203",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "輸入牛の肩ロースまたはももの混合規格。肩ロース単独価格ではない。"
+  },
+  {
+    "foodId": "039",
+    "name": "豚バラ肉",
+    "code": "1211",
+    "weight": 100,
+    "basis": "edible",
+    "type": "verified",
+    "note": "国産豚バラの販売重量100g。"
+  },
+  {
+    "foodId": "053",
+    "name": "キハダマグロ",
+    "code": "1101",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "メバチまたはキハダの混合規格。キハダ単独価格ではない。刺身用のさく100g。"
+  },
+  {
+    "foodId": "012",
+    "name": "マサバ",
+    "code": "1107",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "マサバまたはゴマサバの混合規格。切り身100gを可食部100gと仮定。骨付き比率は未取得のため丸魚の廃棄率を流用しない。"
+  },
+  {
+    "foodId": "062",
+    "name": "スルメイカ",
+    "code": "1112",
+    "weight": 100,
+    "basis": "whole",
+    "type": "estimated",
+    "note": "スルメイカまたはヤリイカの混合規格。丸の販売重量をスルメイカの標準廃棄率で可食部換算。"
+  },
+  {
+    "foodId": "063",
+    "name": "マダコ",
+    "code": "1113",
+    "weight": 100,
+    "basis": "edible",
+    "type": "verified",
+    "note": "ゆでまたは蒸したマダコの販売重量100g。ゆでの栄養値に対応。"
+  },
+  {
+    "foodId": "059",
+    "name": "シラス干し",
+    "code": "1143",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "しらす干し（並）の乾燥度は指定なし。微乾燥品の参考値として対応。"
+  },
+  {
+    "foodId": "066",
+    "name": "ちくわ",
+    "code": "1152",
+    "weight": 100,
+    "basis": "edible",
+    "type": "verified",
+    "note": "焼きちくわの販売重量100g。煮込み用を除く。"
+  }
+]

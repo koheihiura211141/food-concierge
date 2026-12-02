@@ -1,0 +1,40 @@
+{
+  "retrievedDate": "2026-12-02",
+  "count": 64,
+  "verified": 54,
+  "estimated": 10,
+  "missing": 86,
+  "skipped": [],
+  "files": [
+    {
+      "file": "estat-tokyo-202611.xlsx",
+      "sha256": "ab852169a8af493946e93d568a9891919326135473898c5255278a647f96647e"
+    },
+    {
+      "file": "estat-fresh-202611.xlsx",
+      "sha256": "32cda7ff5a0486ea3d9a62ac47a3cbc5ef67ac1adcdde5f4e676ea184e1a5e58"
+    },
+    {
+      "file": "estat-specifications-202611.xlsx",
+      "sha256": "108f62f75d12172c6e107d6f7bfcf0cc78b9a747a874b7d14bc47c5b95b2f4b9"
+    },
+    {
+      "file": "maff-vegetables-202611.xlsx",
+      "sha256": "08311d0f5094702e3ac0ee6955f3bcb46b42e4ffd2a84e41f40e23227fa291fc"
+    },
+    {
+      "file": "maff-meat-202611.pdf",
+      "sha256": "941a8a54f0fba74a8c216f6ec7eef49bd99bc2a79ee7526fbcda4b4b8f45cc6d"
+    },
+    {
+      "file": "maff-processed-202611.pdf",
+      "sha256": "122df3bc9213c6d2a6697135c474a562bf5c0aef1d812aa4c3e2b7cda79a1133"
+    },
+    {
+      "file": "maff-fish-202611.pdf",
+      "sha256": "2e0ac39ee2a4d342db2b5115e877cc358321cdcfdf5dd28f994297ab56211ecb"
+    }
+  ],
+  "policy": "公的統計を可食部100gに換算。銘柄・状態・重量が対応できるもののみ登録。個人価格を優先。無関係な部位への転用なし。",
+  "datePolicy": "月次・旬別のdateは並べ替え用の期間末日。画面にはperiodLabelを表示し、個別の調査日と混同しない。"
+}

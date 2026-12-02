@@ -1,0 +1,49 @@
+{
+  "surveyStart": "2026-11-09",
+  "surveyEnd": "2026-11-11",
+  "retrievedDate": "2026-12-02",
+  "records": [
+    {
+      "name": "豚ロース肉",
+      "amount": 292,
+      "weight": 100,
+      "source": "農林水産省 食品価格動向調査（食肉・鶏卵）",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "file": "maff-meat-202611.pdf",
+      "specification": "豚肉（ロース）・原則国産",
+      "note": "国産ロース（部位・調理状態を対応）"
+    },
+    {
+      "name": "木綿豆腐",
+      "amount": 29.9,
+      "weight": 100,
+      "source": "農林水産省 食品価格動向調査（加工食品）",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/attach/pdf/gaiyou-146.pdf",
+      "file": "maff-processed-202611.pdf",
+      "specification": "木綿豆腐・並",
+      "note": "2026-11-17 18:15公表の訂正後29.9円/100gを採用"
+    },
+    {
+      "name": "鶏もも肉（皮あり）",
+      "amount": 156,
+      "weight": 100,
+      "type": "estimated",
+      "source": "農林水産省 食品価格動向調査（食肉・鶏卵）",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/attach/pdf/index-72.pdf",
+      "file": "maff-meat-202611.pdf",
+      "specification": "鶏肉（もも肉）・原則国産",
+      "note": "皮の有無が未指定の統計価格を皮ありに仮対応。皮なしへの転用や皮除去後の重量換算は行わない。"
+    },
+    {
+      "name": "ブリ",
+      "amount": 410,
+      "weight": 100,
+      "type": "estimated",
+      "source": "農林水産省 食品価格動向調査（魚介類）",
+      "sourceUrl": "https://www.maff.go.jp/j/zyukyu/anpo/kouri/k_gyuniku/fish/attach/pdf/index-60.pdf",
+      "file": "maff-fish-202611.pdf",
+      "specification": "ぶり（全国平均）",
+      "note": "ぶり全体の統計価格を成魚・生の参考値として対応。天然・養殖、切り身の骨などの内訳未取得。販売重量100gを可食部100gと仮定。"
+    }
+  ]
+}
