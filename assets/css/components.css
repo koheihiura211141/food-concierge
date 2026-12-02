@@ -31,3 +31,20 @@
 @media(max-width:767px){.purpose-image[src$="purpose-nutrition.png"]{height:143.85px}}
 @media(min-width:768px) and (max-width:1023px){.purpose-image[src$="purpose-saving.png"]{height:124px}.purpose-image[src$="purpose-fiber.png"]{height:118px}.purpose[href$="goal=nutrition"]{grid-template-columns:minmax(0,1fr) 100px;gap:10px}.purpose-image[src$="purpose-nutrition.png"]{height:102.9px}}
 @media(max-width:359px){.purpose[href$="goal=nutrition"]{grid-template-columns:minmax(0,1fr) 136px}.purpose-image[src$="purpose-nutrition.png"]{height:128.1px}}
+
+.search-details{margin:0 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0}.search-details>summary{display:flex;align-items:center;gap:8px;list-style:none;color:var(--green)}.search-details>summary::-webkit-details-marker{display:none}.search-details>summary::before{content:"＋"}.search-details[open]>summary::before{content:"−"}.search-details-body{padding-top:12px}.result-controls{margin-bottom:20px}.result-controls .field{margin-bottom:0}.result-controls p{margin:0;align-self:center}
+
+.search-sort{margin-bottom:20px}.search-sort .field{max-width:260px;margin-bottom:8px}.search-sort p{margin:0}
+
+.food-card{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px}.food-card .food-icon{min-height:48px;border-radius:10px}.food-card .food-icon .food-image{width:48px;height:48px}.food-card .food-tags{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-bottom:6px}.food-card .food-tags .tag{font-size:12px;font-weight:700;line-height:1.5;padding:2px 8px;white-space:nowrap}.food-card .food-tag-category{background:#276749;color:#fff;border:1px solid #276749;border-radius:4px;font-weight:700}.food-card .food-tag-nutrition{background:#eaf3ff;color:#204e78;border:1px solid #acc8e6;border-radius:999px}.food-card .food-tag-purpose{background:#f4edfa;color:#684184;border:1px solid #b49bc8;border-radius:4px}.food-card .food-state{margin-bottom:4px}.food-card .food-data{margin:4px 0;gap:4px 16px}.food-card .food-price-source{margin-bottom:6px}.food-card .food-info h3{margin-bottom:2px}
+
+/* タグの種類は形で、個々の意味は色で区別する。 */
+.food-card [data-food-tag="高タンパク"]{background:#ffe5e5;color:#701c28;border-color:#df9da4}
+.food-card [data-food-tag="低脂質"]{background:#e2f4ff;color:#104463;border-color:#8cc4e2}
+.food-card [data-food-tag="低カロリー"]{background:#e1f5f0;color:#0d4c40;border-color:#82c5b6}
+.food-card [data-food-tag="食物繊維"]{background:#f0f4d8;color:#3d4910;border-color:#b6c779}
+.food-card [data-food-tag="筋トレ"]{background:#ffead7;color:#69300b;border-color:#dca36e}
+.food-card [data-food-tag="ダイエット"]{background:#e7edff;color:#2a396e;border-color:#9fafe1}
+.food-card [data-food-tag="ビタミン補給"]{background:#fff4cc;color:#5c4200;border-color:#d5b34f}
+.food-card [data-food-tag="ミネラル補給"]{background:#f0e6fa;color:#542c70;border-color:#bd9bd5}
+.food-card [data-food-tag="エネルギー補給"]{background:#fce3ef;color:#6d2445;border-color:#d69ab5}

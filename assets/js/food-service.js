@@ -14,7 +14,29 @@ export function withPrices(foods,purchases=[]){return foods.map(f=>{const p=purc
 export function rank(foods,key='protein'){return foods.map(f=>({...f,value:key==='price'?(positive(f.price)?f.price:null):key==='proteinCost'?proteinCost(f.price,f.protein):nutrientPer100(f[key],f.price)})).filter(f=>f.value!==null).sort((a,b)=>((key==='price'||key==='proteinCost')?a.value-b.value:b.value-a.value)||a.id.localeCompare(b.id))}
 export function rankNutrition(foods,key='protein'){if(!nutrients[key])return [];return foods.filter(f=>nutrient(f[key])).map(f=>({...f,value:f[key]})).sort((a,b)=>b.value-a.value||a.id.localeCompare(b.id))}
 const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
-export function filterFoods(foods,c){const has=v=>v!==''&&v!==undefined&&v!==null;const excluded=String(c.excluded??'').split(/[,、\s]+/).filter(Boolean).map(normalize);const words=normalize(c.q).trim().split(/\s+/).filter(Boolean);return foods.filter(f=>{const text=normalize([f.name,f.officialName,...(f.aliases??[]),...(f.tags??[]),f.state].join(' '));return words.every(w=>text.includes(w))&&(!c.category||f.category===c.category)&&!excluded.some(x=>normalize([f.name,...(f.aliases??[])].join(' ')).includes(x))&&(!has(c.maxPrice)||positive(f.price)&&f.price<=Number(c.maxPrice))&&(!has(c.minProtein)||nutrient(f.protein)&&f.protein>=Number(c.minProtein))&&(!has(c.maxCalories)||nutrient(f.energy)&&f.energy<=Number(c.maxCalories))&&(!has(c.maxFat)||nutrient(f.fat)&&f.fat<=Number(c.maxFat))&&(!has(c.minFiber)||nutrient(f.fiber)&&f.fiber>=Number(c.minFiber))})}
+export function filterFoods(foods,c){const has=v=>v!==''&&v!==undefined&&v!==null;const excluded=String(c.excluded??'').split(/[,、\s]+/).filter(Boolean).map(normalize);const words=normalize(c.q).trim().split(/\s+/).filter(Boolean);return foods.filter(f=>{const text=normalize([f.name,f.officialName,...(f.aliases??[]),...(f.tags??[]),f.state].join(' '));return words.every(w=>text.includes(w))&&(!c.category||f.category===c.category)&&!(Array.isArray(c.excludedCategories)&&c.excludedCategories.includes(f.category))&&!excluded.some(x=>normalize([f.name,...(f.aliases??[])].join(' ')).includes(x))&&(!has(c.maxPrice)||positive(f.price)&&f.price<=Number(c.maxPrice))&&(!has(c.minProtein)||nutrient(f.protein)&&f.protein>=Number(c.minProtein))&&(!has(c.maxCalories)||nutrient(f.energy)&&f.energy<=Number(c.maxCalories))&&(!has(c.maxFat)||nutrient(f.fat)&&f.fat<=Number(c.maxFat))&&(!has(c.minFiber)||nutrient(f.fiber)&&f.fiber>=Number(c.minFiber))})}
 export function recommend(foods,c){const goal=goals[c.goal]?c.goal:'protein';const key=goal==='nutrition'?(['calcium','iron','vitaminC'].includes(c.nutrient)?c.nutrient:'calcium'):goal==='fiber'?'fiber':'protein';const cost=goal==='saving'||c.evaluation==='cost';return filterFoods(foods,c).filter(f=>goal==='diet'?positive(f.energy)&&nutrient(f.protein)&&nutrient(f.fat):goal==='saving'?positive(f.price):nutrient(f[key])&&(!cost||positive(f.price))).map(f=>{const score=goal==='saving'?1/f.price:goal==='diet'?(f.protein+1)/(f.energy*(1+f.fat/10)):cost?nutrientPer100(f[key],f.price):f[key];return {...f,score,reason:goal==='saving'?'100gあたり'+format(f.price)+'円。価格の低い順で提案。':goal==='diet'?'100gあたり'+format(f.energy)+'kcal・タンパク質'+format(f.protein)+'g・脂質'+format(f.fat)+'g。タンパク質密度と脂質で評価。':(cost?'100円あたり':'可食部100gあたり')+nutrients[key][0]+format(score)+nutrients[key][1]+'。'+(cost?'価格あたりの栄養量':'栄養含有量')+'で評価。'}}).filter(f=>Number.isFinite(f.score)).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id))}
 export function format(n,d=1){return typeof n==='number'&&Number.isFinite(n)?n.toLocaleString('ja-JP',{maximumFractionDigits:d}):'未取得'}
 export function nutritionText(f,key){const status=f.nutritionQualifiers?.[key];if(status==='trace'||status==='estimated-trace')return 'Tr（微量）';if(!nutrient(f[key]))return '未収載';return format(f[key],3)+(status==='official-estimated'?'（公式推計）':'')}
+
+export const avoidanceOptions={fat:'脂質',energy:'カロリー',salt:'塩分',carbohydrate:'炭水化物'};
+export function prioritizeLowerNutrients(foods,selected=[]){
+ const keys=[...new Set(Array.isArray(selected)?selected:[])].filter(k=>Object.hasOwn(avoidanceOptions,k));
+ if(!keys.length)return foods;
+ const maxima=Object.fromEntries(keys.map(k=>[k,Math.max(0,...foods.filter(f=>nutrient(f[k])).map(f=>f[k]))]));
+ return foods.map((f,index)=>({f,index,burden:keys.every(k=>nutrient(f[k]))?keys.reduce((sum,k)=>sum+(maxima[k]?f[k]/maxima[k]:0),0)/keys.length:Infinity})).sort((a,b)=>a.burden-b.burden||a.index-b.index).map(({f})=>f);
+}
+
+export const searchSortOptions={recommended:'おすすめ順',price:'価格が安い順',cost:'栄養コスパ順',name:'食材名順'};
+export function searchCostNutrient(goal){return goal==='fiber'?'fiber':goal==='nutrition'?'calcium':goal==='saving'?'energy':'protein'}
+export function sortSearchResults(foods,c){
+ const filtered=filterFoods(foods,c);
+ const nameOrder=(a,b)=>a.name.localeCompare(b.name,'ja')||a.id.localeCompare(b.id);
+ if(c.sort==='name')return filtered.slice().sort(nameOrder);
+ if(c.sort==='price')return filtered.slice().sort((a,b)=>{const pa=positive(a.price)?a.price:null;const pb=positive(b.price)?b.price:null;return pa===null?(pb===null?nameOrder(a,b):1):pb===null?-1:pa-pb||nameOrder(a,b)});
+ if(c.sort==='cost'){
+  const key=searchCostNutrient(c.goal);
+  return filtered.map(f=>({f,value:nutrientPer100(f[key],f.price)})).sort((a,b)=>a.value===null?(b.value===null?nameOrder(a.f,b.f):1):b.value===null?-1:b.value-a.value||nameOrder(a.f,b.f)).map(({f})=>f);
+ }
+ return prioritizeLowerNutrients(recommend(foods,{...c,evaluation:'nutrition'}),c.avoidNutrients);
+}

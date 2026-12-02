@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "food-001",
+    "name": "鶏むね肉（皮なし）",
+    "category": "肉類",
+    "image": "images/food-001.webp",
+    "status": "available",
+    "source": "新鮮な鶏むね肉のクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-002",
+    "name": "鶏むね肉（皮あり）",
+    "category": "肉類",
+    "image": "images/food-002.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 1)",
+    "note": "皮付きの外観。部位の厳密な確認は必要。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-003",
+    "name": "鶏もも肉（皮なし）",
+    "category": "肉類",
+    "image": "images/food-003.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_studio_food_photo_a_sing.png",
+    "note": "皮なしの外観要確認"
+  },
+  {
+    "id": "food-004",
+    "name": "鶏もも肉（皮あり）",
+    "category": "肉類",
+    "image": "images/food-004.webp",
+    "status": "available",
+    "source": "生鶏もも肉の接写.png",
+    "note": ""
+  },
+  {
+    "id": "food-005",
+    "name": "鶏ささみ",
+    "category": "肉類",
+    "image": "images/food-005.webp",
+    "status": "available",
+    "source": "生のささみクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-006",
+    "name": "鶏ひき肉",
+    "category": "肉類",
+    "image": "images/food-006.webp",
+    "status": "available",
+    "source": "鶏ひき肉のクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-007",
+    "name": "鶏手羽元",
+    "category": "肉類",
+    "image": "images/food-007.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 2)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-008",
+    "name": "鶏レバー",
+    "category": "肉類",
+    "image": "images/food-008.webp",
+    "status": "review",
+    "source": "新鮮な鶏レバーの山.png",
+    "note": "鶏レバーの形状確認"
+  },
+  {
+    "id": "food-009",
+    "name": "砂肝",
+    "category": "肉類",
+    "image": "images/food-009.webp",
+    "status": "available",
+    "source": "白背景に並ぶ鶏砂肝の山.png",
+    "note": ""
+  },
+  {
+    "id": "food-010",
+    "name": "豚ヒレ肉",
+    "category": "肉類",
+    "image": "images/food-010.webp",
+    "status": "available",
+    "source": "白背景に置かれた豚ヒレ肉.png",
+    "note": ""
+  },
+  {
+    "id": "food-011",
+    "name": "豚ロース肉",
+    "category": "肉類",
+    "image": "images/food-011.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_style_food_close_u.png",
+    "note": ""
+  },
+  {
+    "id": "food-012",
+    "name": "豚もも肉",
+    "category": "肉類",
+    "image": "images/food-012.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 3)",
+    "note": "豚もも肉の部位は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-013",
+    "name": "豚バラ肉",
+    "category": "肉類",
+    "image": "images/food-013.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_photograph_of_raw_pork_belly_s.png",
+    "note": ""
+  },
+  {
+    "id": "food-014",
+    "name": "豚肩ロース肉",
+    "category": "肉類",
+    "image": "images/food-014.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 4)",
+    "note": "豚肩ロース肉の部位は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-015",
+    "name": "豚ひき肉",
+    "category": "肉類",
+    "image": "images/food-015.webp",
+    "status": "available",
+    "source": "生豚ひき肉のクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-016",
+    "name": "牛もも肉（赤身）",
+    "category": "肉類",
+    "image": "images/food-016.webp",
+    "status": "available",
+    "source": "白背景に置かれた生牛肉の塊.png",
+    "note": ""
+  },
+  {
+    "id": "food-017",
+    "name": "牛肩ロース肉",
+    "category": "肉類",
+    "image": "images/food-017.webp",
+    "status": "review",
+    "source": "a_clean_studio_style_photo_of_a_single_raw_beef_st.png",
+    "note": "部位要確認"
+  },
+  {
+    "id": "food-018",
+    "name": "牛ひき肉",
+    "category": "肉類",
+    "image": "images/food-018.webp",
+    "status": "available",
+    "source": "a_close_up_high_resolution_food_product_photo_on.png",
+    "note": ""
+  },
+  {
+    "id": "food-019",
+    "name": "ロースハム",
+    "category": "肉類",
+    "image": "images/food-019.webp",
+    "status": "available",
+    "source": "薄切りハムの重なり.png",
+    "note": ""
+  },
+  {
+    "id": "food-020",
+    "name": "ウインナー",
+    "category": "肉類",
+    "image": "images/food-020.webp",
+    "status": "available",
+    "source": "艶やかなソーセージの積み重ね.png",
+    "note": ""
+  },
+  {
+    "id": "food-021",
+    "name": "マサバ",
+    "category": "魚介類",
+    "image": "images/food-021.webp",
+    "status": "review",
+    "source": "鯖の銀鱗フィレ.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-022",
+    "name": "サバ水煮缶",
+    "category": "魚介類",
+    "image": "images/food-022.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_product_photo_on_a_white.png",
+    "note": ""
+  },
+  {
+    "id": "food-023",
+    "name": "サバ味噌煮缶",
+    "category": "魚介類",
+    "image": "images/food-023.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 5)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-024",
+    "name": "シロサケ",
+    "category": "魚介類",
+    "image": "images/food-024.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_food_photo_on_a_plain_whi.png",
+    "note": "鮭の切り身。シロサケか判別不可"
+  },
+  {
+    "id": "food-025",
+    "name": "ギンザケ",
+    "category": "魚介類",
+    "image": "images/food-025.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 1, col 6)",
+    "note": "銀鮭の切り身イメージ。魚種は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-026",
+    "name": "マイワシ",
+    "category": "魚介類",
+    "image": "images/food-026.webp",
+    "status": "review",
+    "source": "a_clean_studio_style_photo_of_a_single_whole_sardi.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-027",
+    "name": "イワシ水煮缶",
+    "category": "魚介類",
+    "image": "images/food-027.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 1)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-028",
+    "name": "マアジ",
+    "category": "魚介類",
+    "image": "images/food-028.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_studio_photograph_of_a_si.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-029",
+    "name": "サンマ",
+    "category": "魚介類",
+    "image": "images/food-029.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 2)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-030",
+    "name": "キハダマグロ",
+    "category": "魚介類",
+    "image": "images/food-030.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_food_photo_on_a_pale_whit.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-031",
+    "name": "カツオ",
+    "category": "魚介類",
+    "image": "images/food-031.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_photo_on_a_pure_white_backgrou.png",
+    "note": ""
+  },
+  {
+    "id": "food-032",
+    "name": "マダラ",
+    "category": "魚介類",
+    "image": "images/food-032.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_studio_photograph_on_a_pu.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-033",
+    "name": "ブリ",
+    "category": "魚介類",
+    "image": "images/food-033.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_food_photograph_on.png",
+    "note": ""
+  },
+  {
+    "id": "food-034",
+    "name": "カレイ",
+    "category": "魚介類",
+    "image": "images/food-034.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 3)",
+    "note": "カレイの切り身イメージ。魚種は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-035",
+    "name": "ホッケ",
+    "category": "魚介類",
+    "image": "images/food-035.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 4)",
+    "note": "開きの干物風。登録データの調理状態と要照合。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-036",
+    "name": "シラス干し",
+    "category": "魚介類",
+    "image": "images/food-036.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 5)",
+    "note": "しらすの乾燥度は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-037",
+    "name": "ツナ水煮缶",
+    "category": "魚介類",
+    "image": "images/food-037.webp",
+    "status": "available",
+    "source": "a_clean_high_detail_studio_food_product_photo_on.png",
+    "note": ""
+  },
+  {
+    "id": "food-038",
+    "name": "ツナ油漬け缶",
+    "category": "魚介類",
+    "image": "images/food-038.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 2, col 6)",
+    "note": "油漬けか水煮か画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-039",
+    "name": "ブラックタイガー",
+    "category": "魚介類",
+    "image": "images/food-039.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 1)",
+    "note": "むきエビのイメージ。ブラックタイガーの種別は画像のみでは断定不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-040",
+    "name": "スルメイカ",
+    "category": "魚介類",
+    "image": "images/food-040.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_studio_style_photo_of_a_r.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-041",
+    "name": "マダコ",
+    "category": "魚介類",
+    "image": "images/food-041.webp",
+    "status": "review",
+    "source": "a_clean_high_resolution_studio_food_photo_a_whol.png",
+    "note": "魚種要確認"
+  },
+  {
+    "id": "food-042",
+    "name": "ホタテ",
+    "category": "魚介類",
+    "image": "images/food-042.webp",
+    "status": "review",
+    "source": "a_crisp_high_resolution_food_product_photo_on_a_c.png",
+    "note": "可食部の状態要確認"
+  },
+  {
+    "id": "food-043",
+    "name": "アサリ",
+    "category": "魚介類",
+    "image": "images/food-043.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 2)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-044",
+    "name": "ちくわ",
+    "category": "魚介類",
+    "image": "images/food-044.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_product_style_food_photo.png",
+    "note": ""
+  },
+  {
+    "id": "food-045",
+    "name": "鶏卵（全卵）",
+    "category": "卵・乳製品",
+    "image": "images/food-045.webp",
+    "status": "available",
+    "source": "素朴な四つの生卵.png",
+    "note": ""
+  },
+  {
+    "id": "food-046",
+    "name": "卵白",
+    "category": "卵・乳製品",
+    "image": "images/food-046.webp",
+    "status": "available",
+    "source": "imagegen.png",
+    "note": ""
+  },
+  {
+    "id": "food-047",
+    "name": "卵黄",
+    "category": "卵・乳製品",
+    "image": "images/food-047.webp",
+    "status": "review",
+    "source": "透明な器に並ぶ生卵の黄身.png",
+    "note": "卵白が少量残る"
+  },
+  {
+    "id": "food-048",
+    "name": "普通牛乳",
+    "category": "卵・乳製品",
+    "image": "images/food-048.webp",
+    "status": "available",
+    "source": "白いミルク入り透明グラス.png",
+    "note": ""
+  },
+  {
+    "id": "food-049",
+    "name": "低脂肪牛乳",
+    "category": "卵・乳製品",
+    "image": "images/food-049.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 3)",
+    "note": "低脂肪か画像のみでは判別不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-050",
+    "name": "無糖ヨーグルト",
+    "category": "卵・乳製品",
+    "image": "images/food-050.webp",
+    "status": "review",
+    "source": "白い器に盛られた濃厚ヨーグルト.png",
+    "note": "無糖か画像から判別不可"
+  },
+  {
+    "id": "food-051",
+    "name": "低脂肪ヨーグルト（無糖）",
+    "category": "卵・乳製品",
+    "image": "images/food-051.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 4)",
+    "note": "低脂肪・無糖か画像のみでは判別不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-052",
+    "name": "プロセスチーズ",
+    "category": "卵・乳製品",
+    "image": "images/food-052.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_food_still_life_on_a_whi.png",
+    "note": ""
+  },
+  {
+    "id": "food-053",
+    "name": "カッテージチーズ",
+    "category": "卵・乳製品",
+    "image": "images/food-053.webp",
+    "status": "available",
+    "source": "白磁の器に盛られたカッテージチーズ.png",
+    "note": ""
+  },
+  {
+    "id": "food-054",
+    "name": "モッツァレラチーズ",
+    "category": "卵・乳製品",
+    "image": "images/food-054.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_photo_on_a_white_background_c.png",
+    "note": ""
+  },
+  {
+    "id": "food-055",
+    "name": "木綿豆腐",
+    "category": "豆類・大豆製品",
+    "image": "images/food-055.webp",
+    "status": "available",
+    "source": "白い皿の木綿豆腐.png",
+    "note": ""
+  },
+  {
+    "id": "food-056",
+    "name": "絹ごし豆腐",
+    "category": "豆類・大豆製品",
+    "image": "images/food-056.webp",
+    "status": "available",
+    "source": "白い皿に盛られた絹ごし豆腐.png",
+    "note": ""
+  },
+  {
+    "id": "food-057",
+    "name": "納豆",
+    "category": "豆類・大豆製品",
+    "image": "images/food-057.webp",
+    "status": "available",
+    "source": "白い器に盛られた納豆.png",
+    "note": ""
+  },
+  {
+    "id": "food-058",
+    "name": "ひきわり納豆",
+    "category": "豆類・大豆製品",
+    "image": "images/food-058.webp",
+    "status": "available",
+    "source": "ひきわり納豆の白磁ボウル盛り.png",
+    "note": ""
+  },
+  {
+    "id": "food-059",
+    "name": "大豆（水煮）",
+    "category": "豆類・大豆製品",
+    "image": "images/food-059.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 5)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-060",
+    "name": "厚揚げ",
+    "category": "豆類・大豆製品",
+    "image": "images/food-060.webp",
+    "status": "available",
+    "source": "a_crisp_studio_food_photo_on_a_clean_white_backgro.png",
+    "note": ""
+  },
+  {
+    "id": "food-061",
+    "name": "油揚げ",
+    "category": "豆類・大豆製品",
+    "image": "images/food-061.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_product_shot_on_a_white_backgr.png",
+    "note": ""
+  },
+  {
+    "id": "food-062",
+    "name": "高野豆腐",
+    "category": "豆類・大豆製品",
+    "image": "images/food-062.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_style_food_product.png",
+    "note": ""
+  },
+  {
+    "id": "food-063",
+    "name": "おから",
+    "category": "豆類・大豆製品",
+    "image": "images/food-063.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_photo_of_food_on_a_plain.png",
+    "note": ""
+  },
+  {
+    "id": "food-064",
+    "name": "無調整豆乳",
+    "category": "豆類・大豆製品",
+    "image": "images/food-064.webp",
+    "status": "review",
+    "source": "a_clean_minimalist_studio_photograph_of_a_single.png",
+    "note": "無調整か画像から判別不可"
+  },
+  {
+    "id": "food-065",
+    "name": "きな粉",
+    "category": "豆類・大豆製品",
+    "image": "images/food-065.webp",
+    "status": "available",
+    "source": "a_clean_well_lit_food_product_photo_on_a_white_ba.png",
+    "note": ""
+  },
+  {
+    "id": "food-066",
+    "name": "あずき（ゆで）",
+    "category": "豆類・大豆製品",
+    "image": "images/food-066.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 3, col 6)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-067",
+    "name": "キャベツ",
+    "category": "野菜類",
+    "image": "images/food-067.webp",
+    "status": "available",
+    "source": "新鮮なキャベツの断面撮影.png",
+    "note": ""
+  },
+  {
+    "id": "food-068",
+    "name": "もやし",
+    "category": "野菜類",
+    "image": "images/food-068.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_close_up_photo_of_a_pile.png",
+    "note": ""
+  },
+  {
+    "id": "food-069",
+    "name": "ブロッコリー",
+    "category": "野菜類",
+    "image": "images/food-069.webp",
+    "status": "available",
+    "source": "新鮮なブロッコリーのクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-070",
+    "name": "トマト",
+    "category": "野菜類",
+    "image": "images/food-070.webp",
+    "status": "available",
+    "source": "水滴きらめく完熟トマト.png",
+    "note": ""
+  },
+  {
+    "id": "food-071",
+    "name": "ミニトマト",
+    "category": "野菜類",
+    "image": "images/food-071.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_photo_of_a_cluster.png",
+    "note": ""
+  },
+  {
+    "id": "food-072",
+    "name": "レタス",
+    "category": "野菜類",
+    "image": "images/food-072.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_close_up_photo_of_a_head_of_l.png",
+    "note": ""
+  },
+  {
+    "id": "food-073",
+    "name": "たまねぎ",
+    "category": "野菜類",
+    "image": "images/food-073.webp",
+    "status": "available",
+    "source": "a_crisp_high_resolution_studio_style_close_up_of.png",
+    "note": ""
+  },
+  {
+    "id": "food-074",
+    "name": "にんじん",
+    "category": "野菜類",
+    "image": "images/food-074.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_food_photograph_two_fresh_or.png",
+    "note": ""
+  },
+  {
+    "id": "food-075",
+    "name": "ほうれん草",
+    "category": "野菜類",
+    "image": "images/food-075.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_close_up_of_a_bunch_of_fresh.png",
+    "note": ""
+  },
+  {
+    "id": "food-076",
+    "name": "小松菜",
+    "category": "野菜類",
+    "image": "images/food-076.webp",
+    "status": "review",
+    "source": "a_clean_high_key_studio_photo_of_a_fresh_bunch_of.png",
+    "note": "小松菜とチンゲンサイの識別要確認"
+  },
+  {
+    "id": "food-077",
+    "name": "白菜",
+    "category": "野菜類",
+    "image": "images/food-077.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_food_product_photo_on_a_white.png",
+    "note": ""
+  },
+  {
+    "id": "food-078",
+    "name": "大根",
+    "category": "野菜類",
+    "image": "images/food-078.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_photo_of_a_single_whole_d.png",
+    "note": ""
+  },
+  {
+    "id": "food-079",
+    "name": "きゅうり",
+    "category": "野菜類",
+    "image": "images/food-079.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 1)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-080",
+    "name": "ピーマン",
+    "category": "野菜類",
+    "image": "images/food-080.webp",
+    "status": "available",
+    "source": "a_crisp_high_resolution_studio_product_photo_clo.png",
+    "note": ""
+  },
+  {
+    "id": "food-081",
+    "name": "赤パプリカ",
+    "category": "野菜類",
+    "image": "images/food-081.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_close_up_studio_photo_of.png",
+    "note": ""
+  },
+  {
+    "id": "food-082",
+    "name": "なす",
+    "category": "野菜類",
+    "image": "images/food-082.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_style_photo_of_a_s.png",
+    "note": ""
+  },
+  {
+    "id": "food-083",
+    "name": "西洋かぼちゃ",
+    "category": "野菜類",
+    "image": "images/food-083.webp",
+    "status": "available",
+    "source": "a_high_resolution_studio_style_photo_of_a_whole_ka.png",
+    "note": ""
+  },
+  {
+    "id": "food-084",
+    "name": "長ねぎ",
+    "category": "野菜類",
+    "image": "images/food-084.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_photo_on_a_plain_white_ba.png",
+    "note": ""
+  },
+  {
+    "id": "food-085",
+    "name": "ニラ",
+    "category": "野菜類",
+    "image": "images/food-085.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_style_photo_of_a_b.png",
+    "note": ""
+  },
+  {
+    "id": "food-086",
+    "name": "ごぼう",
+    "category": "野菜類",
+    "image": "images/food-086.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_product_photo_several_long_bu.png",
+    "note": ""
+  },
+  {
+    "id": "food-087",
+    "name": "れんこん",
+    "category": "野菜類",
+    "image": "images/food-087.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_close_up_studio_food_phot.png",
+    "note": ""
+  },
+  {
+    "id": "food-088",
+    "name": "オクラ",
+    "category": "野菜類",
+    "image": "images/food-088.webp",
+    "status": "available",
+    "source": "a_clean_studio_close_up_food_photograph_on_a_white.png",
+    "note": ""
+  },
+  {
+    "id": "food-089",
+    "name": "枝豆",
+    "category": "野菜類",
+    "image": "images/food-089.webp",
+    "status": "available",
+    "source": "a_crisp_high_resolution_food_still_life_on_a_clea.png",
+    "note": ""
+  },
+  {
+    "id": "food-090",
+    "name": "アスパラガス",
+    "category": "野菜類",
+    "image": "images/food-090.webp",
+    "status": "available",
+    "source": "a_clean_studio_food_photo_of_a_bunch_of_fresh_gree.png",
+    "note": ""
+  },
+  {
+    "id": "food-091",
+    "name": "カリフラワー",
+    "category": "野菜類",
+    "image": "images/food-091.webp",
+    "status": "available",
+    "source": "a_crisp_high_resolution_studio_style_food_photo.png",
+    "note": ""
+  },
+  {
+    "id": "food-092",
+    "name": "チンゲンサイ",
+    "category": "野菜類",
+    "image": "images/food-092.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_food_photo_on_a_wh.png",
+    "note": ""
+  },
+  {
+    "id": "food-093",
+    "name": "ズッキーニ",
+    "category": "野菜類",
+    "image": "images/food-093.webp",
+    "status": "available",
+    "source": "a_clean_studio_product_photo_on_a_white_background.png",
+    "note": ""
+  },
+  {
+    "id": "food-094",
+    "name": "スイートコーン",
+    "category": "野菜類",
+    "image": "images/food-094.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_lit_food_still_li.png",
+    "note": ""
+  },
+  {
+    "id": "food-095",
+    "name": "にんにく",
+    "category": "野菜類",
+    "image": "images/food-095.webp",
+    "status": "available",
+    "source": "a_clean_high_key_studio_food_photo_on_a_white_bac.png",
+    "note": ""
+  },
+  {
+    "id": "food-096",
+    "name": "しょうが",
+    "category": "野菜類",
+    "image": "images/food-096.webp",
+    "status": "available",
+    "source": "a_clean_bright_studio_style_grid_collage_of_fres.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-097",
+    "name": "えのき",
+    "category": "きのこ類",
+    "image": "images/food-097.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-098",
+    "name": "ぶなしめじ",
+    "category": "きのこ類",
+    "image": "images/food-098.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-099",
+    "name": "まいたけ",
+    "category": "きのこ類",
+    "image": "images/food-099.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-100",
+    "name": "しいたけ",
+    "category": "きのこ類",
+    "image": "images/food-100.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-101",
+    "name": "エリンギ",
+    "category": "きのこ類",
+    "image": "images/food-101.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-102",
+    "name": "なめこ",
+    "category": "きのこ類",
+    "image": "images/food-102.webp",
+    "status": "available",
+    "source": "a_clean_infographic_style_grid_collage_on_a_white.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-103",
+    "name": "マッシュルーム",
+    "category": "きのこ類",
+    "image": "images/food-103.webp",
+    "status": "available",
+    "source": "a_clean_infographic_style_grid_collage_on_a_white.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-104",
+    "name": "白米",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-104.webp",
+    "status": "review",
+    "source": "a_clean_bright_evenly_lit_grid_collage_on_a_whit.png (row 6, col 1)",
+    "note": "炊飯済み白米の参考画像。整列画像から切り出し・拡大。生米が登録対象なら要差し替え。"
+  },
+  {
+    "id": "food-105",
+    "name": "玄米",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-105.webp",
+    "status": "available",
+    "source": "玄米を盛った陶器のボウル.png",
+    "note": ""
+  },
+  {
+    "id": "food-106",
+    "name": "オートミール",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-106.webp",
+    "status": "available",
+    "source": "白い器に盛ったオート麦フレーク.png",
+    "note": ""
+  },
+  {
+    "id": "food-107",
+    "name": "押し麦",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-107.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 2)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-108",
+    "name": "食パン",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-108.webp",
+    "status": "available",
+    "source": "ふんわり厚切り食パンの風景.png",
+    "note": ""
+  },
+  {
+    "id": "food-109",
+    "name": "全粒粉パン",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-109.webp",
+    "status": "available",
+    "source": "オーツと種入り全粒粉パンの重なり.png",
+    "note": ""
+  },
+  {
+    "id": "food-110",
+    "name": "ロールパン",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-110.webp",
+    "status": "available",
+    "source": "こんがり焼きたてパンロールの山.png",
+    "note": ""
+  },
+  {
+    "id": "food-111",
+    "name": "うどん",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-111.webp",
+    "status": "available",
+    "source": "白い背景の手打ちうどん麺.png",
+    "note": ""
+  },
+  {
+    "id": "food-112",
+    "name": "そば",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-112.webp",
+    "status": "available",
+    "source": "交差して重なる乾燥そばの束.png",
+    "note": ""
+  },
+  {
+    "id": "food-113",
+    "name": "スパゲッティ",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-113.webp",
+    "status": "available",
+    "source": "麻ひもで結んだスパゲッティ束.png",
+    "note": ""
+  },
+  {
+    "id": "food-114",
+    "name": "中華麺",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-114.webp",
+    "status": "available",
+    "source": "小麦麺の丸い巣状束.png",
+    "note": ""
+  },
+  {
+    "id": "food-115",
+    "name": "そうめん",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-115.webp",
+    "status": "available",
+    "source": "白背景に並ぶ手延べそうめん束.png",
+    "note": ""
+  },
+  {
+    "id": "food-116",
+    "name": "じゃがいも",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-116.webp",
+    "status": "available",
+    "source": "白背景に並ぶ3つのじゃがいも.png",
+    "note": ""
+  },
+  {
+    "id": "food-117",
+    "name": "さつまいも",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-117.webp",
+    "status": "available",
+    "source": "紅紫色のさつまいも_断面の美味しさ.png",
+    "note": ""
+  },
+  {
+    "id": "food-118",
+    "name": "里芋",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-118.webp",
+    "status": "available",
+    "source": "白背景に並ぶ里芋のクローズアップ.png",
+    "note": ""
+  },
+  {
+    "id": "food-119",
+    "name": "長芋",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-119.webp",
+    "status": "available",
+    "source": "白背景に置かれた長芋一本.png",
+    "note": ""
+  },
+  {
+    "id": "food-120",
+    "name": "こんにゃく",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-120.webp",
+    "status": "available",
+    "source": "ごま斑点入りこんにゃくゼリー.png",
+    "note": ""
+  },
+  {
+    "id": "food-121",
+    "name": "しらたき",
+    "category": "穀類・いも類・こんにゃく",
+    "image": "images/food-121.webp",
+    "status": "available",
+    "source": "白い器のつややかなしらたき麺.png",
+    "note": ""
+  },
+  {
+    "id": "food-122",
+    "name": "バナナ",
+    "category": "果実類",
+    "image": "images/food-122.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-123",
+    "name": "りんご",
+    "category": "果実類",
+    "image": "images/food-123.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-124",
+    "name": "キウイフルーツ",
+    "category": "果実類",
+    "image": "images/food-124.webp",
+    "status": "available",
+    "source": "a_clean_white_background_grid_collage_infographic.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-125",
+    "name": "みかん",
+    "category": "果実類",
+    "image": "images/food-125.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 3)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-126",
+    "name": "オレンジ",
+    "category": "果実類",
+    "image": "images/food-126.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-127",
+    "name": "いちご",
+    "category": "果実類",
+    "image": "images/food-127.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-128",
+    "name": "ブルーベリー",
+    "category": "果実類",
+    "image": "images/food-128.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-129",
+    "name": "パイナップル",
+    "category": "果実類",
+    "image": "images/food-129.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 4)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-130",
+    "name": "ぶどう",
+    "category": "果実類",
+    "image": "images/food-130.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-131",
+    "name": "グレープフルーツ",
+    "category": "果実類",
+    "image": "images/food-131.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 5)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-132",
+    "name": "アボカド",
+    "category": "果実類",
+    "image": "images/food-132.webp",
+    "status": "available",
+    "source": "a_clean_white_background_grid_collage_infographic.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-133",
+    "name": "レモン",
+    "category": "果実類",
+    "image": "images/food-133.webp",
+    "status": "available",
+    "source": "a_clean_bright_high_resolution_studio_food_photo.png",
+    "note": " 整列画像から切り出し。"
+  },
+  {
+    "id": "food-134",
+    "name": "わかめ",
+    "category": "海藻類",
+    "image": "images/food-134.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_food_photo_on_a_pu.png",
+    "note": ""
+  },
+  {
+    "id": "food-135",
+    "name": "ひじき",
+    "category": "海藻類",
+    "image": "images/food-135.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_product_photo_with_a_close_u.png",
+    "note": ""
+  },
+  {
+    "id": "food-136",
+    "name": "焼きのり",
+    "category": "海藻類",
+    "image": "images/food-136.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_food_product_photo_a_single.png",
+    "note": ""
+  },
+  {
+    "id": "food-137",
+    "name": "もずく",
+    "category": "海藻類",
+    "image": "images/food-137.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_food_photography_s.png",
+    "note": ""
+  },
+  {
+    "id": "food-138",
+    "name": "めかぶ",
+    "category": "海藻類",
+    "image": "images/food-138.webp",
+    "status": "available",
+    "source": "a_close_up_high_resolution_food_photography_image.png",
+    "note": ""
+  },
+  {
+    "id": "food-139",
+    "name": "アーモンド",
+    "category": "ナッツ・種実類",
+    "image": "images/food-139.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_studio_product_photo_a_s.png",
+    "note": ""
+  },
+  {
+    "id": "food-140",
+    "name": "くるみ",
+    "category": "ナッツ・種実類",
+    "image": "images/food-140.webp",
+    "status": "available",
+    "source": "a_clean_high_resolution_product_style_photo_on_a.png",
+    "note": ""
+  },
+  {
+    "id": "food-141",
+    "name": "カシューナッツ",
+    "category": "ナッツ・種実類",
+    "image": "images/food-141.webp",
+    "status": "available",
+    "source": "a_clean_studio_style_close_up_product_photo_a_sma.png",
+    "note": ""
+  },
+  {
+    "id": "food-142",
+    "name": "落花生",
+    "category": "ナッツ・種実類",
+    "image": "images/food-142.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 4, col 6)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-143",
+    "name": "ごま",
+    "category": "ナッツ・種実類",
+    "image": "images/food-143.webp",
+    "status": "available",
+    "source": "a_clean_studio_product_style_photo_a_close_up_pil.png",
+    "note": ""
+  },
+  {
+    "id": "food-144",
+    "name": "純ココア",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-144.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 1)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-145",
+    "name": "はちみつ",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-145.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 2)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-146",
+    "name": "オリーブオイル",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-146.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 3)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-147",
+    "name": "ごま油",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-147.webp",
+    "status": "available",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 4)",
+    "note": " 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-148",
+    "name": "米みそ",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-148.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 5)",
+    "note": "米みその原料は画像のみでは判別不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-149",
+    "name": "こいくちしょうゆ",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-149.webp",
+    "status": "review",
+    "source": "a_clean_white_background_collage_grid_5_rows_6.png (row 5, col 6)",
+    "note": "こいくちしょうゆの種類は画像のみでは判別不可。 整列画像から切り出し・拡大。"
+  },
+  {
+    "id": "food-150",
+    "name": "かつお節",
+    "category": "その他・調味料・製菓材料",
+    "image": "images/food-150.webp",
+    "status": "available",
+    "source": "a_close_up_studio_photo_of_a_pile_of_katsuobushi.png",
+    "note": ""
+  }
+]

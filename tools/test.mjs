@@ -32,6 +32,17 @@ export async function runTests(baseURL){const results=[];const test=(name,fn)=>{
  test('標準ランキングは購入価格を参照しない',()=>assert.equal(food.withPrices(raw)[0].price,raw[0].referencePrice));
  test('同じ購入日なら更新日時で決定',()=>assert.equal(food.withPrices(raw,[{...purchases[0],date:'2026-11-02'},{...purchases[1]}])[0].price,40));
  test('複数条件をANDで適用',()=>{const c={maxPrice:80,minProtein:5,maxFat:6,excluded:'豆腐'};const r=food.filterFoods(foods,c);assert.ok(r.length);assert.ok(r.every(f=>f.price<=80&&f.protein>=5&&f.fat<=6&&!f.name.includes('豆腐')))});
+ test('複数カテゴリを除外し他カテゴリを保持',()=>{const categories=[...new Set(foods.map(f=>f.category))].slice(0,2);assert.deepEqual(food.filterFoods(foods,{excludedCategories:categories}),foods.filter(f=>!categories.includes(f.category)))});
+ test('除外カテゴリ未選択では全件保持',()=>assert.deepEqual(food.filterFoods(foods,{excludedCategories:[]}),foods));
+ test('表示カテゴリも除外されていれば0件',()=>assert.equal(food.filterFoods(foods,{category:foods[0].category,excludedCategories:[foods[0].category]}).length,0));
+ test('控えたい栄養素は少ない順を優先し同点では元の順序を保持',()=>{const list=[{id:'a',fat:10},{id:'b',fat:0},{id:'c',fat:0},{id:'d',fat:null}];assert.deepEqual(food.prioritizeLowerNutrients(list,['fat']).map(f=>f.id),['b','c','a','d'])});
+ test('控えたい複数項目は単位によらず同じ重みで比較',()=>{const list=[{id:'a',fat:10,energy:0},{id:'b',fat:0,energy:1000},{id:'c',fat:2,energy:200}];assert.deepEqual(food.prioritizeLowerNutrients(list,['fat','energy']).map(f=>f.id),['c','a','b'])});
+ test('未選択・不正な控えたい項目は順番を変えない',()=>{const list=[{id:'a',fat:10},{id:'b',fat:0}];assert.deepEqual(food.prioritizeLowerNutrients(list,[]),list);assert.deepEqual(food.prioritizeLowerNutrients(list,['invalid']),list)});
+ test('控えたい項目がすべてゼロでも順位が安定',()=>{const list=[{id:'a',salt:0},{id:'b',salt:0}];assert.deepEqual(food.prioritizeLowerNutrients(list,['salt']),list)});
+ test('価格順は控えたい栄養素より価格を優先し未取得を末尾へ',()=>{const list=[{id:'a',name:'あ',price:null,fat:0},{id:'b',name:'い',price:50,fat:10},{id:'c',name:'う',price:100,fat:0},{id:'d',name:'え',price:0,fat:0}];assert.deepEqual(food.sortSearchResults(list,{sort:'price',avoidNutrients:['fat']}).map(f=>f.id),['b','c','a','d'])});
+ test('食材名順とカテゴリ除外を同時適用',()=>{const list=[{id:'a',name:'う',category:'肉類'},{id:'b',name:'あ',category:'野菜類'},{id:'c',name:'い',category:'野菜類'}];assert.deepEqual(food.sortSearchResults(list,{sort:'name',excludedCategories:['肉類']}).map(f=>f.id),['b','c'])});
+ test('栄養コスパ順は目的に合う100円あたりの量で比較し未取得を末尾へ',()=>{const list=[{id:'a',name:'あ',price:100,protein:10,fiber:20},{id:'b',name:'い',price:50,protein:10,fiber:1},{id:'c',name:'う',price:null,protein:100,fiber:100}];assert.deepEqual(food.sortSearchResults(list,{sort:'cost',goal:'protein'}).map(f=>f.id),['b','a','c']);assert.deepEqual(food.sortSearchResults(list,{sort:'cost',goal:'fiber'}).map(f=>f.id),['a','b','c'])});
+ test('おすすめ順は目的と控えたい項目を反映',()=>{const list=[{id:'a',name:'あ',protein:20,fat:10},{id:'b',name:'い',protein:10,fat:0}];assert.deepEqual(food.sortSearchResults(list,{sort:'recommended',goal:'protein'}).map(f=>f.id),['a','b']);assert.deepEqual(food.sortSearchResults(list,{sort:'recommended',goal:'protein',avoidNutrients:['fat']}).map(f=>f.id),['b','a'])});
  test('検索0件を返せる',()=>assert.equal(food.filterFoods(foods,{q:'存在しない食材'}).length,0));
  test('カテゴリ条件',()=>assert.ok(food.filterFoods(foods,{category:'肉類'}).every(f=>f.category==='肉類')));
  for(const goal of Object.keys(food.goals))test('目的別提案 '+goal,()=>{const r=food.recommend(foods,{goal});assert.ok(r.length);assert.ok(r.every(f=>Number.isFinite(f.score)&&typeof f.reason==='string'))});
@@ -46,6 +57,7 @@ export async function runTests(baseURL){const results=[];const test=(name,fn)=>{
  const storageModule=await load(path.join(root,'assets/js/storage.js'));await storageModule.evaluate();const storage=storageModule.namespace;
  test('初回は空データ',()=>assert.deepEqual(JSON.parse(JSON.stringify(storage.read('purchases'))),[]));
  test('保存・再読み込み',()=>{assert.equal(storage.save('session',true),true);assert.equal(storage.read('session'),true)});
+ test('複数選択の検索条件を保存・復元',()=>{const value={'public-foods':{q:'',excludedCategories:['肉類','魚介類'],avoidNutrients:['fat','salt']}};assert.equal(storage.save('search',value),true);assert.deepEqual(JSON.parse(JSON.stringify(storage.read('search'))),value)});
  test('不正JSONから復帰',()=>{map.set('food-concierge:v1:settings','{broken');assert.equal(storage.read('settings').displayName,'ゲスト');assert.ok(storage.storageError())});
  test('型が破損した購入データから復帰',()=>{map.set('food-concierge:v1:purchases','[{"id":"x","foodId":"001"}]');assert.equal(storage.read('purchases').length,0)});
  test('初期化は専用キーだけを削除',()=>{map.set('other-app','keep');storage.reset();assert.equal(map.get('other-app'),'keep');assert.equal(storage.read('session'),false)});
