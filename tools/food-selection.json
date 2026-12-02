@@ -12,7 +12,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-001.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-001",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "031",
@@ -26,7 +29,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-002.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-002",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "032",
@@ -40,7 +46,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-003.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-003",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "002",
@@ -55,7 +64,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-004.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-004",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "003",
@@ -68,7 +80,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-005.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-005",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "033",
@@ -82,7 +97,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［二次品目］　ひき肉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-006.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-006",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "034",
@@ -95,7 +113,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　手羽もと　皮つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-007.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-007",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "035",
@@ -108,7 +129,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［副品目］　肝臓　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-008.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-008",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "036",
@@ -122,7 +146,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［副品目］　すなぎも　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-009.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-009",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "037",
@@ -135,7 +162,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ヒレ　赤肉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-010.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-010",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "004",
@@ -149,7 +179,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ロース　脂身つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-011.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-011",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "038",
@@ -162,7 +195,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　もも　脂身つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-012.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-012",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "039",
@@ -175,7 +211,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ばら　脂身つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-013.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-013",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "040",
@@ -188,7 +227,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　かたロース　脂身つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-014.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-014",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "041",
@@ -202,7 +244,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ひき肉］　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-015.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-015",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "005",
@@ -216,7 +261,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-016.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-016",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "042",
@@ -229,7 +277,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［輸入牛肉］　かたロース　脂身つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-017.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-017",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "043",
@@ -243,7 +294,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［ひき肉］　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-018.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-018",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "044",
@@ -256,7 +310,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ハム類］　ロースハム　ロースハム",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-019.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-019",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "045",
@@ -270,7 +327,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ソーセージ類］　ウインナーソーセージ　ウインナーソーセージ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-020.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-020",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "012",
@@ -284,7 +344,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　まさば　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-021.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-021",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "046",
@@ -298,7 +361,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　缶詰　水煮",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-022.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-022",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "047",
@@ -312,7 +378,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　缶詰　みそ煮",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-023.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-023",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "048",
@@ -327,7 +396,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-024.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-024",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "049",
@@ -341,7 +413,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さけ・ます類）　ぎんざけ　養殖　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-025.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-025",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "013",
@@ -355,7 +430,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　まいわし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-026.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-026",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "050",
@@ -368,7 +446,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　缶詰　水煮",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-027.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-027",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "051",
@@ -382,7 +463,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（あじ類）　まあじ　皮つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-028.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-028",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "052",
@@ -395,7 +479,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　さんま　皮つき　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-029.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-029",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "053",
@@ -409,7 +496,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　きはだ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-030.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-030",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "054",
@@ -423,7 +513,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かつお類）　かつお　春獲り　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-031.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-031",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "055",
@@ -437,7 +530,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（たら類）　まだら　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-032.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-032",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "056",
@@ -450,7 +546,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　ぶり　成魚　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-033.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-033",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "057",
@@ -463,7 +562,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かれい類）　まがれい　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-034.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-034",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "058",
@@ -476,7 +578,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　ほっけ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-035.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-035",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。ホッケの生の丸魚。干物風の旧画像を差し替え。"
   },
   {
     "id": "059",
@@ -490,7 +595,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　しらす干し　微乾燥品",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-036.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-036",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "014",
@@ -504,7 +612,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　缶詰　水煮　フレーク　ライト",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-037.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-037",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "060",
@@ -517,7 +628,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　缶詰　油漬　フレーク　ライト",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-038.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-038",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "061",
@@ -532,7 +646,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜えび・かに類＞　（えび類）　ブラックタイガー　養殖　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-039.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-039",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "062",
@@ -546,7 +663,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いか・たこ類＞　（いか類）　するめいか　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-040.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-040",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "063",
@@ -560,7 +680,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いか・たこ類＞　（たこ類）　まだこ　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-041.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-041",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "064",
@@ -574,7 +697,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜貝類＞　ほたてがい　貝柱　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-042.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-042",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。生のホタテ貝柱のみ。殻・ひも付きの旧画像を差し替え。"
   },
   {
     "id": "065",
@@ -587,7 +713,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜貝類＞　あさり　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-043.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-043",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "066",
@@ -600,7 +729,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜水産練り製品＞　焼き竹輪",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-044.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-044",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "006",
@@ -615,7 +747,10 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　全卵　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-045.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-045",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "067",
@@ -628,7 +763,10 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　卵白　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-046.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-046",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "068",
@@ -641,7 +779,10 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　卵黄　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-047.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-047",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "010",
@@ -655,7 +796,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-048.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-048",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "069",
@@ -668,7 +812,10 @@
     ],
     "mappingNote": "成分表の「加工乳・低脂肪」に対応。法令上の「低脂肪牛乳」とは区分が異なるため、購入製品の表示を確認してください。",
     "officialName": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　低脂肪",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-049.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-049",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "011",
@@ -682,7 +829,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-050.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-050",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "070",
@@ -695,7 +845,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　低脂肪無糖",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-051.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-051",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "071",
@@ -708,7 +861,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　プロセスチーズ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-052.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-052",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "072",
@@ -721,7 +877,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　カテージ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-053.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-053",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "073",
@@ -734,7 +893,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　モッツァレラ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-054.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-054",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "008",
@@ -748,7 +910,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-055.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-055",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "009",
@@ -763,7 +928,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　絹ごし豆腐",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-056.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-056",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "007",
@@ -776,7 +944,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［納豆類］　糸引き納豆",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-057.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-057",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "074",
@@ -789,7 +960,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［納豆類］　挽きわり納豆",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-058.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-058",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "075",
@@ -802,7 +976,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［全粒・全粒製品］　水煮缶詰　黄大豆",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-059.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-059",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "076",
@@ -816,7 +993,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　生揚げ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-060.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-060",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "077",
@@ -829,7 +1009,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　油揚げ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-061.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-061",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "078",
@@ -843,7 +1026,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　凍り豆腐　乾",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-062.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-062",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "079",
@@ -856,7 +1042,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［その他］　おから　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-063.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-063",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "080",
@@ -869,7 +1058,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［その他］　豆乳　豆乳",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-064.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-064",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "081",
@@ -882,7 +1074,10 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［全粒・全粒製品］　きな粉　黄大豆　全粒大豆",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-065.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-065",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "082",
@@ -896,7 +1091,10 @@
     ],
     "mappingNote": "",
     "officialName": "あずき　全粒　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-066.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-066",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "019",
@@ -909,7 +1107,10 @@
     ],
     "mappingNote": "",
     "officialName": "（キャベツ類）　キャベツ　結球葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-067.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-067",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "020",
@@ -923,7 +1124,10 @@
     ],
     "mappingNote": "",
     "officialName": "（もやし類）　りょくとうもやし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-068.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-068",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "021",
@@ -936,7 +1140,10 @@
     ],
     "mappingNote": "",
     "officialName": "ブロッコリー　花序　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-069.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-069",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "083",
@@ -949,7 +1156,10 @@
     ],
     "mappingNote": "",
     "officialName": "（トマト類）　赤色トマト　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-070.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-070",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "084",
@@ -962,7 +1172,10 @@
     ],
     "mappingNote": "",
     "officialName": "（トマト類）　赤色ミニトマト　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-071.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-071",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "085",
@@ -975,7 +1188,10 @@
     ],
     "mappingNote": "",
     "officialName": "（レタス類）　レタス　土耕栽培　結球葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-072.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-072",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "023",
@@ -990,7 +1206,10 @@
     ],
     "mappingNote": "",
     "officialName": "（たまねぎ類）　たまねぎ　りん茎　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-073.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-073",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "022",
@@ -1004,7 +1223,10 @@
     ],
     "mappingNote": "",
     "officialName": "（にんじん類）　にんじん　根　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-074.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-074",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "026",
@@ -1018,7 +1240,10 @@
     ],
     "mappingNote": "",
     "officialName": "ほうれんそう　葉　通年平均　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-075.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-075",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "025",
@@ -1032,7 +1257,10 @@
     ],
     "mappingNote": "",
     "officialName": "こまつな　葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-076.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-076",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。細長い葉柄の小松菜の参考画像。識別疑義のあった旧画像を差し替え。"
   },
   {
     "id": "086",
@@ -1046,7 +1274,10 @@
     ],
     "mappingNote": "",
     "officialName": "はくさい　結球葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-077.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-077",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "087",
@@ -1060,7 +1291,10 @@
     ],
     "mappingNote": "",
     "officialName": "（だいこん類）　だいこん　根　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-078.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-078",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "088",
@@ -1074,7 +1308,10 @@
     ],
     "mappingNote": "",
     "officialName": "きゅうり　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-079.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-079",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "089",
@@ -1087,7 +1324,10 @@
     ],
     "mappingNote": "",
     "officialName": "（ピーマン類）　青ピーマン　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-080.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-080",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "090",
@@ -1101,7 +1341,10 @@
     ],
     "mappingNote": "",
     "officialName": "（ピーマン類）　赤ピーマン　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-081.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-081",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "091",
@@ -1115,7 +1358,10 @@
     ],
     "mappingNote": "",
     "officialName": "（なす類）　なす　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-082.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-082",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "092",
@@ -1130,7 +1376,10 @@
     ],
     "mappingNote": "",
     "officialName": "（かぼちゃ類）　西洋かぼちゃ　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-083.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-083",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "093",
@@ -1145,7 +1394,10 @@
     ],
     "mappingNote": "",
     "officialName": "（ねぎ類）　根深ねぎ　葉　軟白　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-084.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-084",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "094",
@@ -1159,7 +1411,10 @@
     ],
     "mappingNote": "",
     "officialName": "（にら類）　にら　葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-085.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-085",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "095",
@@ -1173,7 +1428,10 @@
     ],
     "mappingNote": "",
     "officialName": "（ごぼう類）　ごぼう　根　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-086.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-086",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "096",
@@ -1187,7 +1445,10 @@
     ],
     "mappingNote": "",
     "officialName": "れんこん　根茎　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-087.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-087",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "097",
@@ -1200,7 +1461,10 @@
     ],
     "mappingNote": "",
     "officialName": "オクラ　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-088.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-088",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "098",
@@ -1214,7 +1478,10 @@
     ],
     "mappingNote": "",
     "officialName": "えだまめ　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-089.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-089",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "099",
@@ -1227,7 +1494,10 @@
     ],
     "mappingNote": "",
     "officialName": "アスパラガス　若茎　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-090.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-090",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "100",
@@ -1240,7 +1510,10 @@
     ],
     "mappingNote": "",
     "officialName": "カリフラワー　花序　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-091.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-091",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "101",
@@ -1253,7 +1526,10 @@
     ],
     "mappingNote": "",
     "officialName": "チンゲンサイ　葉　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-092.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-092",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "102",
@@ -1266,7 +1542,10 @@
     ],
     "mappingNote": "",
     "officialName": "ズッキーニ　果実　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-093.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-093",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "103",
@@ -1280,7 +1559,10 @@
     ],
     "mappingNote": "",
     "officialName": "（とうもろこし類）　スイートコーン　未熟種子　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-094.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-094",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "104",
@@ -1294,7 +1576,10 @@
     ],
     "mappingNote": "",
     "officialName": "（にんにく類）　にんにく　りん茎　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-095.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-095",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "105",
@@ -1308,7 +1593,10 @@
     ],
     "mappingNote": "",
     "officialName": "（しょうが類）　しょうが　根茎　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-096.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-096",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "106",
@@ -1322,7 +1610,10 @@
     ],
     "mappingNote": "",
     "officialName": "えのきたけ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-097.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-097",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "029",
@@ -1336,7 +1627,10 @@
     ],
     "mappingNote": "",
     "officialName": "（しめじ類）　ぶなしめじ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-098.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-098",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "107",
@@ -1350,7 +1644,10 @@
     ],
     "mappingNote": "",
     "officialName": "まいたけ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-099.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-099",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "108",
@@ -1364,7 +1661,10 @@
     ],
     "mappingNote": "",
     "officialName": "しいたけ　生しいたけ　菌床栽培　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-100.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-100",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "109",
@@ -1377,7 +1677,10 @@
     ],
     "mappingNote": "",
     "officialName": "（ひらたけ類）　エリンギ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-101.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-101",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "110",
@@ -1390,7 +1693,10 @@
     ],
     "mappingNote": "",
     "officialName": "なめこ　株採り　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-102.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-102",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "111",
@@ -1403,7 +1709,10 @@
     ],
     "mappingNote": "",
     "officialName": "マッシュルーム　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-103.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-103",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "015",
@@ -1418,7 +1727,10 @@
     ],
     "mappingNote": "",
     "officialName": "こめ　［水稲穀粒］　精白米　うるち米",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-104.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-104",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。炊飯前の精白米。炊飯後の旧画像を差し替え。"
   },
   {
     "id": "112",
@@ -1431,7 +1743,10 @@
     ],
     "mappingNote": "",
     "officialName": "こめ　［水稲穀粒］　玄米",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-105.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-105",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "017",
@@ -1445,7 +1760,10 @@
     ],
     "mappingNote": "",
     "officialName": "えんばく　オートミール",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-106.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-106",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "113",
@@ -1459,7 +1777,10 @@
     ],
     "mappingNote": "",
     "officialName": "おおむぎ　押麦　乾",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-107.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-107",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "016",
@@ -1472,7 +1793,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　角形食パン　食パン",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-108.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-108",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "114",
@@ -1485,7 +1809,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　全粒粉パン",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-109.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-109",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "115",
@@ -1498,7 +1825,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　ロールパン",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-110.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-110",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "018",
@@ -1511,7 +1841,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［うどん・そうめん類］　うどん　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-111.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-111",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "116",
@@ -1525,7 +1858,10 @@
     ],
     "mappingNote": "",
     "officialName": "そば　そば　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-112.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-112",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。ゆでたそば。乾麺の旧画像を差し替え。"
   },
   {
     "id": "117",
@@ -1539,7 +1875,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-113.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-113",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "118",
@@ -1553,7 +1892,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［中華めん類］　中華めん　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-114.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-114",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "119",
@@ -1567,7 +1909,10 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［うどん・そうめん類］　そうめん・ひやむぎ　乾",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-115.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-115",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "024",
@@ -1581,7 +1926,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-116.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-116",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "120",
@@ -1595,7 +1943,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-117.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-117",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "121",
@@ -1609,7 +1960,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（さといも類）　さといも　球茎　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-118.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-118",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "122",
@@ -1623,7 +1977,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-119.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-119",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "123",
@@ -1636,7 +1993,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　こんにゃく　板こんにゃく　精粉こんにゃく",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-120.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-120",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "124",
@@ -1649,7 +2009,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　こんにゃく　しらたき",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-121.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-121",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "027",
@@ -1662,7 +2025,10 @@
     ],
     "mappingNote": "",
     "officialName": "バナナ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-122.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-122",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "028",
@@ -1676,7 +2042,10 @@
     ],
     "mappingNote": "",
     "officialName": "りんご　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-123.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-123",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "125",
@@ -1690,7 +2059,10 @@
     ],
     "mappingNote": "",
     "officialName": "キウイフルーツ　緑肉種　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-124.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-124",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "126",
@@ -1704,7 +2076,10 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　うんしゅうみかん　じょうのう　普通　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-125.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-125",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "127",
@@ -1717,7 +2092,10 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　オレンジ　ネーブル　砂じょう　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-126.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-126",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "128",
@@ -1731,7 +2109,10 @@
     ],
     "mappingNote": "",
     "officialName": "いちご　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-127.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-127",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "129",
@@ -1744,7 +2125,10 @@
     ],
     "mappingNote": "",
     "officialName": "ブルーベリー　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-128.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-128",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "130",
@@ -1758,7 +2142,10 @@
     ],
     "mappingNote": "",
     "officialName": "パインアップル　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-129.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-129",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "131",
@@ -1772,7 +2159,10 @@
     ],
     "mappingNote": "",
     "officialName": "ぶどう　皮なし　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-130.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-130",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "132",
@@ -1785,7 +2175,10 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　グレープフルーツ　白肉種　砂じょう　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-131.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-131",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "133",
@@ -1798,7 +2191,10 @@
     ],
     "mappingNote": "",
     "officialName": "アボカド　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-132.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-132",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "134",
@@ -1811,7 +2207,10 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　レモン　全果　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-133.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-133",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "030",
@@ -1824,7 +2223,10 @@
     ],
     "mappingNote": "",
     "officialName": "わかめ　乾燥わかめ　素干し　水戻し",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-134.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-134",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "135",
@@ -1837,7 +2239,10 @@
     ],
     "mappingNote": "",
     "officialName": "ひじき　ほしひじき　ステンレス釜　ゆで",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-135.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-135",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "136",
@@ -1852,7 +2257,10 @@
     ],
     "mappingNote": "",
     "officialName": "あまのり　焼きのり",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-136.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-136",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "137",
@@ -1865,7 +2273,10 @@
     ],
     "mappingNote": "",
     "officialName": "（もずく類）　もずく　塩蔵　塩抜き",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-137.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-137",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "138",
@@ -1878,7 +2289,10 @@
     ],
     "mappingNote": "",
     "officialName": "わかめ　めかぶわかめ　生",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-138.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-138",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "139",
@@ -1891,7 +2305,10 @@
     ],
     "mappingNote": "",
     "officialName": "アーモンド　いり　無塩",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-139.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-139",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "140",
@@ -1905,7 +2322,10 @@
     ],
     "mappingNote": "",
     "officialName": "くるみ　いり",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-140.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-140",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "141",
@@ -1918,7 +2338,10 @@
     ],
     "mappingNote": "",
     "officialName": "カシューナッツ　フライ　味付け",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-141.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-141",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "142",
@@ -1932,7 +2355,10 @@
     ],
     "mappingNote": "",
     "officialName": "らっかせい　大粒種　いり",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-142.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-142",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "143",
@@ -1946,7 +2372,10 @@
     ],
     "mappingNote": "",
     "officialName": "ごま　いり",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-143.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-143",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "144",
@@ -1960,7 +2389,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜コーヒー・ココア類＞　ココア　ピュアココア",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-144.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-144",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "145",
@@ -1974,7 +2406,10 @@
     ],
     "mappingNote": "",
     "officialName": "（その他）　はちみつ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-145.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-145",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "146",
@@ -1987,7 +2422,10 @@
     ],
     "mappingNote": "",
     "officialName": "（植物油脂類）　オリーブ油",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-146.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-146",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "147",
@@ -2000,7 +2438,10 @@
     ],
     "mappingNote": "",
     "officialName": "（植物油脂類）　ごま油",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-147.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-147",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "148",
@@ -2015,7 +2456,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜調味料類＞　（みそ類）　米みそ　淡色辛みそ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-148.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-148",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "149",
@@ -2030,7 +2474,10 @@
     ],
     "mappingNote": "",
     "officialName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-149.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-149",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "150",
@@ -2044,6 +2491,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かつお類）　加工品　かつお節",
-    "imagePath": null
+    "imagePath": "assets/images/foods/food-150.webp",
+    "imageStatus": "registered",
+    "imageMappingId": "food-150",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   }
 ]

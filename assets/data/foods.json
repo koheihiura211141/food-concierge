@@ -12,9 +12,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-001.webp",
     "description": "鶏むね肉（皮なし）。若どり・むね・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -133,7 +133,9 @@
       "筋トレ",
       "低脂質",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-001",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "031",
@@ -147,9 +149,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　むね　皮つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-002.webp",
     "description": "鶏むね肉（皮あり）。若どり・むね・皮つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -267,7 +269,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-002",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "032",
@@ -281,9 +285,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-003.webp",
     "description": "鶏もも肉（皮なし）。若どり・もも・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -401,7 +405,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-003",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "002",
@@ -416,9 +422,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　もも　皮つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-004.webp",
     "description": "鶏もも肉（皮あり）。若どり・もも・皮つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -535,7 +541,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-004",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "003",
@@ -548,9 +556,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・副品目］　ささみ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-005.webp",
     "description": "鶏ささみ。若どり・ささみ・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -670,7 +678,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-005",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "033",
@@ -684,9 +694,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［二次品目］　ひき肉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-006.webp",
     "description": "鶏ひき肉。ひき肉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -803,7 +813,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-006",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "034",
@@ -816,9 +828,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［若どり・主品目］　手羽もと　皮つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-007.webp",
     "description": "鶏手羽元。若どり・手羽もと・皮つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -935,7 +947,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-007",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "035",
@@ -948,9 +962,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［副品目］　肝臓　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-008.webp",
     "description": "鶏レバー。肝臓・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1071,7 +1085,9 @@
       "ダイエット",
       "ビタミン補給",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-008",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "036",
@@ -1085,9 +1101,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜鳥肉類＞　にわとり　［副品目］　すなぎも　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-009.webp",
     "description": "砂肝。すなぎも・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1208,7 +1224,9 @@
       "低カロリー",
       "ダイエット",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-009",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "037",
@@ -1221,9 +1239,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ヒレ　赤肉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-010.webp",
     "description": "豚ヒレ肉。大型種・ヒレ・赤肉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1341,7 +1359,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-010",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "004",
@@ -1355,9 +1375,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ロース　脂身つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-011.webp",
     "description": "豚ロース肉。大型種・ロース・脂身つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1474,7 +1494,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-011",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "038",
@@ -1487,9 +1509,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　もも　脂身つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-012.webp",
     "description": "豚もも肉。大型種・もも・脂身つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1606,7 +1628,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-012",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "039",
@@ -1619,9 +1643,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　ばら　脂身つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-013.webp",
     "description": "豚バラ肉。大型種・ばら・脂身つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1737,7 +1761,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-013",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "040",
@@ -1750,9 +1776,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［大型種肉］　かたロース　脂身つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-014.webp",
     "description": "豚肩ロース肉。大型種・かたロース・脂身つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -1869,7 +1895,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-014",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "041",
@@ -1883,9 +1911,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ひき肉］　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-015.webp",
     "description": "豚ひき肉。ひき肉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2002,7 +2030,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-015",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "005",
@@ -2016,9 +2046,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［輸入牛肉］　もも　赤肉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-016.webp",
     "description": "牛もも肉（赤身）。輸入牛肉・もも・赤肉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2137,7 +2167,9 @@
       "筋トレ",
       "ダイエット",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-016",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "042",
@@ -2150,9 +2182,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［輸入牛肉］　かたロース　脂身つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-017.webp",
     "description": "牛肩ロース肉。輸入牛肉・かたロース・脂身つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2269,7 +2301,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-017",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "043",
@@ -2283,9 +2317,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　うし　［ひき肉］　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-018.webp",
     "description": "牛ひき肉。ひき肉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2404,7 +2438,9 @@
       "筋トレ",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-018",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "044",
@@ -2417,9 +2453,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ハム類］　ロースハム　ロースハム",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-019.webp",
     "description": "ロースハム。ロースハム・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2536,7 +2572,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-019",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "045",
@@ -2550,9 +2588,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜畜肉類＞　ぶた　［ソーセージ類］　ウインナーソーセージ　ウインナーソーセージ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-020.webp",
     "description": "ウインナー。ウインナーソーセージ・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2669,7 +2707,9 @@
     "tags": [
       "ビタミン補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-020",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "012",
@@ -2683,9 +2723,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　まさば　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-021.webp",
     "description": "マサバ。まさば・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2802,7 +2842,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-021",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "046",
@@ -2816,9 +2858,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　缶詰　水煮",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-022.webp",
     "description": "サバ水煮缶。缶詰・水煮の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -2936,7 +2978,9 @@
       "高タンパク",
       "筋トレ",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-022",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "047",
@@ -2950,9 +2994,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さば類）　缶詰　みそ煮",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-023.webp",
     "description": "サバ味噌煮缶。缶詰・みそ煮の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3070,7 +3114,9 @@
       "高タンパク",
       "筋トレ",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-023",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "048",
@@ -3085,9 +3131,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さけ・ます類）　しろさけ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-024.webp",
     "description": "シロサケ。しろさけ・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3205,7 +3251,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-024",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "049",
@@ -3219,9 +3267,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（さけ・ます類）　ぎんざけ　養殖　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-025.webp",
     "description": "ギンザケ。ぎんざけ・養殖・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3338,7 +3386,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-025",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "013",
@@ -3352,9 +3402,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　まいわし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-026.webp",
     "description": "マイワシ。まいわし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3472,7 +3522,9 @@
       "高タンパク",
       "筋トレ",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-026",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "050",
@@ -3485,9 +3537,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　缶詰　水煮",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-027.webp",
     "description": "イワシ水煮缶。缶詰・水煮の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3605,7 +3657,9 @@
       "高タンパク",
       "筋トレ",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-027",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "051",
@@ -3619,9 +3673,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（あじ類）　まあじ　皮つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-028.webp",
     "description": "マアジ。まあじ・皮つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3739,7 +3793,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-028",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "052",
@@ -3752,9 +3808,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　さんま　皮つき　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-029.webp",
     "description": "サンマ。さんま・皮つき・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -3872,7 +3928,9 @@
       "高タンパク",
       "筋トレ",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-029",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "053",
@@ -3886,9 +3944,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　きはだ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-030.webp",
     "description": "キハダマグロ。きはだ・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4008,7 +4066,9 @@
       "低脂質",
       "ダイエット",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-030",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "054",
@@ -4022,9 +4082,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かつお類）　かつお　春獲り　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-031.webp",
     "description": "カツオ。かつお・春獲り・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4143,7 +4203,9 @@
       "筋トレ",
       "低脂質",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-031",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "055",
@@ -4157,9 +4219,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（たら類）　まだら　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-032.webp",
     "description": "マダラ。まだら・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4279,7 +4341,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-032",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "056",
@@ -4292,9 +4356,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　ぶり　成魚　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-033.webp",
     "description": "ブリ。ぶり・成魚・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4411,7 +4475,9 @@
     "tags": [
       "高タンパク",
       "筋トレ"
-    ]
+    ],
+    "imageMappingId": "food-033",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "057",
@@ -4424,9 +4490,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かれい類）　まがれい　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-034.webp",
     "description": "カレイ。まがれい・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4546,7 +4612,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-034",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "058",
@@ -4559,9 +4627,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　ほっけ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-035.webp",
     "description": "ホッケ。ほっけ・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4679,7 +4747,9 @@
       "高タンパク",
       "筋トレ",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-035",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。ホッケの生の丸魚。干物風の旧画像を差し替え。"
   },
   {
     "id": "059",
@@ -4693,9 +4763,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（いわし類）　しらす干し　微乾燥品",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-036.webp",
     "description": "シラス干し。しらす干し・微乾燥品の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4815,7 +4885,9 @@
       "低脂質",
       "ダイエット",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-036",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "014",
@@ -4829,9 +4901,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　缶詰　水煮　フレーク　ライト",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-037.webp",
     "description": "ツナ水煮缶。まぐろ缶詰・水煮・フレーク・ライトの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -4951,7 +5023,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-037",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "060",
@@ -4964,9 +5038,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（まぐろ類）　缶詰　油漬　フレーク　ライト",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-038.webp",
     "description": "ツナ油漬け缶。まぐろ缶詰・油漬・フレーク・ライトの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5084,7 +5158,9 @@
       "高タンパク",
       "筋トレ",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-038",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "061",
@@ -5099,9 +5175,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜えび・かに類＞　（えび類）　ブラックタイガー　養殖　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-039.webp",
     "description": "ブラックタイガー。養殖・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5221,7 +5297,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-039",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "062",
@@ -5235,9 +5313,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いか・たこ類＞　（いか類）　するめいか　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-040.webp",
     "description": "スルメイカ。するめいか・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5357,7 +5435,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-040",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "063",
@@ -5371,9 +5451,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いか・たこ類＞　（たこ類）　まだこ　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-041.webp",
     "description": "マダコ。まだこ・ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5493,7 +5573,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-041",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "064",
@@ -5507,9 +5589,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜貝類＞　ほたてがい　貝柱　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-042.webp",
     "description": "ホタテ。ほたてがい・貝柱・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5629,7 +5711,9 @@
       "低脂質",
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-042",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。生のホタテ貝柱のみ。殻・ひも付きの旧画像を差し替え。"
   },
   {
     "id": "065",
@@ -5642,9 +5726,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜貝類＞　あさり　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-043.webp",
     "description": "アサリ。あさり・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5762,7 +5846,9 @@
       "低脂質",
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-043",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "066",
@@ -5775,9 +5861,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜水産練り製品＞　焼き竹輪",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-044.webp",
     "description": "ちくわ。焼き竹輪・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -5895,7 +5981,9 @@
       "低脂質",
       "ダイエット",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-044",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "006",
@@ -5910,9 +5998,9 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　全卵　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-045.webp",
     "description": "鶏卵（全卵）。全卵・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6028,7 +6116,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-045",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "067",
@@ -6041,9 +6131,9 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　卵白　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-046.webp",
     "description": "卵白。卵白・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6160,7 +6250,9 @@
     "tags": [
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-046",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "068",
@@ -6173,9 +6265,9 @@
     ],
     "mappingNote": "",
     "officialName": "鶏卵　卵黄　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-047.webp",
     "description": "卵黄。卵黄・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6295,7 +6387,9 @@
       "ビタミン補給",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-047",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "010",
@@ -6309,9 +6403,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（液状乳類）　普通牛乳",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-048.webp",
     "description": "普通牛乳。普通牛乳・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6428,7 +6522,9 @@
     "tags": [
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-048",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "069",
@@ -6441,9 +6537,9 @@
     ],
     "mappingNote": "成分表の「加工乳・低脂肪」に対応。法令上の「低脂肪牛乳」とは区分が異なるため、購入製品の表示を確認してください。",
     "officialName": "＜牛乳及び乳製品＞　（液状乳類）　加工乳　低脂肪",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-049.webp",
     "description": "低脂肪牛乳。加工乳・低脂肪・製品状態の可食部100g当たりの公式成分値です。成分表の「加工乳・低脂肪」に対応。法令上の「低脂肪牛乳」とは区分が異なるため、購入製品の表示を確認してください。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6561,7 +6657,9 @@
       "低脂質",
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-049",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "011",
@@ -6575,9 +6673,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　全脂無糖",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-050.webp",
     "description": "無糖ヨーグルト。全脂無糖・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6695,7 +6793,9 @@
       "低脂質",
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-050",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "070",
@@ -6708,9 +6808,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（発酵乳・乳酸菌飲料）　ヨーグルト　低脂肪無糖",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-051.webp",
     "description": "低脂肪ヨーグルト（無糖）。低脂肪無糖・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6828,7 +6928,9 @@
       "低脂質",
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-051",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "071",
@@ -6841,9 +6943,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　プロセスチーズ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-052.webp",
     "description": "プロセスチーズ。製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -6962,7 +7064,9 @@
       "筋トレ",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-052",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "072",
@@ -6975,9 +7079,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　カテージ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-053.webp",
     "description": "カッテージチーズ。ナチュラルチーズ・カテージの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7094,7 +7198,9 @@
     "tags": [
       "低カロリー",
       "ダイエット"
-    ]
+    ],
+    "imageMappingId": "food-053",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "073",
@@ -7107,9 +7213,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜牛乳及び乳製品＞　（チーズ類）　ナチュラルチーズ　モッツァレラ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-054.webp",
     "description": "モッツァレラチーズ。ナチュラルチーズ・モッツァレラの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7228,7 +7334,9 @@
       "筋トレ",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-054",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "008",
@@ -7242,9 +7350,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　木綿豆腐",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-055.webp",
     "description": "木綿豆腐。木綿豆腐・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7360,7 +7468,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-055",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "009",
@@ -7375,9 +7485,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　絹ごし豆腐",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-056.webp",
     "description": "絹ごし豆腐。絹ごし豆腐・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7493,7 +7603,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-056",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "007",
@@ -7506,9 +7618,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［納豆類］　糸引き納豆",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-057.webp",
     "description": "納豆。糸引き納豆・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7627,7 +7739,9 @@
       "筋トレ",
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-057",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "074",
@@ -7640,9 +7754,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［納豆類］　挽きわり納豆",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-058.webp",
     "description": "ひきわり納豆。挽きわり納豆・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7761,7 +7875,9 @@
       "筋トレ",
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-058",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "075",
@@ -7774,9 +7890,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［全粒・全粒製品］　水煮缶詰　黄大豆",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-059.webp",
     "description": "大豆（水煮）。黄大豆・水煮缶詰の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -7894,7 +8010,9 @@
       "ダイエット",
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-059",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "076",
@@ -7908,9 +8026,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　生揚げ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-060.webp",
     "description": "厚揚げ。生揚げ・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8027,7 +8145,9 @@
     "tags": [
       "ダイエット",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-060",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "077",
@@ -8040,9 +8160,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　油揚げ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-061.webp",
     "description": "油揚げ。油揚げ・油抜きなしの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8161,7 +8281,9 @@
       "筋トレ",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-061",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "078",
@@ -8175,9 +8297,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［豆腐・油揚げ類］　凍り豆腐　乾",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-062.webp",
     "description": "高野豆腐。凍り豆腐・乾の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8296,7 +8418,9 @@
       "筋トレ",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-062",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "079",
@@ -8309,9 +8433,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［その他］　おから　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-063.webp",
     "description": "おから。おから・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8428,7 +8552,9 @@
     "tags": [
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-063",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "080",
@@ -8441,9 +8567,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［その他］　豆乳　豆乳",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-064.webp",
     "description": "無調整豆乳。豆乳・製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8560,7 +8686,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-064",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "081",
@@ -8573,9 +8701,9 @@
     ],
     "mappingNote": "",
     "officialName": "だいず　［全粒・全粒製品］　きな粉　黄大豆　全粒大豆",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-065.webp",
     "description": "きな粉。黄大豆・全粒大豆の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8695,7 +8823,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-065",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "082",
@@ -8709,9 +8839,9 @@
     ],
     "mappingNote": "",
     "officialName": "あずき　全粒　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-066.webp",
     "description": "あずき（ゆで）。全粒・ゆで・無糖の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8828,7 +8958,9 @@
     "tags": [
       "低脂質",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-066",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "019",
@@ -8841,9 +8973,9 @@
     ],
     "mappingNote": "",
     "officialName": "（キャベツ類）　キャベツ　結球葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-067.webp",
     "description": "キャベツ。結球葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -8961,7 +9093,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-067",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "020",
@@ -8975,9 +9109,9 @@
     ],
     "mappingNote": "",
     "officialName": "（もやし類）　りょくとうもやし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-068.webp",
     "description": "もやし。りょくとうもやし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9094,7 +9228,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-068",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "021",
@@ -9107,9 +9243,9 @@
     ],
     "mappingNote": "",
     "officialName": "ブロッコリー　花序　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-069.webp",
     "description": "ブロッコリー。花序・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9228,7 +9364,9 @@
       "低カロリー",
       "食物繊維",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-069",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "083",
@@ -9241,9 +9379,9 @@
     ],
     "mappingNote": "",
     "officialName": "（トマト類）　赤色トマト　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-070.webp",
     "description": "トマト。赤色トマト・果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9360,7 +9498,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-070",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "084",
@@ -9373,9 +9513,9 @@
     ],
     "mappingNote": "",
     "officialName": "（トマト類）　赤色ミニトマト　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-071.webp",
     "description": "ミニトマト。赤色ミニトマト・果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9493,7 +9633,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-071",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "085",
@@ -9506,9 +9648,9 @@
     ],
     "mappingNote": "",
     "officialName": "（レタス類）　レタス　土耕栽培　結球葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-072.webp",
     "description": "レタス。土耕栽培・結球葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9625,7 +9767,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-072",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "023",
@@ -9640,9 +9784,9 @@
     ],
     "mappingNote": "",
     "officialName": "（たまねぎ類）　たまねぎ　りん茎　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-073.webp",
     "description": "たまねぎ。りん茎・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9759,7 +9903,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-073",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "022",
@@ -9773,9 +9919,9 @@
     ],
     "mappingNote": "",
     "officialName": "（にんじん類）　にんじん　根　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-074.webp",
     "description": "にんじん。根・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -9893,7 +10039,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-074",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "026",
@@ -9907,9 +10055,9 @@
     ],
     "mappingNote": "",
     "officialName": "ほうれんそう　葉　通年平均　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-075.webp",
     "description": "ほうれん草。葉・通年平均・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10028,7 +10176,9 @@
       "低カロリー",
       "ビタミン補給",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-075",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "025",
@@ -10042,9 +10192,9 @@
     ],
     "mappingNote": "",
     "officialName": "こまつな　葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-076.webp",
     "description": "小松菜。葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10163,7 +10313,9 @@
       "低カロリー",
       "ビタミン補給",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-076",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。細長い葉柄の小松菜の参考画像。識別疑義のあった旧画像を差し替え。"
   },
   {
     "id": "086",
@@ -10177,9 +10329,9 @@
     ],
     "mappingNote": "",
     "officialName": "はくさい　結球葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-077.webp",
     "description": "白菜。結球葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10296,7 +10448,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-077",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "087",
@@ -10310,9 +10464,9 @@
     ],
     "mappingNote": "",
     "officialName": "（だいこん類）　だいこん　根　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-078.webp",
     "description": "大根。根・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10429,7 +10583,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-078",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "088",
@@ -10443,9 +10599,9 @@
     ],
     "mappingNote": "",
     "officialName": "きゅうり　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-079.webp",
     "description": "きゅうり。果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10562,7 +10718,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-079",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "089",
@@ -10575,9 +10733,9 @@
     ],
     "mappingNote": "",
     "officialName": "（ピーマン類）　青ピーマン　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-080.webp",
     "description": "ピーマン。青ピーマン・果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10695,7 +10853,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-080",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "090",
@@ -10709,9 +10869,9 @@
     ],
     "mappingNote": "",
     "officialName": "（ピーマン類）　赤ピーマン　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-081.webp",
     "description": "赤パプリカ。赤ピーマン・果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10829,7 +10989,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-081",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "091",
@@ -10843,9 +11005,9 @@
     ],
     "mappingNote": "",
     "officialName": "（なす類）　なす　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-082.webp",
     "description": "なす。果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -10962,7 +11124,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-082",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "092",
@@ -10977,9 +11141,9 @@
     ],
     "mappingNote": "",
     "officialName": "（かぼちゃ類）　西洋かぼちゃ　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-083.webp",
     "description": "西洋かぼちゃ。果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11098,7 +11262,9 @@
       "低カロリー",
       "食物繊維",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-083",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "093",
@@ -11113,9 +11279,9 @@
     ],
     "mappingNote": "",
     "officialName": "（ねぎ類）　根深ねぎ　葉　軟白　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-084.webp",
     "description": "長ねぎ。根深ねぎ・葉・軟白・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11232,7 +11398,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-084",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "094",
@@ -11246,9 +11414,9 @@
     ],
     "mappingNote": "",
     "officialName": "（にら類）　にら　葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-085.webp",
     "description": "ニラ。葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11365,7 +11533,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-085",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "095",
@@ -11379,9 +11549,9 @@
     ],
     "mappingNote": "",
     "officialName": "（ごぼう類）　ごぼう　根　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-086.webp",
     "description": "ごぼう。根・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11499,7 +11669,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-086",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "096",
@@ -11513,9 +11685,9 @@
     ],
     "mappingNote": "",
     "officialName": "れんこん　根茎　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-087.webp",
     "description": "れんこん。根茎・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11633,7 +11805,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-087",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "097",
@@ -11646,9 +11820,9 @@
     ],
     "mappingNote": "",
     "officialName": "オクラ　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-088.webp",
     "description": "オクラ。果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11766,7 +11940,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-088",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "098",
@@ -11780,9 +11956,9 @@
     ],
     "mappingNote": "",
     "officialName": "えだまめ　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-089.webp",
     "description": "枝豆。ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -11900,7 +12076,9 @@
       "ダイエット",
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-089",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "099",
@@ -11913,9 +12091,9 @@
     ],
     "mappingNote": "",
     "officialName": "アスパラガス　若茎　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-090.webp",
     "description": "アスパラガス。若茎・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12032,7 +12210,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-090",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "100",
@@ -12045,9 +12225,9 @@
     ],
     "mappingNote": "",
     "officialName": "カリフラワー　花序　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-091.webp",
     "description": "カリフラワー。花序・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12165,7 +12345,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-091",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "101",
@@ -12178,9 +12360,9 @@
     ],
     "mappingNote": "",
     "officialName": "チンゲンサイ　葉　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-092.webp",
     "description": "チンゲンサイ。葉・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12298,7 +12480,9 @@
       "低脂質",
       "低カロリー",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-092",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "102",
@@ -12311,9 +12495,9 @@
     ],
     "mappingNote": "",
     "officialName": "ズッキーニ　果実　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-093.webp",
     "description": "ズッキーニ。果実・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12430,7 +12614,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-093",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "103",
@@ -12444,9 +12630,9 @@
     ],
     "mappingNote": "",
     "officialName": "（とうもろこし類）　スイートコーン　未熟種子　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-094.webp",
     "description": "スイートコーン。未熟種子・ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12564,7 +12750,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-094",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "104",
@@ -12578,9 +12766,9 @@
     ],
     "mappingNote": "",
     "officialName": "（にんにく類）　にんにく　りん茎　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-095.webp",
     "description": "にんにく。りん茎・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12697,7 +12885,9 @@
     "tags": [
       "低脂質",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-095",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "105",
@@ -12711,9 +12901,9 @@
     ],
     "mappingNote": "",
     "officialName": "（しょうが類）　しょうが　根茎　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-096.webp",
     "description": "しょうが。根茎・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12830,7 +13020,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-096",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "106",
@@ -12844,9 +13036,9 @@
     ],
     "mappingNote": "",
     "officialName": "えのきたけ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-097.webp",
     "description": "えのき。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -12964,7 +13156,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-097",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "029",
@@ -12978,9 +13172,9 @@
     ],
     "mappingNote": "",
     "officialName": "（しめじ類）　ぶなしめじ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-098.webp",
     "description": "ぶなしめじ。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13098,7 +13292,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-098",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "107",
@@ -13112,9 +13308,9 @@
     ],
     "mappingNote": "",
     "officialName": "まいたけ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-099.webp",
     "description": "まいたけ。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13232,7 +13428,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-099",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "108",
@@ -13246,9 +13444,9 @@
     ],
     "mappingNote": "",
     "officialName": "しいたけ　生しいたけ　菌床栽培　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-100.webp",
     "description": "しいたけ。菌床栽培・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13366,7 +13564,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-100",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "109",
@@ -13379,9 +13579,9 @@
     ],
     "mappingNote": "",
     "officialName": "（ひらたけ類）　エリンギ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-101.webp",
     "description": "エリンギ。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13499,7 +13699,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-101",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "110",
@@ -13512,9 +13714,9 @@
     ],
     "mappingNote": "",
     "officialName": "なめこ　株採り　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-102.webp",
     "description": "なめこ。株採り・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13632,7 +13834,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-102",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "111",
@@ -13645,9 +13849,9 @@
     ],
     "mappingNote": "",
     "officialName": "マッシュルーム　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-103.webp",
     "description": "マッシュルーム。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13764,7 +13968,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-103",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "015",
@@ -13779,9 +13985,9 @@
     ],
     "mappingNote": "",
     "officialName": "こめ　［水稲穀粒］　精白米　うるち米",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-104.webp",
     "description": "白米。精白米・うるち米・炊飯前の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -13898,7 +14104,9 @@
     "tags": [
       "低脂質",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-104",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。炊飯前の精白米。炊飯後の旧画像を差し替え。"
   },
   {
     "id": "112",
@@ -13911,9 +14119,9 @@
     ],
     "mappingNote": "",
     "officialName": "こめ　［水稲穀粒］　玄米",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-105.webp",
     "description": "玄米。水稲穀粒・炊飯前の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14032,7 +14240,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-105",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "017",
@@ -14046,9 +14256,9 @@
     ],
     "mappingNote": "",
     "officialName": "えんばく　オートミール",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-106.webp",
     "description": "オートミール。乾燥・未調理の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14166,7 +14376,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-106",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "113",
@@ -14180,9 +14392,9 @@
     ],
     "mappingNote": "",
     "officialName": "おおむぎ　押麦　乾",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-107.webp",
     "description": "押し麦。乾の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14300,7 +14512,9 @@
       "低脂質",
       "食物繊維",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-107",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "016",
@@ -14313,9 +14527,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　角形食パン　食パン",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-108.webp",
     "description": "食パン。角形食パン・焼く前の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14431,7 +14645,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-108",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "114",
@@ -14444,9 +14660,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　全粒粉パン",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-109.webp",
     "description": "全粒粉パン。製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14563,7 +14779,9 @@
     "tags": [
       "食物繊維",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-109",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "115",
@@ -14576,9 +14794,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［パン類］　ロールパン",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-110.webp",
     "description": "ロールパン。製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14694,7 +14912,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-110",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "018",
@@ -14707,9 +14927,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［うどん・そうめん類］　うどん　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-111.webp",
     "description": "うどん。ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14826,7 +15046,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-111",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "116",
@@ -14840,9 +15062,9 @@
     ],
     "mappingNote": "",
     "officialName": "そば　そば　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-112.webp",
     "description": "そば。ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -14958,7 +15180,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低脂質"
-    ]
+    ],
+    "imageMappingId": "food-112",
+    "imageNote": "2026-12-02 ユーザー提供の差し替え画像を確認。ゆでたそば。乾麺の旧画像を差し替え。"
   },
   {
     "id": "117",
@@ -14972,9 +15196,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［マカロニ・スパゲッティ類］　マカロニ・スパゲッティ　乾",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-113.webp",
     "description": "スパゲッティ。乾の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15092,7 +15316,9 @@
       "低脂質",
       "食物繊維",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-113",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "118",
@@ -15106,9 +15332,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［中華めん類］　中華めん　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-114.webp",
     "description": "中華麺。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15225,7 +15451,9 @@
     "tags": [
       "低脂質",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-114",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "119",
@@ -15239,9 +15467,9 @@
     ],
     "mappingNote": "",
     "officialName": "こむぎ　［うどん・そうめん類］　そうめん・ひやむぎ　乾",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-115.webp",
     "description": "そうめん。乾の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15358,7 +15586,9 @@
     "tags": [
       "低脂質",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-115",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "024",
@@ -15372,9 +15602,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　じゃがいも　塊茎　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-116.webp",
     "description": "じゃがいも。塊茎・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15492,7 +15722,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-116",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "120",
@@ -15506,9 +15738,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-117.webp",
     "description": "さつまいも。塊根・皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15624,7 +15856,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低脂質"
-    ]
+    ],
+    "imageMappingId": "food-117",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "121",
@@ -15638,9 +15872,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（さといも類）　さといも　球茎　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-118.webp",
     "description": "里芋。球茎・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15757,7 +15991,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-118",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "122",
@@ -15771,9 +16007,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-119.webp",
     "description": "長芋。塊根・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -15890,7 +16126,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-119",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "123",
@@ -15903,9 +16141,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　こんにゃく　板こんにゃく　精粉こんにゃく",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-120.webp",
     "description": "こんにゃく。板こんにゃく・精粉こんにゃくの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16021,7 +16259,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-120",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "124",
@@ -16034,9 +16274,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜いも類＞　こんにゃく　しらたき",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-121.webp",
     "description": "しらたき。製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16152,7 +16392,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-121",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "027",
@@ -16165,9 +16407,9 @@
     ],
     "mappingNote": "",
     "officialName": "バナナ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-122.webp",
     "description": "バナナ。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16284,7 +16526,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-122",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "028",
@@ -16298,9 +16542,9 @@
     ],
     "mappingNote": "",
     "officialName": "りんご　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-123.webp",
     "description": "りんご。皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16417,7 +16661,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-123",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "125",
@@ -16431,9 +16677,9 @@
     ],
     "mappingNote": "",
     "officialName": "キウイフルーツ　緑肉種　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-124.webp",
     "description": "キウイフルーツ。緑肉種・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16551,7 +16797,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-124",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "126",
@@ -16565,9 +16813,9 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　うんしゅうみかん　じょうのう　普通　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-125.webp",
     "description": "みかん。うんしゅうみかん・じょうのう・普通・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16685,7 +16933,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-125",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "127",
@@ -16698,9 +16948,9 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　オレンジ　ネーブル　砂じょう　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-126.webp",
     "description": "オレンジ。ネーブル・砂じょう・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16818,7 +17068,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-126",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "128",
@@ -16832,9 +17084,9 @@
     ],
     "mappingNote": "",
     "officialName": "いちご　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-127.webp",
     "description": "いちご。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -16952,7 +17204,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-127",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "129",
@@ -16965,9 +17219,9 @@
     ],
     "mappingNote": "",
     "officialName": "ブルーベリー　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-128.webp",
     "description": "ブルーベリー。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17085,7 +17339,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-128",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "130",
@@ -17099,9 +17355,9 @@
     ],
     "mappingNote": "",
     "officialName": "パインアップル　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-129.webp",
     "description": "パイナップル。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17219,7 +17475,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-129",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "131",
@@ -17233,9 +17491,9 @@
     ],
     "mappingNote": "",
     "officialName": "ぶどう　皮なし　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-130.webp",
     "description": "ぶどう。皮なし・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17352,7 +17610,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-130",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "132",
@@ -17365,9 +17625,9 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　グレープフルーツ　白肉種　砂じょう　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-131.webp",
     "description": "グレープフルーツ。白肉種・砂じょう・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17485,7 +17745,9 @@
       "低脂質",
       "低カロリー",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-131",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "133",
@@ -17498,9 +17760,9 @@
     ],
     "mappingNote": "",
     "officialName": "アボカド　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-132.webp",
     "description": "アボカド。生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17616,7 +17878,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-132",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "134",
@@ -17629,9 +17893,9 @@
     ],
     "mappingNote": "",
     "officialName": "（かんきつ類）　レモン　全果　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-133.webp",
     "description": "レモン。全果・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17750,7 +18014,9 @@
       "低カロリー",
       "食物繊維",
       "ビタミン補給"
-    ]
+    ],
+    "imageMappingId": "food-133",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "030",
@@ -17763,9 +18029,9 @@
     ],
     "mappingNote": "",
     "officialName": "わかめ　乾燥わかめ　素干し　水戻し",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-134.webp",
     "description": "わかめ。乾燥わかめ・素干し・水戻しの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -17884,7 +18150,9 @@
       "低カロリー",
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-134",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "135",
@@ -17897,9 +18165,9 @@
     ],
     "mappingNote": "",
     "officialName": "ひじき　ほしひじき　ステンレス釜　ゆで",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-135.webp",
     "description": "ひじき。ほしひじき・ステンレス釜・ゆでの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18017,7 +18285,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-135",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "136",
@@ -18032,9 +18302,9 @@
     ],
     "mappingNote": "",
     "officialName": "あまのり　焼きのり",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-136.webp",
     "description": "焼きのり。焼きのり・乾燥製品の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18155,7 +18425,9 @@
       "ビタミン補給",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-136",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "137",
@@ -18168,9 +18440,9 @@
     ],
     "mappingNote": "",
     "officialName": "（もずく類）　もずく　塩蔵　塩抜き",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-137.webp",
     "description": "もずく。塩蔵・塩抜きの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18287,7 +18559,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-137",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "138",
@@ -18300,9 +18574,9 @@
     ],
     "mappingNote": "",
     "officialName": "わかめ　めかぶわかめ　生",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-138.webp",
     "description": "めかぶ。めかぶわかめ・生の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18420,7 +18694,9 @@
       "低脂質",
       "低カロリー",
       "食物繊維"
-    ]
+    ],
+    "imageMappingId": "food-138",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "139",
@@ -18433,9 +18709,9 @@
     ],
     "mappingNote": "",
     "officialName": "アーモンド　いり　無塩",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-139.webp",
     "description": "アーモンド。いり・無塩の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18555,7 +18831,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-139",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "140",
@@ -18569,9 +18847,9 @@
     ],
     "mappingNote": "",
     "officialName": "くるみ　いり",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-140.webp",
     "description": "くるみ。いりの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18689,7 +18967,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-140",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "141",
@@ -18702,9 +18982,9 @@
     ],
     "mappingNote": "",
     "officialName": "カシューナッツ　フライ　味付け",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-141.webp",
     "description": "カシューナッツ。フライ・味付けの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18824,7 +19104,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-141",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "142",
@@ -18838,9 +19120,9 @@
     ],
     "mappingNote": "",
     "officialName": "らっかせい　大粒種　いり",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-142.webp",
     "description": "落花生。大粒種・いりの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -18960,7 +19242,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-142",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "143",
@@ -18974,9 +19258,9 @@
     ],
     "mappingNote": "",
     "officialName": "ごま　いり",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-143.webp",
     "description": "ごま。いりの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19096,7 +19380,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-143",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "144",
@@ -19110,9 +19396,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜コーヒー・ココア類＞　ココア　ピュアココア",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-144.webp",
     "description": "純ココア。ピュアココア・粉末の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19232,7 +19518,9 @@
       "食物繊維",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-144",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "145",
@@ -19246,9 +19534,9 @@
     ],
     "mappingNote": "",
     "officialName": "（その他）　はちみつ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-145.webp",
     "description": "はちみつ。製品状態の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19364,7 +19652,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-145",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "146",
@@ -19377,9 +19667,9 @@
     ],
     "mappingNote": "",
     "officialName": "（植物油脂類）　オリーブ油",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-146.webp",
     "description": "オリーブオイル。オリーブ油の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19495,7 +19785,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-146",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "147",
@@ -19508,9 +19800,9 @@
     ],
     "mappingNote": "",
     "officialName": "（植物油脂類）　ごま油",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-147.webp",
     "description": "ごま油。ごま油の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19626,7 +19918,9 @@
     "fattyAcidSourceUrl": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
     "tags": [
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-147",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   },
   {
     "id": "148",
@@ -19641,9 +19935,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜調味料類＞　（みそ類）　米みそ　淡色辛みそ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-148.webp",
     "description": "米みそ。淡色辛みその可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19760,7 +20054,9 @@
     "tags": [
       "食物繊維",
       "ミネラル補給"
-    ]
+    ],
+    "imageMappingId": "food-148",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "149",
@@ -19775,9 +20071,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜調味料類＞　（しょうゆ類）　こいくちしょうゆ",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-149.webp",
     "description": "こいくちしょうゆ。こいくちしょうゆの可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -19894,7 +20190,9 @@
     "tags": [
       "低脂質",
       "低カロリー"
-    ]
+    ],
+    "imageMappingId": "food-149",
+    "imageNote": "外観上の明確な矛盾なし。魚種・部位・脂肪分などは画像のみで保証できない参考イメージとして採用。"
   },
   {
     "id": "150",
@@ -19908,9 +20206,9 @@
     ],
     "mappingNote": "",
     "officialName": "＜魚類＞　（かつお類）　加工品　かつお節",
-    "imagePath": null,
+    "imagePath": "assets/images/foods/food-150.webp",
     "description": "かつお節。かつお節の可食部100g当たりの公式成分値です。",
-    "imageStatus": "placeholder",
+    "imageStatus": "registered",
     "priceBasis": "可食部100g",
     "referencePrice": null,
     "priceWeight": 100,
@@ -20030,6 +20328,8 @@
       "低脂質",
       "ミネラル補給",
       "エネルギー補給"
-    ]
+    ],
+    "imageMappingId": "food-150",
+    "imageNote": "名称・登録状態と外観に明確な矛盾なし。"
   }
 ]

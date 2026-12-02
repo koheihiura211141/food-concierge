@@ -48,3 +48,6 @@
 .food-card [data-food-tag="ビタミン補給"]{background:#fff4cc;color:#5c4200;border-color:#d5b34f}
 .food-card [data-food-tag="ミネラル補給"]{background:#f0e6fa;color:#542c70;border-color:#bd9bd5}
 .food-card [data-food-tag="エネルギー補給"]{background:#fce3ef;color:#6d2445;border-color:#d69ab5}
+
+/* 食材画像は元の比率を保ち、既存のカード・表内に収める。 */
+.ranking-food-image{display:inline-block;width:48px;height:48px;vertical-align:middle;margin-inline-end:8px}.detail-visual .food-image{display:block;width:min(100%,300px);height:auto;aspect-ratio:1;object-fit:contain}
