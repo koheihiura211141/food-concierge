@@ -1,0 +1,94 @@
+import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
+
+const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージ（簡略イラスト）で、実際の材料や盛り付けと異なる場合があります。栄養価は未算出です。';
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+function anchor(path, text, cls) {
+  const node = el('a', text, cls); node.href = path; return node;
+}
+function image(recipe) {
+  const figure = el('figure', null, 'recipe-figure');
+  const img = el('img');
+  img.width = 640; img.height = 420; img.loading = 'lazy';
+  img.alt = recipe.imageAlt || recipe.title + 'の完成イメージ（イラスト）';
+  const caption = el('figcaption', '完成イメージ（イラスト）', 'small muted');
+  const fallback = () => { img.hidden = true; caption.textContent = '画像を表示できません。完成イメージ（イラスト）は準備中です。'; figure.classList.add('recipe-image-missing'); };
+  img.addEventListener('error', fallback, {once: true});
+  const src = recipeImageURL(recipe);
+  if (src) img.src = src; else fallback();
+  figure.append(img, caption); return figure;
+}
+function metadata(recipe) { return recipe.servings + '人分 · ' + recipe.minutes + '分 · ' + recipe.difficulty; }
+function card(recipe, food) {
+  const article = el('article', null, 'card recipe-card');
+  const title = el('h3');
+  title.append(anchor('recipe.html?id=' + encodeURIComponent(recipe.id) + '&food=' + encodeURIComponent(food.id), recipe.title));
+  article.append(image(recipe), title, el('p', metadata(recipe), 'small muted'));
+  return article;
+}
+function errorPanel(host, retry) {
+  const panel = el('div', null, 'alert error'); panel.setAttribute('role', 'alert');
+  panel.append(el('p', 'レシピデータを取得できませんでした。通信状態を確認して再度お試しください。'));
+  const button = el('button', '再試行', 'btn secondary'); button.type = 'button';
+  button.onclick = () => { panel.remove(); retry(); }; panel.append(button); host.append(panel);
+}
+export async function mountFoodRecipes(main, foods) {
+  const food = foods.find(f => f.id === new URLSearchParams(location.search).get('id'));
+  if (!food) return;
+  const section = el('section', null, 'section'); section.id = 'food-recipes';
+  section.append(el('h2', 'この食材で作れるレシピ'));
+  const overview = main.querySelector('.split');
+  if (overview) overview.after(section); else main.append(section);
+  const load = async () => {
+    const status = el('p', 'レシピを読み込み中…'); status.setAttribute('role', 'status'); section.append(status);
+    try {
+      const pack = await getRecipePack();
+      const entry = pack.foods.find(p => matchFood(p.name, foods)?.id === food.id);
+      if (!entry) { section.append(el('p', 'この食材のレシピはまだ登録されていません。')); return; }
+      for (const [ids, title] of [[entry.recipeIds, null], [entry.relatedRecipeIds, '関連レシピ']]) {
+        const recipes = (ids ?? []).map(id => pack.recipes.find(r => r.id === id)).filter(Boolean);
+        if (!recipes.length) continue;
+        if (title) section.append(el('h3', title));
+        const grid = el('div', null, 'grid two recipe-grid');
+        grid.append(...recipes.map(r => card(r, food))); section.append(grid);
+      }
+      section.append(el('p', notice, 'small muted'));
+    } catch { errorPanel(section, load); } finally { status.remove(); }
+  };
+  await load();
+}
+export async function mountRecipe(main, foods) {
+  main.replaceChildren();
+  const back = anchor('foods.html', '食材一覧へ戻る', 'btn secondary'); main.append(back);
+  try {
+    const pack = await getRecipePack();
+    const params = new URLSearchParams(location.search);
+    const recipe = pack.recipes.find(r => r.id === params.get('id'));
+    if (!recipe) { main.append(el('h1', 'レシピが見つかりません'), el('p', 'レシピIDが無効か、登録されていません。')); return; }
+    const origin = foods.find(f => f.id === params.get('food'));
+    const originPack = origin && pack.foods.find(p => matchFood(p.name, foods)?.id === origin.id);
+    const primary = matchFood(recipe.primaryFood, foods);
+    const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
+    if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
+    document.title = recipe.title + ' | 食材コンシェルジュ';
+    main.append(el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
+    const intro = el('div', null, 'split section');
+    const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量（' + recipe.servings + '人分）'));
+    const list = el('dl', null, 'data-list');
+    for (const item of recipe.ingredients) {
+      const term = el('dt'); const matched = matchFood(item.name, foods);
+      term.append(matched ? anchor('food-detail.html?id=' + encodeURIComponent(matched.id), item.name) : document.createTextNode(item.name));
+      list.append(term, el('dd', item.amount));
+    }
+    ingredients.append(list); intro.append(image(recipe), ingredients); main.append(intro);
+    const steps = el('section', null, 'card section'); steps.append(el('h2', '作り方'));
+    const ordered = el('ol', null, 'recipe-steps'); ordered.append(...recipe.steps.map(s => el('li', s))); steps.append(ordered); main.append(steps);
+    const notes = el('section', null, 'card section'); notes.append(el('h2', '注意点'));
+    const bullets = el('ul'); bullets.append(...recipe.notes.map(n => el('li', n))); notes.append(bullets, el('p', notice, 'small muted')); main.append(notes);
+    main.append(anchor(back.getAttribute('href'), back.textContent, 'btn secondary'));
+  } catch { main.append(el('h1', 'レシピを表示できませんでした')); errorPanel(main, () => mountRecipe(main, foods)); }
+}

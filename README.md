@@ -148,3 +148,11 @@ Spring Securityで認証・所有者確認・CSRF対策を実装し、登録POST
 本物の認証、DB、外部価格API、未取得86品目の参考価格調査、保存情報の調査、通知、自動在庫消費は未実装です。ブラウザ操作基盤が接続できず、実画面・レスポンシブ表示・キーボード・スクリーンリーダー・実ブラウザの保存と画面遷移は未検証です。WCAG 2.2 AAへの適合を保証するものではありません。
 
 取得済み価格の再生成は npm run prices:build。次の調査月へ更新する場合は、元資料・銘柄・調査対象期間・取得日も更新し、npm testを実行してください。
+
+## 提供レシピパック
+
+食材詳細の「この食材で作れるレシピ」から公開レシピ詳細へ遷移できます。`recipe_pack/recipes.json` と `recipe_pack/images/` を使用します。`recipe.html?id=recipe-001` で直接アクセスできます。レシピは実調理未検証、画像は簡略イラスト、栄養価は未算出です。
+
+GitHub Pagesはビルド不要です。既存のHTMLとassetsに加え、recipe.html・recipe_packフォルダ・.nojekyllを公開元ルートへ含めてください。ローカルは `npm start` で開きます。
+
+`npm test` は既存機能とレシピデータを検証します。`npm run test:recipes:browser` はChromeでPC/SPの遷移、画像、既存検索・ランキング・目的別提案、エラー表示を検証します。Chromeが標準配置以外の場合はCHROME_PATHを指定してください。今回の検証範囲・照合結果・変更ファイルは [RECIPE_IMPLEMENTATION_REPORT.md](RECIPE_IMPLEMENTATION_REPORT.md) を参照してください。上記の過去の未検証記述に対し、今回この範囲の実ブラウザ検証を実施済みです。

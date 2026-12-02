@@ -2,6 +2,7 @@ import {page,isApp,navigation,heading,empty,notify,esc} from '../common.js';
 import {getFoods,withPrices} from '../food-service.js';
 import {read,storageError} from '../storage.js';
 import {home,about,mountRanking,mountSearch,detail} from './public.js';
+import {mountFoodRecipes,mountRecipe} from './recipes.js';
 import {auth,dashboard,purchases,purchaseForm,settings,bindPurchaseDeletes} from './account.js';
 import {inventory,inventoryForm,recipeList,recipeDetail,expenses,shopping,waste} from './extras.js';
 // 登録画像の読み込みに失敗しても、共通プレースホルダーに戻す。
@@ -21,7 +22,8 @@ async function start(){
    case 'ranking':case 'app/ranking':mountRanking(main,foods,personal);break;
    case 'recommend':case 'app/recommend':mountSearch(main,foods,'recommend',personal);break;
    case 'foods':mountSearch(main,foods,'foods',false);break;
-   case 'food-detail':detail(main,foods);break;
+   case 'food-detail':detail(main,foods);await mountFoodRecipes(main,foods);break;
+   case 'recipe':await mountRecipe(main,foods);break;
    case 'app/dashboard':{const draw=()=>{dashboard(main,withPrices(raw,read('purchases')));bindPurchaseDeletes(main,draw)};draw();break;}
    case 'app/purchases':purchases(main,foods);if(new URLSearchParams(location.search).has('saved'))notify('購入価格を保存しました。個人ランキングに反映されます。');break;
    case 'app/purchase-new':case 'app/purchase-edit':purchaseForm(main,foods,page.endsWith('edit'));break;

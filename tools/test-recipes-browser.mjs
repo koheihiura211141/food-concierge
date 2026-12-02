@@ -1,0 +1,71 @@
+import {spawn} from 'node:child_process';
+import {mkdir,writeFile} from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {serve} from './serve.mjs';
+import {runRecipeTests} from './test-recipes.mjs';
+
+const qa=path.resolve('.qa'); await mkdir(qa,{recursive:true});
+const data=await runRecipeTests();
+const server=await serve(path.resolve('.'),4175,'/food-concierge');
+const chrome=spawn(process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe',[
+  '--headless=new','--disable-gpu','--no-sandbox','--no-first-run','--no-default-browser-check',
+  '--remote-debugging-port=9335','--user-data-dir='+path.join(qa,'recipe-chrome-profile'),'about:blank'
+],{windowsHide:true,stdio:'ignore'});
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+let socket;
+try {
+  let target;
+  for(let i=0;i<50;i++){try{target=(await (await fetch('http://127.0.0.1:9335/json/list',{signal:AbortSignal.timeout(500)})).json()).find(t=>t.type==='page');if(target)break}catch{}await delay(100)}
+  assert.ok(target,'Chrome DevTools起動');
+  socket=new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((r,j)=>{socket.addEventListener('open',r,{once:true});socket.addEventListener('error',j,{once:true})});
+  let serial=0; const pending=new Map(); const exceptions=[];
+  socket.addEventListener('message',e=>{const msg=JSON.parse(e.data);if(msg.id){const cb=pending.get(msg.id);pending.delete(msg.id);msg.error?cb?.reject(Error(JSON.stringify(msg.error))):cb?.resolve(msg.result)}else if(msg.method==='Runtime.exceptionThrown')exceptions.push(msg.params.exceptionDetails)});
+  const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial;const timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout: '+method))},10000);pending.set(id,{resolve:r=>{clearTimeout(timer);resolve(r)},reject:e=>{clearTimeout(timer);reject(e)}});socket.send(JSON.stringify({id,method,params}))});
+  const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
+  const wait=async expression=>{for(let i=0;i<150;i++){if(await evaluate(expression))return;await delay(50)}throw Error('Timeout: '+expression)};
+  const navigate=async file=>{await send('Page.navigate',{url:'http://127.0.0.1:4175/food-concierge/'+file});await wait("document.readyState==='complete' && !document.querySelector('.loading')");};
+  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
+  const checks=[];
+  for(const [label,width,height] of [['pc',1440,1000],['sp',390,844]]){
+    await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:label==='sp'});
+    await navigate('food-detail.html?id=001');await wait("document.querySelectorAll('#food-recipes .recipe-card').length>=2");
+    assert.equal(await evaluate("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length"),2);
+    await evaluate("document.querySelector('#food-recipes').scrollIntoView({behavior:'instant'})");
+    await evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
+    const shot=await send('Page.captureScreenshot',{format:'png'});await writeFile(path.join(qa,'recipes-food-'+label+'.png'),Buffer.from(shot.data,'base64'));
+    await evaluate("document.querySelector('#food-recipes a').focus()");
+    await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+    await wait("location.pathname.endsWith('recipe.html') && document.querySelector('.recipe-steps')");
+    assert.equal(await evaluate("document.querySelector('h1').textContent"),'鶏むね肉（皮なし）のキャベツ蒸し');
+    await wait("document.querySelector('img[loading=lazy]').complete && document.querySelector('img[loading=lazy]').naturalWidth>0");
+    assert.equal(await evaluate('document.documentElement.scrollWidth <= innerWidth'),true);
+    await evaluate('scrollTo(0,0)');const shot2=await send('Page.captureScreenshot',{format:'png'});await writeFile(path.join(qa,'recipes-detail-'+label+'.png'),Buffer.from(shot2.data,'base64'));
+    await evaluate("document.querySelector('#main > a').click()");await wait("location.pathname.endsWith('food-detail.html') && document.querySelectorAll('.recipe-card').length>=2");
+    checks.push(label+': 食材→レシピ（Enterキー）→食材、画像表示、横はみ出しなし');
+    await navigate('recipe.html?id=recipe-300');await wait("document.querySelector('.recipe-steps')");checks.push(label+': 末尾レシピへの直接アクセス');
+    await navigate('foods.html?q=鶏'); assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
+    await navigate('ranking.html');assert.ok(await evaluate("document.querySelectorAll('tbody tr').length>0"));
+    await navigate('recommend.html?goal=protein');assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
+    checks.push(label+': 食材検索・ランキング・目的別提案');
+  }
+  await navigate('recipe.html?id=unknown');assert.match(await evaluate("document.querySelector('h1').textContent"),/見つかりません/);
+  await navigate('food-detail.html?id=unknown');assert.match(await evaluate("document.querySelector('#main').textContent"),/食材が見つかりません/);
+  checks.push('未登録レシピID・食材IDの案内');
+  await send('Network.setBlockedURLs',{urls:['*recipe_pack/recipes.json*']});
+  await navigate('food-detail.html?id=001');await wait("document.querySelector('#food-recipes button')");
+  assert.ok(await evaluate("document.querySelector('#compareFood') !== null"));
+  await navigate('recipe.html?id=recipe-001');await wait("document.querySelector('#main button')");
+  await send('Network.setBlockedURLs',{urls:[]});await evaluate("document.querySelector('#main button').click()");await wait("document.querySelector('.recipe-steps')");
+  checks.push('データ取得失敗：食材詳細の既存機能維持・レシピ詳細エラー・再試行成功');
+  await send('Network.setBlockedURLs',{urls:['*recipe_pack/images/*']});
+  await navigate('recipe.html?id=recipe-001');await wait("document.querySelector('.recipe-image-missing')");
+  assert.ok(await evaluate("document.querySelector('.recipe-steps') !== null"));
+  await navigate('food-detail.html?id=001');await wait("document.querySelectorAll('.recipe-card .recipe-image-missing').length>=2");
+  checks.push('画像失敗：カードと詳細で代替文、本文とリンク維持');
+  await send('Network.setBlockedURLs',{urls:[]});
+  assert.deepEqual(exceptions,[]);
+  const result={data,checks,uncaughtExceptions:exceptions.length,hosting:'GitHub Pages相当の /food-concierge/ サブパス',viewports:['1440x1000','390x844']};
+  await writeFile(path.join(qa,'recipe-browser-results.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));
+}finally{socket?.close();chrome.kill();await new Promise(r=>server.close(r))}
