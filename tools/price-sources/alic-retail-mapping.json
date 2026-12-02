@@ -1,0 +1,80 @@
+{
+  "retrievedDate": "2026-12-02",
+  "date": "2026-10-31",
+  "periodLabel": "2026年10月 月次",
+  "dateMeaning": "月次調査の並べ替え用期間末日。個別の採価日ではない。",
+  "source": "農畜産業振興機構（ALIC） 全国の小売価格",
+  "region": "全国平均",
+  "priceCategory": "通常価格（特売価格を除く）",
+  "datasets": [
+    {
+      "file": "alic-chicken-202610.xlsx",
+      "url": "https://lin.alic.go.jp/alic/statis/dome/data2/j_excel/4035a.xlsx",
+      "row": 26,
+      "headerRow": 6,
+      "items": [
+        {
+          "foodId": "031",
+          "column": "D",
+          "header": "むね",
+          "type": "estimated",
+          "basis": "edible",
+          "specification": "国産鶏肉・むね・通常価格",
+          "note": "皮の有無が未指定の小売統計を皮ありに仮対応。販売重量100gを可食部100gと仮定。皮なしへの転用は行わない。"
+        },
+        {
+          "foodId": "003",
+          "column": "E",
+          "header": "ささみ",
+          "type": "estimated",
+          "basis": "whole",
+          "specification": "国産鶏肉・ささみ・通常価格",
+          "note": "筋の除去状態が未指定の販売重量100gに、成分表の標準廃棄率5%を仮適用。筋取り済み製品では異なる。"
+        }
+      ]
+    },
+    {
+      "file": "alic-pork-202610.xlsx",
+      "url": "https://lin.alic.go.jp/alic/statis/dome/data2/j_excel/3111a.xlsx",
+      "row": 29,
+      "headerRow": 8,
+      "items": [
+        {
+          "foodId": "038",
+          "column": "E",
+          "header": "もも",
+          "type": "estimated",
+          "basis": "edible",
+          "specification": "国産豚肉・もも・通常価格",
+          "note": "部位が一致する小売統計。脂身の除去条件が未指定のため脂身つきに仮対応。"
+        }
+      ]
+    },
+    {
+      "file": "alic-beef-imported-202610.xlsx",
+      "url": "https://lin.alic.go.jp/alic/statis/dome/data2/j_excel/2105a.xlsx",
+      "row": 29,
+      "headerRow": 8,
+      "items": [
+        {
+          "foodId": "005",
+          "column": "F",
+          "header": "もも",
+          "type": "estimated",
+          "basis": "edible",
+          "specification": "豪州産牛肉・もも・通常価格",
+          "note": "部位を区別できる豪州産ももを採用。輸入牛もも赤肉への参考値で、脂身除去条件は未指定、歩留まり補正なし。以前の東京都区部11月の混合部位価格423円に代えて採用。"
+        },
+        {
+          "foodId": "042",
+          "column": "C",
+          "header": "かたロース",
+          "type": "estimated",
+          "basis": "edible",
+          "specification": "豪州産牛肉・かたロース・通常価格",
+          "note": "部位を区別できる豪州産かたロースを採用。脂身条件は未指定。米国産との加重平均は算出しない。以前の東京都区部11月の混合部位価格423円に代えて採用。"
+        }
+      ]
+    }
+  ]
+}

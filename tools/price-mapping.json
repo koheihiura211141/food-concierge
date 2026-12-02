@@ -387,24 +387,6 @@
     "type": "verified"
   },
   {
-    "foodId": "005",
-    "name": "牛もも肉（赤身）",
-    "code": "1203",
-    "weight": 100,
-    "basis": "edible",
-    "type": "estimated",
-    "note": "輸入牛の肩ロースまたはももの混合規格。もも赤肉専用の価格ではなく、脂身除去による歩留まり補正なし。"
-  },
-  {
-    "foodId": "042",
-    "name": "牛肩ロース肉",
-    "code": "1203",
-    "weight": 100,
-    "basis": "edible",
-    "type": "estimated",
-    "note": "輸入牛の肩ロースまたはももの混合規格。肩ロース単独価格ではない。"
-  },
-  {
     "foodId": "039",
     "name": "豚バラ肉",
     "code": "1211",
@@ -466,5 +448,59 @@
     "basis": "edible",
     "type": "verified",
     "note": "焼きちくわの販売重量100g。煮込み用を除く。"
+  },
+  {
+    "foodId": "026",
+    "name": "ほうれん草",
+    "code": "1402",
+    "weight": 1000,
+    "basis": "whole",
+    "type": "verified",
+    "note": "販売重量kgから標準廃棄率で可食部換算。"
+  },
+  {
+    "foodId": "119",
+    "name": "そうめん",
+    "code": "1041",
+    "weight": 300,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "手延べそうめん300gの小売価格を一般の乾そうめんの参考値に対応。製法・銘柄の価格差は未補正。"
+  },
+  {
+    "foodId": "131",
+    "name": "ぶどう",
+    "code": "1531",
+    "weight": 1000,
+    "basis": "whole",
+    "type": "estimated",
+    "note": "デラウェアの季節価格を皮なしぶどうの参考値に対応。成分表の標準廃棄率で換算。品種指定・最新調査月を確認。"
+  },
+  {
+    "foodId": "071",
+    "name": "プロセスチーズ",
+    "code": "1331",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "とろけるスライスチーズの価格を一般のプロセスチーズの参考値に対応。製品ごとの配合差は未補正。"
+  },
+  {
+    "foodId": "139",
+    "name": "アーモンド",
+    "code": "1594",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "袋入りアーモンドの統計は塩・焙煎の指定がないため、いり・無塩への仮対応。"
+  },
+  {
+    "foodId": "150",
+    "name": "かつお節",
+    "code": "1161",
+    "weight": 100,
+    "basis": "edible",
+    "type": "estimated",
+    "note": "かつおかれぶし削りぶしの小売価格を一般のかつお節の参考値に対応。加工規格の差は未補正。"
   }
 ]

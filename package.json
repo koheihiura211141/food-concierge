@@ -9,6 +9,7 @@
     "data:build": "node tools/import-foods.mjs",
     "prices:build": "node tools/import-prices.mjs",
     "images:build": "node tools/import-food-images.mjs",
-    "test:images:browser": "node tools/test-food-images-browser.mjs"
+    "test:images:browser": "node tools/test-food-images-browser.mjs",
+    "test:prices:browser": "node tools/test-price-review-browser.mjs"
   }
 }

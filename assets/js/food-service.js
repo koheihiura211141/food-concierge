@@ -10,7 +10,7 @@ export function proteinCost(price,protein){return positive(price)&&positive(prot
 export function applyReferencePrices(foods,entries=[]){return foods.map(f=>{const p=entries.filter(p=>p.foodId===f.id&&['verified','estimated'].includes(p.type)&&positive(p.amount)&&positive(p.weight)&&positive(p.edibleRate)&&p.edibleRate<=1&&typeof p.source==='string'&&p.source.trim()&&validDate(p.date)&&p.date<=today()).sort((a,b)=>b.date.localeCompare(a.date))[0];const price=p?unitPrice(p.amount,p.weight*p.edibleRate):null;return {...f,referencePrice:price,priceType:price===null?'missing':p.type,priceSource:price===null?'未取得':p.source,priceDate:price===null?null:p.date,region:p?.region??null,pricePeriod:p?.periodLabel??p?.date??null,priceRetrievedDate:p?.retrievedDate??null,priceSourceUrl:p?.sourceUrl??null,priceOriginalUnit:p?.originalUnit??null,priceWeight:p?.weight??null,priceEdibleRate:p?.edibleRate??null,priceConversionNote:p?.conversionNote??null,priceSpecification:p?.specification??null}})}
 export async function getFoods(){const [r,p]=await Promise.all([fetch(new URL('../data/foods.json',import.meta.url)),fetch(new URL('../data/prices.json',import.meta.url))]);if(!r.ok||!p.ok)throw Error('食材データを取得できません。HTTPサーバーで起動し、再読み込みしてください。');const [data,prices]=await Promise.all([r.json(),p.json()]);if(!Array.isArray(data)||!Array.isArray(prices.entries))throw Error('食材・価格データの形式が不正です。');return applyReferencePrices(data,prices.entries)}
 // 食材IDは既存の購入・在庫との対応を維持。個人価格は可食部重量で登録する。
-export function withPrices(foods,purchases=[]){return foods.map(f=>{const p=purchases.filter(p=>p.foodId===f.id&&unitPrice(p.price,p.weight)!==null&&validDate(p.date)&&p.date<=today()).sort((a,b)=>b.date.localeCompare(a.date)||(b.updatedAt??'').localeCompare(a.updatedAt??''))[0];return {...f,price:p?unitPrice(p.price,p.weight):f.referencePrice,priceKind:p?'自分の購入価格':positive(f.referencePrice)?f.priceType==='estimated'?'推定参考価格':'参考価格（統計換算）':'価格未取得',usedDate:p?p.date:(f.pricePeriod??f.priceDate),usedRegion:p?'購入店舗（地域未登録）':f.region,usedSource:p?'手入力'+(p.store?'・'+p.store:''):f.priceSource}})}
+export function withPrices(foods,purchases=[]){return foods.map(f=>{const p=purchases.filter(p=>p.foodId===f.id&&unitPrice(p.price,p.weight)!==null&&validDate(p.date)&&p.date<=today()).sort((a,b)=>b.date.localeCompare(a.date)||(b.updatedAt??'').localeCompare(a.updatedAt??''))[0];const price=p?unitPrice(p.price,p.weight):f.referencePrice;return {...f,price,tags:foodTags({...f,price}),priceKind:p?'自分の購入価格':positive(f.referencePrice)?f.priceType==='estimated'?'推定参考価格':'参考価格（統計換算）':'価格未取得',usedDate:p?p.date:(f.pricePeriod??f.priceDate),usedRegion:p?'購入店舗（地域未登録）':f.region,usedSource:p?'手入力'+(p.store?'・'+p.store:''):f.priceSource}})}
 export function rank(foods,key='protein'){return foods.map(f=>({...f,value:key==='price'?(positive(f.price)?f.price:null):key==='proteinCost'?proteinCost(f.price,f.protein):nutrientPer100(f[key],f.price)})).filter(f=>f.value!==null).sort((a,b)=>((key==='price'||key==='proteinCost')?a.value-b.value:b.value-a.value)||a.id.localeCompare(b.id))}
 export function rankNutrition(foods,key='protein'){if(!nutrients[key])return [];return foods.filter(f=>nutrient(f[key])).map(f=>({...f,value:f[key]})).sort((a,b)=>b.value-a.value||a.id.localeCompare(b.id))}
 const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
@@ -29,8 +29,10 @@ export function prioritizeLowerNutrients(foods,selected=[]){
 
 export const searchSortOptions={recommended:'おすすめ順',price:'価格が安い順',cost:'栄養コスパ順',name:'食材名順'};
 export function searchCostNutrient(goal){return goal==='fiber'?'fiber':goal==='nutrition'?'calcium':goal==='saving'?'energy':'protein'}
+export const goalTags={saving:['節約'],protein:['高タンパク','筋トレ'],diet:['ダイエット'],fiber:['食物繊維'],nutrition:['ビタミン補給','ミネラル補給']};
 export function sortSearchResults(foods,c){
- const filtered=filterFoods(foods,c);
+ const required=goalTags[c.goal];
+ const filtered=filterFoods(foods.map(f=>({...f,tags:foodTags(f)})),c).filter(f=>!required||required.some(tag=>(f.tags??[]).includes(tag)));
  const nameOrder=(a,b)=>a.name.localeCompare(b.name,'ja')||a.id.localeCompare(b.id);
  if(c.sort==='name')return filtered.slice().sort(nameOrder);
  if(c.sort==='price')return filtered.slice().sort((a,b)=>{const pa=positive(a.price)?a.price:null;const pb=positive(b.price)?b.price:null;return pa===null?(pb===null?nameOrder(a,b):1):pb===null?-1:pa-pb||nameOrder(a,b)});
@@ -38,5 +40,7 @@ export function sortSearchResults(foods,c){
   const key=searchCostNutrient(c.goal);
   return filtered.map(f=>({f,value:nutrientPer100(f[key],f.price)})).sort((a,b)=>a.value===null?(b.value===null?nameOrder(a.f,b.f):1):b.value===null?-1:b.value-a.value||nameOrder(a.f,b.f)).map(({f})=>f);
  }
- return prioritizeLowerNutrients(recommend(foods,{...c,evaluation:'nutrition'}),c.avoidNutrients);
+ return prioritizeLowerNutrients(required?recommend(filtered,{...c,evaluation:'nutrition'}):filtered.slice().sort(nameOrder),c.avoidNutrients);
 }
+
+export function foodTags(f){const tags=(f.tags??[]).filter(t=>t!=='節約');return positive(f.price)&&f.price<=100?[...tags,'節約']:tags}

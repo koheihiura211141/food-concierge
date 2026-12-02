@@ -36,7 +36,7 @@
 
 .search-sort{margin-bottom:20px}.search-sort .field{max-width:260px;margin-bottom:8px}.search-sort p{margin:0}
 
-.food-card{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px}.food-card .food-icon{min-height:48px;border-radius:10px}.food-card .food-icon .food-image{width:48px;height:48px}.food-card .food-tags{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-bottom:6px}.food-card .food-tags .tag{font-size:12px;font-weight:700;line-height:1.5;padding:2px 8px;white-space:nowrap}.food-card .food-tag-category{background:#276749;color:#fff;border:1px solid #276749;border-radius:4px;font-weight:700}.food-card .food-tag-nutrition{background:#eaf3ff;color:#204e78;border:1px solid #acc8e6;border-radius:999px}.food-card .food-tag-purpose{background:#f4edfa;color:#684184;border:1px solid #b49bc8;border-radius:4px}.food-card .food-state{margin-bottom:4px}.food-card .food-data{margin:4px 0;gap:4px 16px}.food-card .food-price-source{margin-bottom:6px}.food-card .food-info h3{margin-bottom:2px}
+.food-card{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px}.food-card .food-icon{min-height:48px;border-radius:10px}.food-card .food-icon .food-image{width:48px;height:48px}.food-card .food-tags{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-bottom:6px}.food-card .food-tags .tag{font-size:12px;font-weight:700;line-height:1.5;padding:2px 8px;white-space:nowrap}.food-card .food-tag-category{background:#276749;color:#fff;border:1px solid #276749;border-radius:4px;font-weight:700}.food-card .food-tag-nutrition{background:#eaf3ff;color:#204e78;border:1px solid #acc8e6;border-radius:999px}.food-card .food-tag-purpose{background:#f4edfa;color:#684184;border:1px solid #b49bc8;border-radius:4px}.food-card .food-data{margin:4px 0;gap:4px 16px}.food-card .food-info h3{margin-bottom:2px}
 
 /* タグの種類は形で、個々の意味は色で区別する。 */
 .food-card [data-food-tag="高タンパク"]{background:#ffe5e5;color:#701c28;border-color:#df9da4}
@@ -51,3 +51,7 @@
 
 /* 食材画像は元の比率を保ち、既存のカード・表内に収める。 */
 .ranking-food-image{display:inline-block;width:48px;height:48px;vertical-align:middle;margin-inline-end:8px}.detail-visual .food-image{display:block;width:min(100%,300px);height:auto;aspect-ratio:1;object-fit:contain}
+
+.food-card .food-inline-note{font-size:12px;font-weight:400;color:var(--muted);margin-inline-start:4px}.food-card .food-info h3 .food-inline-note{font-size:13px}
+
+.food-card [data-food-tag="節約"]{background:#e2efdc;color:#35521b;border-color:#a5bf8c}

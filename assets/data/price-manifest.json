@@ -1,9 +1,9 @@
 {
   "retrievedDate": "2026-12-02",
-  "count": 64,
-  "verified": 54,
-  "estimated": 10,
-  "missing": 86,
+  "count": 73,
+  "verified": 55,
+  "estimated": 18,
+  "missing": 77,
   "skipped": [],
   "files": [
     {
@@ -33,6 +33,18 @@
     {
       "file": "maff-fish-202611.pdf",
       "sha256": "2e0ac39ee2a4d342db2b5115e877cc358321cdcfdf5dd28f994297ab56211ecb"
+    },
+    {
+      "file": "alic-chicken-202610.xlsx",
+      "sha256": "2d0c429da88d431b309e67ea455e605ef31808d76dc154b48f0cff4da1437c5c"
+    },
+    {
+      "file": "alic-pork-202610.xlsx",
+      "sha256": "259b5841152e9a8f8acf91be49dfac990a005e80380b2004919e0d3400446e70"
+    },
+    {
+      "file": "alic-beef-imported-202610.xlsx",
+      "sha256": "3349da81d142a774bf577bb10904690d20296c315273b21a4d782baaaf9c6014"
     }
   ],
   "policy": "公的統計を可食部100gに換算。銘柄・状態・重量が対応できるもののみ登録。個人価格を優先。無関係な部位への転用なし。",
