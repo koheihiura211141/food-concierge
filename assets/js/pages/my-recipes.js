@@ -3,6 +3,7 @@ import {read,save,uid} from '../storage.js';
 import {esc,url,heading,field,notify,saved,confirmAction} from '../common.js';
 import {getRecipePack,recipeImageURL} from '../recipe-service.js';
 import {recipes} from './sample-recipes.js';
+import {mountRecipeCalculator} from '../recipe-calculator.js';
 
 export function favoriteMarkup(key){
  const active=read('favorites').includes(key);
@@ -48,7 +49,7 @@ export function optionalRecipeNumber(value){
 function cardPhoto(src,title){
  return '<img class="compact-recipe-photo" src="'+esc(src||url('assets/images/recipe-no-photo.svg'))+'" alt="'+esc(src?title:'写真なし')+'" loading="lazy" width="320" height="180">';
 }
-export async function mountMyRecipes(main){
+export async function mountMyRecipes(main,foods=[]){
  main.innerHTML=heading('マイレシピ','お気に入りの料理と、自分だけのレシピをひとつに。')+
  '<div class="actions"><a class="btn" href="#new-recipe">＋ レシピを登録</a><a class="btn secondary" href="'+url('recommend.html')+'">料理を探す</a></div>'+
  '<section class="section"><h2>お気に入り</h2><div id="favorite-recipes" class="compact-recipe-grid"></div></section>'+
@@ -86,6 +87,7 @@ export async function mountMyRecipes(main){
  }
  document.addEventListener('favorites-changed',draw);
  const form=main.querySelector('form'),error=main.querySelector('#recipe-error'),preview=main.querySelector('#photo-preview');
+ mountRecipeCalculator(form,foods);
  form.recipePhoto.onchange=async()=>{
   const current=++version;photo='';preview.hidden=true;error.textContent='';photoPending=true;
   try{const result=await photoData(form.recipePhoto.files[0]);if(current===version){photo=result;if(photo){preview.src=photo;preview.hidden=false}}}
@@ -98,7 +100,7 @@ export async function mountMyRecipes(main){
    if(photoPending)throw Error('写真を処理しています。少し待ってから登録してください。');
    const title=form.recipeTitle.value.trim(),ingredients=form.ingredients.value.trim(),steps=form.steps.value.trim();
    if(!title||!ingredients||!steps)throw Error('レシピ名・材料・作り方を入力してください。');
-   const recipe={id:uid(),title,ingredients,steps,photo,calories:optionalRecipeNumber(form.recipeCalories.value),price:optionalRecipeNumber(form.recipePrice.value),url:safeRecipeURL(form.recipeURL.value)};
+   const recipe={id:uid(),title,ingredients,steps,photo,calories:optionalRecipeNumber(form.recipeCalories.dataset.formattedValue===form.recipeCalories.value?form.recipeCalories.dataset.preciseValue:form.recipeCalories.value),price:optionalRecipeNumber(form.recipePrice.dataset.formattedValue===form.recipePrice.value?form.recipePrice.dataset.preciseValue:form.recipePrice.value),url:safeRecipeURL(form.recipeURL.value)};
    if(!saved(save('myRecipes',[recipe,...read('myRecipes')])))return;
    form.reset();photo='';preview.hidden=true;draw();notify('レシピを登録しました！');
   }catch(e){error.textContent=e.message}

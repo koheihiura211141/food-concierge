@@ -9,6 +9,8 @@ import * as validation from '../assets/js/validation.js';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export async function runTests(baseURL){const results=[];const test=(name,fn)=>{fn();results.push(name)};const raw=JSON.parse(await readFile(path.join(root,'assets/data/foods.json'),'utf8'));const foods=food.withPrices(raw.map((f,i)=>({...f,referencePrice:40+i,priceType:'estimated',priceSource:'テスト専用の固定価格'})));const officialFoods=food.withPrices(raw);
  test('100円・20g → 20g/100円',()=>assert.equal(food.nutrientPer100(20,100),20));
+ test('価格などの表示は小数点1桁までで整数に小数を付けない',()=>{assert.equal(food.format(123.456),'123.5');assert.equal(food.format(100),'100');assert.equal(food.format(0),'0');assert.equal(food.format(null),'未取得')});
+ test('微量の栄養素は0.1未満・実際のゼロと未収載とTrを区別',()=>{assert.equal(food.nutritionText({iron:0.025},'iron'),'0.1未満');assert.equal(food.nutritionText({iron:0},'iron'),'0');assert.equal(food.nutritionText({iron:null},'iron'),'未収載');assert.equal(food.nutritionText({iron:null,nutritionQualifiers:{iron:'trace'}},'iron'),'Tr（微量）');assert.equal(food.nutritionText({iron:1.234},'iron'),'1.2')});
  test('50円・20g → 40g/100円',()=>assert.equal(food.nutrientPer100(20,50),40));
  test('100円・20g → タンパク質10gは50円',()=>assert.equal(food.proteinCost(100,20),50));
  test('300円・500g → 60円/100g',()=>assert.equal(food.unitPrice(300,500),60));
@@ -69,6 +71,13 @@ export async function runTests(baseURL){const results=[];const test=(name,fn)=>{
  const pub=await load(path.join(root,'assets/js/pages/public.js'));await pub.evaluate();const extras=await load(path.join(root,'assets/js/pages/extras.js'));await extras.evaluate();const common=cache.get(path.join(root,'assets/js/common.js')).namespace;
 
  const mine=await load(path.join(root,'assets/js/pages/my-recipes.js'));await mine.evaluate();
+ const calculator=await load(path.join(root,'assets/js/recipe-calculator.js'));await calculator.evaluate();
+ const calculate=calculator.namespace.calculateRecipe;
+ const calculatorFoods=[{id:'a',name:'食材A',energy:100,price:80},{id:'b',name:'食材B',energy:200,price:120}];
+ test('計算結果は表示の丸め前の精度を保持',()=>{const result=calculate([{id:'a',name:'食材A',energy:123.456,price:78.912}],[{id:'a',grams:100}]);assert.equal(result.calories,123.456);assert.equal(result.price,78.912);assert.equal(food.format(result.calories),'123.5');assert.equal(food.format(result.price),'78.9')});
+ test('選択食材のグラム数を合算し1人分のカロリー・価格に換算',()=>{const result=calculate(calculatorFoods,[{id:'a',grams:150},{id:'b',grams:50}],2);assert.equal(result.calories,125);assert.equal(result.price,90)});
+ test('食材未選択・不明ID・不正な重量・人数を拒否',()=>{assert.throws(()=>calculate(calculatorFoods,[]));assert.throws(()=>calculate(calculatorFoods,[{id:'unknown',grams:100}]));for(const grams of ['',0,-1,NaN,Infinity,'abc'])assert.throws(()=>calculate(calculatorFoods,[{id:'a',grams}]));for(const servings of [0,-1,1.5,Infinity])assert.throws(()=>calculate(calculatorFoods,[{id:'a',grams:100}],servings))});
+ test('欠損をゼロ扱いせず、登録済みゼロと小数の重量を計算',()=>{for(const key of ['energy','price'])assert.throws(()=>calculate([{...calculatorFoods[0],[key]:null}],[{id:'a',grams:100}]));const result=calculate([{...calculatorFoods[0],energy:0,price:0}],[{id:'a',grams:0.5}]);assert.equal(result.calories,0);assert.equal(result.price,0)});
  test('お気に入りの保存・解除を永続化',()=>{storage.save('favorites',['pack:recipe-001']);assert.equal(storage.read('favorites')[0],'pack:recipe-001');storage.save('favorites',[]);assert.equal(storage.read('favorites').length,0)});
  test('写真・URL付きの自作レシピを保存',()=>{const r={id:'own-test',title:'テスト',ingredients:'豆腐 1丁',steps:'切る',photo:'data:image/jpeg;base64,AA==',url:'https://example.com/recipe'};assert.equal(storage.save('myRecipes',[r]),true);assert.equal(storage.read('myRecipes')[0].url,r.url);storage.reset()});
 

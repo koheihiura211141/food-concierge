@@ -32,7 +32,7 @@ async function start(){
    case 'app/purchase-new':case 'app/purchase-edit':purchaseForm(main,foods,page.endsWith('edit'));break;
    case 'app/inventory':inventory(main,foods);break;
    case 'app/inventory-new':case 'app/inventory-edit':inventoryForm(main,foods,page.endsWith('edit'));break;
-   case 'app/my-recipes':await mountMyRecipes(main);break;
+   case 'app/my-recipes':await mountMyRecipes(main,foods);break;
    case 'app/recipes':recipeList(main,foods);break;
    case 'app/recipe-detail':recipeDetail(main,foods);break;
    case 'app/expenses':expenses(main,foods);break;

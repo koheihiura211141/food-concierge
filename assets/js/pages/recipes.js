@@ -1,3 +1,4 @@
+import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
 
@@ -89,7 +90,7 @@ export async function mountRecipe(main, foods) {
     if (recipe.nutrition) {
       const summary = el('section', null, 'card section'); summary.append(el('h2', '費用・栄養（1人分・推定概算）'));
       const n = recipe.nutrition;
-      summary.append(el('p', '費用：約' + recipe.costPerServingYen + '円 · エネルギー：約' + n.kcal + 'kcal'), el('p', 'たんぱく質 ' + n.proteinG + 'g · 脂質 ' + n.fatG + 'g · 炭水化物 ' + n.carbohydrateG + 'g'));
+      summary.append(el('p', '費用：約' + format(recipe.costPerServingYen) + '円 · エネルギー：約' + formatNutrient(n.kcal) + 'kcal'), el('p', 'たんぱく質 ' + formatNutrient(n.proteinG) + 'g · 脂質 ' + formatNutrient(n.fatG) + 'g · 炭水化物 ' + formatNutrient(n.carbohydrateG) + 'g'));
       main.append(summary);
     }
     if (recipe.reference) {
