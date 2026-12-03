@@ -1,0 +1,44 @@
+/* Decorative backgrounds leave the live h1 and its accessible name intact. */
+body[data-page="foods"] .recommend-title-row{flex-wrap:nowrap;gap:28px}
+body[data-page="foods"] .recommend-title-row h1{
+ position:relative;isolation:isolate;display:flex;align-items:center;
+ flex:0 1 auto;width:max-content;min-width:0;max-width:760px;height:108px;
+ padding:0 138px 0 112px;white-space:nowrap;
+ font-size:clamp(30px,3.05vw,44px);font-weight:800;color:var(--text);
+ background:url('../images/search-ribbon.svg') center / 100% 100% no-repeat;
+}
+body[data-page="foods"] .recommend-title-row h1::before,
+body[data-page="foods"] .recommend-title-row h1::after{
+ content:"";position:absolute;pointer-events:none;background:center / contain no-repeat;
+}
+body[data-page="foods"] .recommend-title-row h1::before{
+ left:36px;top:50%;width:68px;height:76px;transform:translateY(-50%);
+ background-image:url('../images/search-magnifier.svg');
+}
+body[data-page="foods"] .recommend-title-row h1::after{
+ right:-8px;top:50%;width:156px;height:140px;transform:translateY(-50%);
+ background-image:url('../images/search-vegetables.svg');
+}
+body[data-page="foods"] .recommend-modes{flex-shrink:0}
+@media(min-width:901px) and (max-width:1199px){
+ body[data-page="foods"] .recommend-title-row{gap:20px}
+ body[data-page="foods"] .recommend-title-row h1{height:104px;padding-left:86px;padding-right:108px;font-size:clamp(26px,3vw,36px)}
+ body[data-page="foods"] .recommend-title-row h1::before{left:26px;width:54px;height:64px}
+ body[data-page="foods"] .recommend-title-row h1::after{width:126px;height:120px}
+}
+@media(max-width:900px){
+ body[data-page="foods"] .recommend-title-row{flex-wrap:wrap;gap:16px}
+ body[data-page="foods"] .recommend-title-row h1{flex:0 1 auto;width:max-content;max-width:100%;height:100px;font-size:clamp(24px,5.3vw,40px);padding-left:100px;padding-right:130px}
+ body[data-page="foods"] .recommend-title-row h1::before{left:32px;width:60px;height:70px}
+ body[data-page="foods"] .recommend-title-row h1::after{width:146px;height:132px}
+}
+@media(max-width:600px){
+ body[data-page="foods"] .recommend-title-row h1{height:84px;padding-left:64px;padding-right:76px;font-size:clamp(18px,4.65vw,28px);letter-spacing:0}
+ body[data-page="foods"] .recommend-title-row h1::before{left:21px;width:38px;height:46px}
+ body[data-page="foods"] .recommend-title-row h1::after{right:-4px;width:88px;height:90px}
+}
+@media(max-width:359px){
+ body[data-page="foods"] .recommend-title-row h1{padding-left:58px;padding-right:78px;font-size:16px}
+ body[data-page="foods"] .recommend-title-row h1::before{left:20px;width:33px;height:42px}
+ body[data-page="foods"] .recommend-title-row h1::after{right:-2px;width:80px;height:84px}
+}
