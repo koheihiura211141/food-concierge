@@ -53,3 +53,21 @@
 .site-header .menu-toggle{backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
 @media(max-width:1399px){.site-header .brand:after{width:132px;height:126px;left:calc(100% + 1px)}}
 @media(max-width:600px){.site-header:before{width:130px;height:92px;background-size:120px auto}.site-header .brand:after{width:72px;height:76px;left:calc(100% + 1px);bottom:-26px}}
+/* Keep async-rendered purpose anchors stable on direct navigation. */
+html:has(#purposes:target){scroll-behavior:auto}
+#purposes{scroll-margin-top:24px}
+
+/* Home-only decoration: the image and existing hero copy keep their layout. */
+.home-hero .hero-image-frame{position:relative}
+.home-hero .home-recipe-bubble{position:absolute;left:46%;top:7%;width:26%;aspect-ratio:300/210;pointer-events:none}
+.home-hero .home-recipe-bubble__shape{display:block;width:100%;height:100%;border-radius:0}
+.home-hero .home-recipe-bubble__text{position:absolute;inset:22% 8% 10%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);font-size:clamp(15px,2.05vw,29px);font-weight:900;line-height:1.28;white-space:nowrap;color:#E65A08}
+.home-hero .home-recipe-bubble__text strong{color:#205D40;font-weight:900}
+.home-hero .home-recipe-bubble__badge{display:none}
+@media(max-width:767px){
+.home-hero .home-recipe-bubble{left:6%;top:46%;width:30%;aspect-ratio:1}
+.home-hero .home-recipe-bubble__shape,.home-hero .home-recipe-bubble__text{display:none}
+.home-hero .home-recipe-bubble__badge{display:block;width:100%;height:auto;border-radius:0}
+
+}
+@media(max-width:359px){.home-hero .home-recipe-bubble{left:59%;top:42%;width:32%}}

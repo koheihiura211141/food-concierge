@@ -1,3 +1,4 @@
+import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
 
 const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
@@ -27,7 +28,7 @@ function card(recipe, food) {
   const article = el('article', null, 'card recipe-card');
   const title = el('h3');
   title.append(anchor('recipe.html?id=' + encodeURIComponent(recipe.id) + '&food=' + encodeURIComponent(food.id), recipe.title));
-  article.append(image(recipe), title, el('p', metadata(recipe), 'small muted'));
+  article.append(image(recipe), title, favoriteButton('pack:'+recipe.id), el('p', metadata(recipe), 'small muted'));
   return article;
 }
 function errorPanel(host, retry) {
@@ -75,7 +76,7 @@ export async function mountRecipe(main, foods) {
     const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
     document.title = recipe.title + ' | 食材コンシェルジュ';
-    main.append(el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
+    main.append(favoriteButton('pack:'+recipe.id), el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
     const intro = el('div', null, 'split section');
     const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量（' + recipe.servings + '人分）'));
     const list = el('dl', null, 'data-list');

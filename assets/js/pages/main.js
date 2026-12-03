@@ -1,3 +1,4 @@
+import {mountMyRecipes,installFavorites} from './my-recipes.js';
 import {page,isApp,navigation,heading,empty,notify,esc} from '../common.js';
 import {getFoods,withPrices} from '../food-service.js';
 import {read,storageError} from '../storage.js';
@@ -8,8 +9,9 @@ import {inventory,inventoryForm,recipeList,recipeDetail,expenses,shopping,waste}
 // 登録画像の読み込みに失敗しても、共通プレースホルダーに戻す。
 document.addEventListener('error',event=>{const img=event.target;if(img?.tagName==='IMG'&&img.hasAttribute('data-food-image')&&!img.src.endsWith('/food-placeholder.svg')){img.src=new URL('../../images/food-placeholder.svg',import.meta.url).href;img.alt+='（画像未準備）'}},true);
 navigation();
+installFavorites();
 const main=document.querySelector('#main');
-const personal=isApp&&!['app/login','app/register'].includes(page);
+const personal=isApp&&!['app/login','app/register','app/my-recipes'].includes(page);
 async function start(){
  try{
   if(personal&&!read('session')){const next=page.slice(4)+'.html'+location.search;location.replace('login.html?next='+encodeURIComponent(next));return}
@@ -18,7 +20,7 @@ async function start(){
   if(page==='app/settings'){settings(main);return}
   const raw=await getFoods();const foods=withPrices(raw,personal?read('purchases'):[]);
   switch(page){
-   case 'index':main.innerHTML=home(foods);break;
+   case 'index':main.innerHTML=home(foods);if(location.hash==='#purposes')main.querySelector('#purposes').scrollIntoView({behavior:'instant',block:'start'});break;
    case 'ranking':case 'app/ranking':mountRanking(main,foods,personal);break;
    case 'recommend':case 'app/recommend':mountSearch(main,foods,'recommend',personal);break;
    case 'foods':mountSearch(main,foods,'foods',false);break;
@@ -29,6 +31,7 @@ async function start(){
    case 'app/purchase-new':case 'app/purchase-edit':purchaseForm(main,foods,page.endsWith('edit'));break;
    case 'app/inventory':inventory(main,foods);break;
    case 'app/inventory-new':case 'app/inventory-edit':inventoryForm(main,foods,page.endsWith('edit'));break;
+   case 'app/my-recipes':await mountMyRecipes(main);break;
    case 'app/recipes':recipeList(main,foods);break;
    case 'app/recipe-detail':recipeDetail(main,foods);break;
    case 'app/expenses':expenses(main,foods);break;

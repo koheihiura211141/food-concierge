@@ -1,3 +1,4 @@
+import {favoriteMarkup} from './my-recipes.js';
 ﻿import {getRecipePack,matchFood,recipeImageURL} from '../recipe-service.js';
 import {sortSearchResults} from '../food-service.js';
 import {esc,url} from '../common.js';
@@ -23,7 +24,7 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
    let page=1;
    function paint(){
     count.textContent=found.length+'件';
-    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f})=>`<article class="card recipe-card"><a href="${esc(url('recipe.html?id='+encodeURIComponent(r.id)+'&food='+encodeURIComponent(f.id)))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(r.servings)}人分 · ${esc(r.minutes)}分 · ${esc(r.difficulty)}</p><p class="small">主食材：${esc(f.name)}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
+    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f})=>`<article class="card recipe-card">${favoriteMarkup("pack:"+r.id)}<a href="${esc(url('recipe.html?id='+encodeURIComponent(r.id)+'&food='+encodeURIComponent(f.id)))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(r.servings)}人分 · ${esc(r.minutes)}分 · ${esc(r.difficulty)}</p><p class="small">主食材：${esc(f.name)}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
     pages.innerHTML=Array.from({length:Math.ceil(found.length/8)},(_,i)=>`<button type="button" data-recipe-page="${i+1}" ${page===i+1?'aria-current="page"':''}>${i+1}</button>`).join('');
     pages.querySelectorAll('button').forEach(b=>b.onclick=()=>{page=Number(b.dataset.recipePage);paint();count.scrollIntoView({block:'center'});pages.querySelector('[aria-current]')?.focus()});
    }paint();
