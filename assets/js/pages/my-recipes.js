@@ -65,19 +65,16 @@ export async function mountMyRecipes(main){
  let pack,loadError=false,photo='',photoPending=false,version=0;
  const favorites=main.querySelector('#favorite-recipes'),personal=main.querySelector('#personal-recipes');
  function ownCard(r){
-  let external='';try{const href=safeRecipeURL(r.url);if(href)external='<p><a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">参考サイトを開く ↗</a></p>'}catch{}
-  return '<article class="card compact-recipe-card">'+cardPhoto(photoSource(r.photo),r.title)+
-  '<div class="compact-recipe-body"><h3>'+esc(r.title)+'</h3>'+recipeMetrics(r.calories,r.price)+'<p class="small muted recipe-serving">1人分</p>'+favoriteMarkup('own:'+r.id)+
-  '<details class="recipe-card-details"><summary>材料・作り方を見る</summary><h4>材料・分量</h4><p class="recipe-lines">'+esc(r.ingredients)+'</p><h4>作り方</h4><ol>'+r.steps.split(/\r?\n/).filter(x=>x.trim()).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+external+
-  '<button type="button" class="btn danger small" data-remove-recipe="'+esc(r.id)+'">削除</button></details></div></article>';
-
+  const href=url('app/my-recipe.html?id='+encodeURIComponent(r.id));
+  return '<article class="card compact-recipe-card"><a class="personal-recipe-link" href="'+esc(href)+'">'+cardPhoto(photoSource(r.photo),r.title)+
+  '<div class="compact-recipe-body"><h3>'+esc(r.title)+'</h3>'+recipeMetrics(r.calories,r.price)+'<p class="small muted recipe-serving">1人分</p></div></a></article>';
  }
  function draw(){
   const own=read('myRecipes');
   personal.innerHTML=own.length?own.map(ownCard).join(''):'<p class="muted">まだレシピがありません。下のフォームから登録しましょう。</p>';
   const cards=read('favorites').map(key=>{
    const [type,id]=key.split(':');
-   if(type==='own'){const r=own.find(x=>x.id===id);return r?ownCard(r):''}
+   if(type==='own')return '';
    const r=type==='pack'?pack?.recipes.find(x=>x.id===id):recipes.find(x=>x.id===id);
    if(!r)return '';
    const href=type==='pack'?url('recipe.html?id='+encodeURIComponent(id)):url('app/recipe-detail.html?id='+encodeURIComponent(id));
@@ -88,7 +85,6 @@ export async function mountMyRecipes(main){
   if(loadError)favorites.insertAdjacentHTML('beforeend','<p class="alert error" role="alert">既存レシピを取得できませんでした。再読み込みしてください。</p>');
  }
  document.addEventListener('favorites-changed',draw);
- main.addEventListener('click',e=>{const b=e.target.closest('[data-remove-recipe]');if(!b)return;confirmAction('このレシピを削除しますか？',()=>{const id=b.dataset.removeRecipe;if(saved(save('myRecipes',read('myRecipes').filter(x=>x.id!==id)))){save('favorites',read('favorites').filter(x=>x!=='own:'+id));draw();notify('レシピを削除しました。')}})});
  const form=main.querySelector('form'),error=main.querySelector('#recipe-error'),preview=main.querySelector('#photo-preview');
  form.recipePhoto.onchange=async()=>{
   const current=++version;photo='';preview.hidden=true;error.textContent='';photoPending=true;
@@ -108,4 +104,24 @@ export async function mountMyRecipes(main){
   }catch(e){error.textContent=e.message}
  };
  draw();try{pack=await getRecipePack()}catch{loadError=true}draw();
+}
+
+export function mountMyRecipe(main){
+ const id=new URLSearchParams(location.search).get('id');
+ const recipe=read('myRecipes').find(r=>r.id===id);
+ const back='<a class="btn secondary" href="'+url('app/my-recipes.html')+'">マイレシピに戻る</a>';
+ if(!recipe){document.title='レシピが見つかりません | 食材コンシェルジュ';main.innerHTML=back+heading('レシピが見つかりません','削除されたか、このブラウザに保存されていないレシピです。');return}
+ document.title=recipe.title+' | マイレシピ | 食材コンシェルジュ';
+ let reference='';try{const href=safeRecipeURL(recipe.url);if(href)reference='<section class="section card"><h2>参考サイト</h2><a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">参考サイトを開く</a></section>'}catch{}
+ const photo=photoSource(recipe.photo);
+ main.innerHTML=back+heading(recipe.title,'自分で登録したレシピ')+
+ '<section class="section card">'+recipeMetrics(recipe.calories,recipe.price)+'<p class="small muted recipe-serving">1人分</p></section>'+
+ '<div class="split section"><figure class="recipe-figure"><img src="'+esc(photo||url('assets/images/recipe-no-photo.svg'))+'" alt="'+esc(photo?recipe.title:'写真なし')+'" width="640" height="420"></figure><section class="card"><h2>材料・分量</h2><p class="recipe-lines">'+esc(recipe.ingredients)+'</p></section></div>'+
+ '<section class="section card"><h2>作り方</h2><ol class="recipe-steps">'+recipe.steps.split(/\r?\n/).filter(s=>s.trim()).map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></section>'+reference+
+ '<div class="actions">'+back+'<button type="button" class="btn danger" data-remove-recipe>このレシピを削除</button></div>';
+ main.querySelector('[data-remove-recipe]').onclick=()=>confirmAction('このレシピを削除しますか？',()=>{
+  if(!saved(save('myRecipes',read('myRecipes').filter(r=>r.id!==id))))return;
+  save('favorites',read('favorites').filter(key=>key!=='own:'+id));
+  location.href=url('app/my-recipes.html');
+ });
 }

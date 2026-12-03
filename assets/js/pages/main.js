@@ -1,4 +1,4 @@
-import {mountMyRecipes,installFavorites} from './my-recipes.js';
+import {mountMyRecipes,mountMyRecipe,installFavorites} from './my-recipes.js';
 import {page,isApp,navigation,heading,empty,notify,esc} from '../common.js';
 import {getFoods,withPrices} from '../food-service.js';
 import {read,storageError} from '../storage.js';
@@ -11,11 +11,12 @@ document.addEventListener('error',event=>{const img=event.target;if(img?.tagName
 navigation();
 installFavorites();
 const main=document.querySelector('#main');
-const personal=isApp&&!['app/login','app/register','app/my-recipes'].includes(page);
+const personal=isApp&&!['app/login','app/register','app/my-recipes','app/my-recipe'].includes(page);
 async function start(){
  try{
   if(personal&&!read('session')){const next=page.slice(4)+'.html'+location.search;location.replace('login.html?next='+encodeURIComponent(next));return}
   if(page==='app/login'||page==='app/register'){auth(main,page==='app/register');return}
+  if(page==='app/my-recipe'){mountMyRecipe(main);return}
   if(page==='about'){main.innerHTML=about();return}
   if(page==='app/settings'){settings(main);return}
   const raw=await getFoods();const foods=withPrices(raw,personal?read('purchases'):[]);
