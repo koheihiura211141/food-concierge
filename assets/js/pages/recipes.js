@@ -1,6 +1,7 @@
 import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
+import {calculateMeatRecipe} from '../meat-recipe-calculation.js';
 
 const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
 function el(tag, text, cls) {
@@ -69,15 +70,24 @@ export async function mountRecipe(main, foods) {
   try {
     const pack = await getRecipePack();
     const params = new URLSearchParams(location.search);
-    const recipe = pack.recipes.find(r => r.id === params.get('id'));
+    let recipe = pack.recipes.find(r => r.id === params.get('id'));
     if (!recipe) { main.append(el('h1', 'レシピが見つかりません'), el('p', 'レシピIDが無効か、登録されていません。')); return; }
     const origin = foods.find(f => f.id === params.get('food'));
     const originPack = origin && pack.foods.find(p => matchFood(p.name, foods)?.id === origin.id);
+    recipe = calculateMeatRecipe(recipe, foods, params.get('variant') || origin?.name || recipe.primaryFood);
     const primary = matchFood(recipe.primaryFood, foods);
     const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
     document.title = recipe.title + ' | 食材コンシェルジュ';
     main.append(favoriteButton('pack:'+recipe.id), el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
+    if (recipe.description) main.append(el('p', recipe.description.replace(/鶏もも肉（皮(?:あり|なし)）/g, recipe.primaryFood)));
+    if (recipe.primaryFoodNames?.length > 1) {
+      const label = el('label', '使用する主材料（栄養・食費を再計算） ');
+      const select = el('select'); select.id = 'recipe-primary-food';
+      for (const name of recipe.primaryFoodNames) { const option = el('option',name); option.value=name; option.selected=name===recipe.primaryFood; select.append(option); }
+      select.onchange = () => { const next = new URL(location.href); next.searchParams.set('variant',select.value); history.replaceState(null,'',next); mountRecipe(main,foods); };
+      label.append(select); main.append(label);
+    }
     const intro = el('div', null, 'split section');
     const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量（' + recipe.servings + '人分）'));
     const list = el('dl', null, 'data-list');
@@ -90,12 +100,16 @@ export async function mountRecipe(main, foods) {
     if (recipe.nutrition) {
       const summary = el('section', null, 'card section'); summary.append(el('h2', '費用・栄養（1人分・推定概算）'));
       const n = recipe.nutrition;
-      summary.append(el('p', '費用：約' + format(recipe.costPerServingYen) + '円 · エネルギー：約' + formatNutrient(n.kcal) + 'kcal'), el('p', 'たんぱく質 ' + formatNutrient(n.proteinG) + 'g · 脂質 ' + formatNutrient(n.fatG) + 'g · 炭水化物 ' + formatNutrient(n.carbohydrateG) + 'g'));
+      summary.append(el('p', '費用：約' + format(recipe.costPerServingYen) + '円 · エネルギー：約' + formatNutrient(n.kcal) + 'kcal'), el('p', 'たんぱく質 ' + formatNutrient(n.proteinG) + 'g · 脂質 ' + formatNutrient(n.fatG) + 'g · 炭水化物 ' + formatNutrient(n.carbohydrateG) + 'g' + (n.fiberG == null ? '' : ' · 食物繊維 ' + formatNutrient(n.fiberG) + 'g')));
+      if (recipe.calculationMethod) summary.append(el('p',recipe.calculationMethod,'small muted'));
+      if (recipe.missingNutrients?.length) summary.append(el('p','未測定のため合計に含めていない成分：'+recipe.missingNutrients.join('、')+'。表示値は算出可能な材料分の概算です。','small muted'));
       main.append(summary);
     }
     if (recipe.reference) {
       const reference = el('section', null, 'card section'); reference.append(el('h2', 'タグ・参考元'));
-      reference.append(el('p', recipe.tags.join(' · ')), anchor(recipe.reference.url, recipe.reference.name + '（アレンジの参考元）'));
+      const link = anchor(recipe.reference.url, recipe.reference.name + '（アレンジの参考元・外部サイト）');
+      link.target = '_blank'; link.rel = 'noopener noreferrer';
+      reference.append(el('p', recipe.tags.join(' · ')), link);
       main.append(reference);
     }
     const steps = el('section', null, 'card section'); steps.append(el('h2', '作り方'));

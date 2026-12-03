@@ -28,7 +28,7 @@ try {
   const navigate=async file=>{await send('Page.navigate',{url:'http://127.0.0.1:4175/food-concierge/'+file});await wait("location.href === " + JSON.stringify(new URL(file,'http://127.0.0.1:4175/food-concierge/').href) + " && document.readyState==='complete' && !document.querySelector('.loading') && !!document.querySelector('#main h1')");};
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   const checks=[];
-  for(const [label,width,height] of [['pc',1440,1000],['sp',390,844]]){
+  for(const [label,width,height] of [['pc',1440,1000],['tablet',768,1024],['sp',390,844]]){
     await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:label==='sp'});
     await navigate('food-detail.html?id=001');await wait("document.querySelectorAll('#food-recipes .recipe-card').length>=2");
     assert.equal(await evaluate("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length"),3);
@@ -62,7 +62,38 @@ try {
     await navigate('recipe.html?id=recipe-300');await wait("document.querySelector('.recipe-steps')");checks.push(label+': 末尾レシピへの直接アクセス');
     await navigate('foods.html?q=鶏'); assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
     await navigate('ranking.html');assert.ok(await evaluate("document.querySelectorAll('tbody tr').length>0"));
-    await navigate('recommend.html?goal=protein');assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
+    await navigate('recommend.html?goal=protein&q=');assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
+
+    for (const recipe of (await (await fetch('http://127.0.0.1:4175/food-concierge/recipe_pack/recipes.json')).json()).recipes.filter(r=>r.id.startsWith('meat-'))) {
+      await navigate('recipe.html?id='+recipe.id);
+      await wait("document.querySelector('.recipe-figure img')?.naturalWidth>0");
+      assert.equal(await evaluate("document.querySelector('h1').textContent"),recipe.title);
+      assert.equal(await evaluate('document.documentElement.scrollWidth <= innerWidth'),true);
+      assert.ok(await evaluate("document.querySelector('#main').textContent.includes('食物繊維')"));
+      assert.equal(await evaluate("document.querySelector('a[target=_blank]')?.rel"),'noopener noreferrer');
+    }
+    await navigate('recipe.html?id=meat-a1&food=032');
+    await wait("document.querySelector('#recipe-primary-food')");
+    const beforeNutrition=await evaluate("document.querySelector('#main').textContent");
+    await evaluate("const select=document.querySelector('#recipe-primary-food'); select.value='鶏もも肉（皮あり）'; select.dispatchEvent(new Event('change'))");
+    await wait("document.querySelector('#recipe-primary-food')?.value==='鶏もも肉（皮あり）'");
+    assert.notEqual(await evaluate("document.querySelector('#main').textContent"),beforeNutrition);
+    const meatShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
+    await writeFile(path.join(qa,'meat-detail-'+label+'.png'),Buffer.from(meatShot.data,'base64'));
+    await navigate('food-detail.html?id=002');
+    await wait("document.querySelector('#food-recipes a[href*=meat-a1]')");
+    await navigate('food-detail.html?id=022');
+    await wait("document.querySelector('#food-recipes a[href*=meat-o2]')");
+    await navigate('recipe.html?id=recipe-005');
+    assert.match(await evaluate("document.querySelector('h1').textContent"),/見つかりません/);
+    await navigate('recommend.html?q=鶏もも&goal=');
+    await evaluate("document.querySelector('[data-view=recipes]').click()");
+    await wait("document.querySelector('#result-count').textContent==='2件'");
+    assert.equal(await evaluate("document.querySelectorAll('#results .recipe-card').length"),2);
+    assert.ok(await evaluate("[...document.querySelectorAll('#results a')].some(a=>a.href.includes('meat-a1'))"));
+    await evaluate("document.querySelector('#q').value='存在しない食材';document.querySelector('#search-form').requestSubmit()");
+    await wait("document.querySelector('#result-count').textContent==='0件'");
+    checks.push(label+': 肉34品の画像・栄養・外部リンク・幅、鶏もも共有と切替、にんじん関連、削除済みID、料理検索の重複排除・0件表示');
     checks.push(label+': 食材検索・ランキング・目的別提案');
   }
   await navigate('recipe.html?id=unknown');assert.match(await evaluate("document.querySelector('h1').textContent"),/見つかりません/);
@@ -81,6 +112,6 @@ try {
   checks.push('画像失敗：カードと詳細で代替文、本文とリンク維持');
   await send('Network.setBlockedURLs',{urls:[]});
   assert.deepEqual(exceptions,[]);
-  const result={data,checks,uncaughtExceptions:exceptions.length,hosting:'GitHub Pages相当の /food-concierge/ サブパス',viewports:['1440x1000','390x844']};
+  const result={data,checks,uncaughtExceptions:exceptions.length,hosting:'GitHub Pages相当の /food-concierge/ サブパス',viewports:['1440x1000','768x1024','390x844']};
   await writeFile(path.join(qa,'recipe-browser-results.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));
 }finally{socket?.close();chrome.kill();await new Promise(r=>server.close(r))}

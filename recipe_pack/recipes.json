@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "食材150種・303レシピ。鶏むね肉6件と豆腐3件の価格・栄養は1人分の推定概算。",
+  "description": "食材150種・301レシピ。肉類34品を置換登録。",
   "foods": [
     {
       "id": "food-001",
@@ -31,8 +31,8 @@
       "name": "鶏もも肉（皮なし）",
       "category": "肉類",
       "recipeIds": [
-        "recipe-005",
-        "recipe-006"
+        "meat-a1",
+        "meat-a2"
       ],
       "relatedRecipeIds": []
     },
@@ -41,8 +41,8 @@
       "name": "鶏もも肉（皮あり）",
       "category": "肉類",
       "recipeIds": [
-        "recipe-007",
-        "recipe-008"
+        "meat-a1",
+        "meat-a2"
       ],
       "relatedRecipeIds": []
     },
@@ -51,8 +51,8 @@
       "name": "鶏ささみ",
       "category": "肉類",
       "recipeIds": [
-        "recipe-009",
-        "recipe-010"
+        "meat-b1",
+        "meat-b2"
       ],
       "relatedRecipeIds": []
     },
@@ -61,8 +61,8 @@
       "name": "鶏ひき肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-011",
-        "recipe-012"
+        "meat-c1",
+        "meat-c2"
       ],
       "relatedRecipeIds": []
     },
@@ -71,8 +71,8 @@
       "name": "鶏手羽元",
       "category": "肉類",
       "recipeIds": [
-        "recipe-013",
-        "recipe-014"
+        "meat-d1",
+        "meat-d2"
       ],
       "relatedRecipeIds": []
     },
@@ -81,8 +81,8 @@
       "name": "鶏レバー",
       "category": "肉類",
       "recipeIds": [
-        "recipe-015",
-        "recipe-016"
+        "meat-e1",
+        "meat-e2"
       ],
       "relatedRecipeIds": []
     },
@@ -91,8 +91,8 @@
       "name": "砂肝",
       "category": "肉類",
       "recipeIds": [
-        "recipe-017",
-        "recipe-018"
+        "meat-f1",
+        "meat-f2"
       ],
       "relatedRecipeIds": []
     },
@@ -101,8 +101,8 @@
       "name": "豚ヒレ肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-019",
-        "recipe-020"
+        "meat-g1",
+        "meat-g2"
       ],
       "relatedRecipeIds": []
     },
@@ -111,8 +111,8 @@
       "name": "豚ロース肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-021",
-        "recipe-022"
+        "meat-h1",
+        "meat-h2"
       ],
       "relatedRecipeIds": []
     },
@@ -121,8 +121,8 @@
       "name": "豚もも肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-023",
-        "recipe-024"
+        "meat-i1",
+        "meat-i2"
       ],
       "relatedRecipeIds": []
     },
@@ -131,8 +131,8 @@
       "name": "豚バラ肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-025",
-        "recipe-026"
+        "meat-j1",
+        "meat-j2"
       ],
       "relatedRecipeIds": []
     },
@@ -141,8 +141,8 @@
       "name": "豚肩ロース肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-027",
-        "recipe-028"
+        "meat-k1",
+        "meat-k2"
       ],
       "relatedRecipeIds": []
     },
@@ -151,8 +151,8 @@
       "name": "豚ひき肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-029",
-        "recipe-030"
+        "meat-l1",
+        "meat-l2"
       ],
       "relatedRecipeIds": []
     },
@@ -161,8 +161,8 @@
       "name": "牛もも肉（赤身）",
       "category": "肉類",
       "recipeIds": [
-        "recipe-031",
-        "recipe-032"
+        "meat-m1",
+        "meat-m2"
       ],
       "relatedRecipeIds": []
     },
@@ -171,8 +171,8 @@
       "name": "牛肩ロース肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-033",
-        "recipe-034"
+        "meat-n1",
+        "meat-n2"
       ],
       "relatedRecipeIds": []
     },
@@ -181,8 +181,8 @@
       "name": "牛ひき肉",
       "category": "肉類",
       "recipeIds": [
-        "recipe-035",
-        "recipe-036"
+        "meat-o1",
+        "meat-o2"
       ],
       "relatedRecipeIds": []
     },
@@ -191,8 +191,8 @@
       "name": "ロースハム",
       "category": "肉類",
       "recipeIds": [
-        "recipe-037",
-        "recipe-038"
+        "meat-p1",
+        "meat-p2"
       ],
       "relatedRecipeIds": []
     },
@@ -201,8 +201,8 @@
       "name": "ウインナー",
       "category": "肉類",
       "recipeIds": [
-        "recipe-039",
-        "recipe-040"
+        "meat-q1",
+        "meat-q2"
       ],
       "relatedRecipeIds": []
     },
@@ -465,8 +465,6 @@
         "recipe-090"
       ],
       "relatedRecipeIds": [
-        "recipe-010",
-        "recipe-037",
         "recipe-072",
         "recipe-088",
         "recipe-126",
@@ -498,7 +496,12 @@
         "recipe-271",
         "recipe-272",
         "recipe-294",
-        "recipe-298"
+        "recipe-298",
+        "meat-a2",
+        "meat-d1",
+        "meat-g2",
+        "meat-p1",
+        "meat-q2"
       ]
     },
     {
@@ -625,11 +628,9 @@
         "tofu-teriyaki"
       ],
       "relatedRecipeIds": [
-        "recipe-012",
-        "recipe-030",
-        "recipe-036",
         "recipe-295",
-        "recipe-297"
+        "recipe-297",
+        "meat-c2"
       ]
     },
     {
@@ -649,7 +650,8 @@
         "recipe-274",
         "recipe-276",
         "recipe-287",
-        "recipe-299"
+        "recipe-299",
+        "meat-l1"
       ]
     },
     {
@@ -692,7 +694,9 @@
         "recipe-119",
         "recipe-120"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-l2"
+      ]
     },
     {
       "id": "food-061",
@@ -779,18 +783,6 @@
       "relatedRecipeIds": [
         "recipe-003",
         "recipe-004",
-        "recipe-007",
-        "recipe-009",
-        "recipe-018",
-        "recipe-020",
-        "recipe-022",
-        "recipe-023",
-        "recipe-025",
-        "recipe-026",
-        "recipe-032",
-        "recipe-033",
-        "recipe-039",
-        "recipe-040",
         "recipe-042",
         "recipe-046",
         "recipe-047",
@@ -831,7 +823,15 @@
         "recipe-280",
         "recipe-282",
         "recipe-284",
-        "recipe-286"
+        "recipe-286",
+        "meat-b2",
+        "meat-h1",
+        "meat-h2",
+        "meat-j2",
+        "meat-k1",
+        "meat-n2",
+        "meat-o1",
+        "meat-p1"
       ]
     },
     {
@@ -842,7 +842,13 @@
         "recipe-135",
         "recipe-136"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-c1",
+        "meat-e2",
+        "meat-f2",
+        "meat-j1",
+        "meat-k2"
+      ]
     },
     {
       "id": "food-069",
@@ -868,12 +874,6 @@
         "recipe-140"
       ],
       "relatedRecipeIds": [
-        "recipe-006",
-        "recipe-014",
-        "recipe-024",
-        "recipe-028",
-        "recipe-034",
-        "recipe-038",
         "recipe-044",
         "recipe-073",
         "recipe-075",
@@ -892,7 +892,9 @@
         "recipe-190",
         "recipe-213",
         "recipe-225",
-        "recipe-292"
+        "recipe-292",
+        "meat-i1",
+        "meat-k1"
       ]
     },
     {
@@ -903,7 +905,12 @@
         "recipe-141",
         "recipe-142"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-a1",
+        "meat-g1",
+        "meat-g2",
+        "meat-h1"
+      ]
     },
     {
       "id": "food-072",
@@ -914,7 +921,6 @@
         "recipe-144"
       ],
       "relatedRecipeIds": [
-        "recipe-038",
         "recipe-073",
         "recipe-075",
         "recipe-082",
@@ -931,7 +937,12 @@
         "recipe-252",
         "recipe-260",
         "recipe-262",
-        "recipe-263"
+        "recipe-263",
+        "meat-a1",
+        "meat-g1",
+        "meat-g2",
+        "meat-i1",
+        "meat-m2"
       ]
     },
     {
@@ -943,19 +954,6 @@
         "recipe-146"
       ],
       "relatedRecipeIds": [
-        "recipe-005",
-        "recipe-006",
-        "recipe-008",
-        "recipe-014",
-        "recipe-015",
-        "recipe-017",
-        "recipe-019",
-        "recipe-021",
-        "recipe-024",
-        "recipe-027",
-        "recipe-028",
-        "recipe-031",
-        "recipe-034",
         "recipe-044",
         "recipe-047",
         "recipe-049",
@@ -984,7 +982,17 @@
         "recipe-203",
         "recipe-206",
         "recipe-225",
-        "recipe-236"
+        "recipe-236",
+        "meat-a2",
+        "meat-c2",
+        "meat-g1",
+        "meat-h1",
+        "meat-i1",
+        "meat-k1",
+        "meat-n1",
+        "meat-n2",
+        "meat-o2",
+        "meat-q1"
       ]
     },
     {
@@ -997,11 +1005,6 @@
       ],
       "relatedRecipeIds": [
         "recipe-004",
-        "recipe-011",
-        "recipe-026",
-        "recipe-029",
-        "recipe-035",
-        "recipe-039",
         "recipe-095",
         "recipe-097",
         "recipe-125",
@@ -1041,7 +1044,9 @@
         "recipe-280",
         "recipe-282",
         "recipe-284",
-        "recipe-286"
+        "recipe-286",
+        "meat-i2",
+        "meat-o2"
       ]
     },
     {
@@ -1063,8 +1068,6 @@
         "recipe-152"
       ],
       "relatedRecipeIds": [
-        "recipe-010",
-        "recipe-037",
         "recipe-072",
         "recipe-088",
         "recipe-090",
@@ -1082,7 +1085,8 @@
         "recipe-227",
         "recipe-229",
         "recipe-295",
-        "recipe-298"
+        "recipe-298",
+        "meat-q2"
       ]
     },
     {
@@ -1108,10 +1112,10 @@
         "recipe-156"
       ],
       "relatedRecipeIds": [
-        "recipe-013",
-        "recipe-016",
         "recipe-224",
-        "recipe-230"
+        "recipe-230",
+        "meat-c2",
+        "meat-d2"
       ]
     },
     {
@@ -1136,7 +1140,8 @@
         "recipe-262",
         "recipe-267",
         "recipe-273",
-        "recipe-275"
+        "recipe-275",
+        "meat-p2"
       ]
     },
     {
@@ -1151,7 +1156,8 @@
         "recipe-077",
         "recipe-079",
         "recipe-081",
-        "recipe-083"
+        "recipe-083",
+        "meat-m1"
       ]
     },
     {
@@ -1192,7 +1198,20 @@
         "recipe-167",
         "recipe-168"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-a2",
+        "meat-b1",
+        "meat-b2",
+        "meat-c1",
+        "meat-c2",
+        "meat-d2",
+        "meat-f1",
+        "meat-j1",
+        "meat-k2",
+        "meat-l1",
+        "meat-l2",
+        "meat-o1"
+      ]
     },
     {
       "id": "food-085",
@@ -1202,7 +1221,10 @@
         "recipe-169",
         "recipe-170"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-e2",
+        "meat-f2"
+      ]
     },
     {
       "id": "food-086",
@@ -1306,7 +1328,16 @@
         "recipe-086",
         "recipe-291",
         "recipe-292",
-        "recipe-293"
+        "recipe-293",
+        "meat-b1",
+        "meat-e2",
+        "meat-f1",
+        "meat-f2",
+        "meat-g1",
+        "meat-k2",
+        "meat-l1",
+        "meat-m1",
+        "meat-m2"
       ]
     },
     {
@@ -1318,19 +1349,6 @@
         "recipe-192"
       ],
       "relatedRecipeIds": [
-        "recipe-005",
-        "recipe-008",
-        "recipe-011",
-        "recipe-013",
-        "recipe-015",
-        "recipe-016",
-        "recipe-017",
-        "recipe-019",
-        "recipe-021",
-        "recipe-027",
-        "recipe-029",
-        "recipe-031",
-        "recipe-035",
         "recipe-041",
         "recipe-043",
         "recipe-045",
@@ -1346,7 +1364,17 @@
         "recipe-080",
         "recipe-085",
         "recipe-119",
-        "recipe-296"
+        "recipe-296",
+        "meat-b1",
+        "meat-c1",
+        "meat-d1",
+        "meat-d2",
+        "meat-e1",
+        "meat-e2",
+        "meat-h1",
+        "meat-k1",
+        "meat-l1",
+        "meat-l2"
       ]
     },
     {
@@ -1387,7 +1415,9 @@
         "recipe-199",
         "recipe-200"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-n2"
+      ]
     },
     {
       "id": "food-101",
@@ -1428,9 +1458,6 @@
         "recipe-208"
       ],
       "relatedRecipeIds": [
-        "recipe-011",
-        "recipe-029",
-        "recipe-035",
         "recipe-043",
         "recipe-045",
         "recipe-053",
@@ -1443,7 +1470,9 @@
         "recipe-187",
         "recipe-271",
         "recipe-294",
-        "recipe-300"
+        "recipe-300",
+        "meat-a2",
+        "meat-n1"
       ]
     },
     {
@@ -1584,7 +1613,10 @@
       ],
       "relatedRecipeIds": [
         "recipe-100",
-        "recipe-102"
+        "recipe-102",
+        "meat-m1",
+        "meat-o2",
+        "meat-q1"
       ]
     },
     {
@@ -1787,7 +1819,9 @@
         "recipe-061",
         "recipe-066",
         "recipe-069",
-        "recipe-264"
+        "recipe-264",
+        "meat-f1",
+        "meat-k2"
       ]
     },
     {
@@ -1890,7 +1924,10 @@
       ],
       "relatedRecipeIds": [
         "recipe-178",
-        "recipe-187"
+        "recipe-187",
+        "meat-b2",
+        "meat-i2",
+        "meat-p2"
       ]
     },
     {
@@ -1921,7 +1958,19 @@
         "recipe-291",
         "recipe-292"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-g1",
+        "meat-g2",
+        "meat-h2",
+        "meat-i1",
+        "meat-k1",
+        "meat-m2",
+        "meat-o2",
+        "meat-p1",
+        "meat-p2",
+        "meat-q1",
+        "meat-q2"
+      ]
     },
     {
       "id": "food-147",
@@ -1931,7 +1980,20 @@
         "recipe-293",
         "recipe-294"
       ],
-      "relatedRecipeIds": []
+      "relatedRecipeIds": [
+        "meat-b1",
+        "meat-c1",
+        "meat-c2",
+        "meat-e2",
+        "meat-f1",
+        "meat-f2",
+        "meat-i2",
+        "meat-k2",
+        "meat-l1",
+        "meat-l2",
+        "meat-m1",
+        "meat-o1"
+      ]
     },
     {
       "id": "food-148",
@@ -1952,7 +2014,9 @@
         "recipe-123",
         "recipe-268",
         "recipe-274",
-        "recipe-276"
+        "recipe-276",
+        "meat-l1",
+        "meat-o1"
       ]
     },
     {
@@ -1964,32 +2028,6 @@
         "recipe-298"
       ],
       "relatedRecipeIds": [
-        "recipe-005",
-        "recipe-008",
-        "recipe-009",
-        "recipe-010",
-        "recipe-011",
-        "recipe-012",
-        "recipe-013",
-        "recipe-015",
-        "recipe-016",
-        "recipe-017",
-        "recipe-019",
-        "recipe-020",
-        "recipe-021",
-        "recipe-022",
-        "recipe-023",
-        "recipe-025",
-        "recipe-027",
-        "recipe-029",
-        "recipe-030",
-        "recipe-031",
-        "recipe-032",
-        "recipe-033",
-        "recipe-035",
-        "recipe-036",
-        "recipe-037",
-        "recipe-040",
         "recipe-046",
         "recipe-047",
         "recipe-049",
@@ -2099,7 +2137,35 @@
         "recipe-275",
         "recipe-294",
         "recipe-299",
-        "recipe-300"
+        "recipe-300",
+        "meat-a1",
+        "meat-a2",
+        "meat-b1",
+        "meat-c1",
+        "meat-c2",
+        "meat-d1",
+        "meat-d2",
+        "meat-e1",
+        "meat-e2",
+        "meat-f2",
+        "meat-g1",
+        "meat-h1",
+        "meat-h2",
+        "meat-i1",
+        "meat-i2",
+        "meat-j1",
+        "meat-j2",
+        "meat-k1",
+        "meat-l1",
+        "meat-l2",
+        "meat-m1",
+        "meat-n1",
+        "meat-n2",
+        "meat-o1",
+        "meat-o2",
+        "meat-p1",
+        "meat-p2",
+        "meat-q2"
       ]
     },
     {
@@ -2225,1981 +2291,6 @@
         "手軽",
         "家庭料理",
         "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-005",
-      "title": "鶏もも肉（皮なし）のしょうが焼き",
-      "primaryFood": "鶏もも肉（皮なし）",
-      "primaryFoodId": "food-003",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏もも肉（皮なし）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏もも肉（皮なし）：一口大。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-005.svg",
-      "imageAlt": "鶏もも肉（皮なし）のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-006",
-      "title": "鶏もも肉（皮なし）のトマト煮",
-      "primaryFood": "鶏もも肉（皮なし）",
-      "primaryFoodId": "food-003",
-      "servings": 1,
-      "minutes": 25,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏もも肉（皮なし）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏もも肉（皮なし）：一口大。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-006.svg",
-      "imageAlt": "鶏もも肉（皮なし）のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-007",
-      "title": "鶏もも肉（皮あり）の香ばし焼き",
-      "primaryFood": "鶏もも肉（皮あり）",
-      "primaryFoodId": "food-004",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏もも肉（皮あり）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "ひとつまみ",
-          "isPrimary": false
-        },
-        {
-          "name": "こしょう",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏もも肉（皮あり）：一口大。",
-        "フライパンに油を熱し主食材を並べ、中火で両面を焼く。",
-        "弱火にしてふたをし、中心まで火を通す。",
-        "キャベツの千切りを添え、塩こしょうを振る。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-007.svg",
-      "imageAlt": "鶏もも肉（皮あり）の香ばし焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-008",
-      "title": "鶏もも肉（皮あり）のしょうが焼き",
-      "primaryFood": "鶏もも肉（皮あり）",
-      "primaryFoodId": "food-004",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏もも肉（皮あり）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏もも肉（皮あり）：一口大。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-008.svg",
-      "imageAlt": "鶏もも肉（皮あり）のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-009",
-      "title": "鶏ささみのキャベツ蒸し",
-      "primaryFood": "鶏ささみ",
-      "primaryFoodId": "food-005",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏ささみ",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏ささみ：筋を取り、そぎ切り。",
-        "フライパンにキャベツと主食材を重ならないように置き、水を加える。",
-        "ふたをして中弱火で加熱し、途中で返す。中心まで火を通す。",
-        "しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-009.svg",
-      "imageAlt": "鶏ささみのキャベツ蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-010",
-      "title": "鶏ささみの卵炒め",
-      "primaryFood": "鶏ささみ",
-      "primaryFoodId": "food-005",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏ささみ",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "卵",
-          "amount": "1個",
-          "isPrimary": false
-        },
-        {
-          "name": "小松菜",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1/2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏ささみ：筋を取り、そぎ切り。",
-        "油を熱し主食材と刻んだ小松菜を炒める。",
-        "肉の場合は中心まで加熱してから溶き卵を加える。",
-        "卵が固まるまで炒め、しょうゆを加える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。",
-        "卵は完全に火を通す。"
-      ],
-      "image": "images/recipe-010.svg",
-      "imageAlt": "鶏ささみの卵炒めの完成イメージ（イラスト）",
-      "imageStyle": "egg",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-011",
-      "title": "鶏ひき肉の野菜そぼろ丼",
-      "primaryFood": "鶏ひき肉",
-      "primaryFoodId": "food-006",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏ひき肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "ご飯",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "にんじん",
-          "amount": "40g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "少々",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏ひき肉：そのまま。",
-        "フライパンに主食材、みじん切りのにんじん、水を入れる。",
-        "ほぐしながら中心まで加熱し、しょうがとしょうゆを加える。",
-        "ご飯にのせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-011.svg",
-      "imageAlt": "鶏ひき肉の野菜そぼろ丼の完成イメージ（イラスト）",
-      "imageStyle": "rice",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-012",
-      "title": "鶏ひき肉と豆腐のつくね",
-      "primaryFood": "鶏ひき肉",
-      "primaryFoodId": "food-006",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏ひき肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "木綿豆腐",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "片栗粉",
-          "amount": "大さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏ひき肉：そのまま。",
-        "豆腐の水気を切り、主食材と片栗粉を混ぜる。",
-        "小さく平たい形にして油で両面を焼く。",
-        "ふたをして中心まで加熱し、しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-012.svg",
-      "imageAlt": "鶏ひき肉と豆腐のつくねの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-013",
-      "title": "鶏手羽元のしょうが煮",
-      "primaryFood": "鶏手羽元",
-      "primaryFoodId": "food-007",
-      "servings": 1,
-      "minutes": 35,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏手羽元",
-          "amount": "3本（約180g）",
-          "isPrimary": true
-        },
-        {
-          "name": "大根",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "250ml",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏手羽元：骨付きのまま。",
-        "鍋に水、薄切りの大根、主食材、しょうがを入れる。",
-        "沸騰後アクを取り、弱火で中心まで十分に煮る。",
-        "しょうゆを加えて煮汁をなじませる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-013.svg",
-      "imageAlt": "鶏手羽元のしょうが煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-014",
-      "title": "鶏手羽元のトマト煮",
-      "primaryFood": "鶏手羽元",
-      "primaryFoodId": "food-007",
-      "servings": 1,
-      "minutes": 35,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏手羽元",
-          "amount": "3本（約180g）",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏手羽元：骨付きのまま。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-014.svg",
-      "imageAlt": "鶏手羽元のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-015",
-      "title": "鶏レバーのしょうが焼き",
-      "primaryFood": "鶏レバー",
-      "primaryFoodId": "food-008",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏レバー",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏レバー：血の塊と筋を除き、一口大。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-015.svg",
-      "imageAlt": "鶏レバーのしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-016",
-      "title": "鶏レバーのしょうが煮",
-      "primaryFood": "鶏レバー",
-      "primaryFoodId": "food-008",
-      "servings": 1,
-      "minutes": 30,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏レバー",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "大根",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "250ml",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏レバー：血の塊と筋を除き、一口大。",
-        "鍋に水、薄切りの大根、主食材、しょうがを入れる。",
-        "沸騰後アクを取り、弱火で中心まで十分に煮る。",
-        "しょうゆを加えて煮汁をなじませる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-016.svg",
-      "imageAlt": "鶏レバーのしょうが煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-017",
-      "title": "砂肝のしょうが焼き",
-      "primaryFood": "砂肝",
-      "primaryFoodId": "food-009",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "砂肝",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "砂肝：銀皮を除き薄切り。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-017.svg",
-      "imageAlt": "砂肝のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-018",
-      "title": "砂肝の香ばし焼き",
-      "primaryFood": "砂肝",
-      "primaryFoodId": "food-009",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "砂肝",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "ひとつまみ",
-          "isPrimary": false
-        },
-        {
-          "name": "こしょう",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "砂肝：銀皮を除き薄切り。",
-        "フライパンに油を熱し主食材を並べ、中火で両面を焼く。",
-        "弱火にしてふたをし、中心まで火を通す。",
-        "キャベツの千切りを添え、塩こしょうを振る。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-018.svg",
-      "imageAlt": "砂肝の香ばし焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-019",
-      "title": "豚ヒレ肉のしょうが焼き",
-      "primaryFood": "豚ヒレ肉",
-      "primaryFoodId": "food-010",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ヒレ肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ヒレ肉：1cm厚のそぎ切り。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-019.svg",
-      "imageAlt": "豚ヒレ肉のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-020",
-      "title": "豚ヒレ肉のキャベツ蒸し",
-      "primaryFood": "豚ヒレ肉",
-      "primaryFoodId": "food-010",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ヒレ肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ヒレ肉：1cm厚のそぎ切り。",
-        "フライパンにキャベツと主食材を重ならないように置き、水を加える。",
-        "ふたをして中弱火で加熱し、途中で返す。中心まで火を通す。",
-        "しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-020.svg",
-      "imageAlt": "豚ヒレ肉のキャベツ蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-021",
-      "title": "豚ロース肉のしょうが焼き",
-      "primaryFood": "豚ロース肉",
-      "primaryFoodId": "food-011",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ロース肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ロース肉：薄切り。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-021.svg",
-      "imageAlt": "豚ロース肉のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-022",
-      "title": "豚ロース肉とキャベツのフライパン蒸し",
-      "primaryFood": "豚ロース肉",
-      "primaryFoodId": "food-011",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ロース肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ロース肉：薄切り。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-022.svg",
-      "imageAlt": "豚ロース肉とキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-023",
-      "title": "豚もも肉とキャベツのフライパン蒸し",
-      "primaryFood": "豚もも肉",
-      "primaryFoodId": "food-012",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚もも肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚もも肉：薄切り。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-023.svg",
-      "imageAlt": "豚もも肉とキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-024",
-      "title": "豚もも肉のトマト煮",
-      "primaryFood": "豚もも肉",
-      "primaryFoodId": "food-012",
-      "servings": 1,
-      "minutes": 25,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚もも肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚もも肉：薄切り。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-024.svg",
-      "imageAlt": "豚もも肉のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-025",
-      "title": "豚バラ肉とキャベツのフライパン蒸し",
-      "primaryFood": "豚バラ肉",
-      "primaryFoodId": "food-013",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚バラ肉",
-          "amount": "80g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚バラ肉：薄切り、3cm幅。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-025.svg",
-      "imageAlt": "豚バラ肉とキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-026",
-      "title": "豚バラ肉と野菜のスープ",
-      "primaryFood": "豚バラ肉",
-      "primaryFoodId": "food-013",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚バラ肉",
-          "amount": "80g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "にんじん",
-          "amount": "30g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "300ml",
-          "isPrimary": false
-        },
-        {
-          "name": "顆粒コンソメ",
-          "amount": "小さじ1/2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚バラ肉：薄切り、3cm幅。",
-        "鍋に水と刻んだ野菜、主食材を入れ沸かす。",
-        "アクを取り、弱火で中心まで煮る。",
-        "コンソメを加える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-026.svg",
-      "imageAlt": "豚バラ肉と野菜のスープの完成イメージ（イラスト）",
-      "imageStyle": "soup",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-027",
-      "title": "豚肩ロース肉のしょうが焼き",
-      "primaryFood": "豚肩ロース肉",
-      "primaryFoodId": "food-014",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚肩ロース肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚肩ロース肉：薄切り。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-027.svg",
-      "imageAlt": "豚肩ロース肉のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-028",
-      "title": "豚肩ロース肉のトマト煮",
-      "primaryFood": "豚肩ロース肉",
-      "primaryFoodId": "food-014",
-      "servings": 1,
-      "minutes": 25,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚肩ロース肉",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚肩ロース肉：薄切り。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-028.svg",
-      "imageAlt": "豚肩ロース肉のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-029",
-      "title": "豚ひき肉の野菜そぼろ丼",
-      "primaryFood": "豚ひき肉",
-      "primaryFoodId": "food-015",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ひき肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "ご飯",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "にんじん",
-          "amount": "40g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "少々",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ひき肉：そのまま。",
-        "フライパンに主食材、みじん切りのにんじん、水を入れる。",
-        "ほぐしながら中心まで加熱し、しょうがとしょうゆを加える。",
-        "ご飯にのせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-029.svg",
-      "imageAlt": "豚ひき肉の野菜そぼろ丼の完成イメージ（イラスト）",
-      "imageStyle": "rice",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-030",
-      "title": "豚ひき肉と豆腐のつくね",
-      "primaryFood": "豚ひき肉",
-      "primaryFoodId": "food-015",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "豚ひき肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "木綿豆腐",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "片栗粉",
-          "amount": "大さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "豚ひき肉：そのまま。",
-        "豆腐の水気を切り、主食材と片栗粉を混ぜる。",
-        "小さく平たい形にして油で両面を焼く。",
-        "ふたをして中心まで加熱し、しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-030.svg",
-      "imageAlt": "豚ひき肉と豆腐のつくねの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-031",
-      "title": "牛もも肉（赤身）のしょうが焼き",
-      "primaryFood": "牛もも肉（赤身）",
-      "primaryFoodId": "food-016",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛もも肉（赤身）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛もも肉（赤身）：薄切り。",
-        "油を熱し薄切りのたまねぎと主食材を炒める。",
-        "中心まで加熱し、しょうがとしょうゆを加え炒め合わせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-031.svg",
-      "imageAlt": "牛もも肉（赤身）のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-032",
-      "title": "牛もも肉（赤身）とキャベツのフライパン蒸し",
-      "primaryFood": "牛もも肉（赤身）",
-      "primaryFoodId": "food-016",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛もも肉（赤身）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛もも肉（赤身）：薄切り。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-032.svg",
-      "imageAlt": "牛もも肉（赤身）とキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-033",
-      "title": "牛肩ロース肉とキャベツのフライパン蒸し",
-      "primaryFood": "牛肩ロース肉",
-      "primaryFoodId": "food-017",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛肩ロース肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛肩ロース肉：薄切り。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-033.svg",
-      "imageAlt": "牛肩ロース肉とキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-034",
-      "title": "牛肩ロース肉のトマト煮",
-      "primaryFood": "牛肩ロース肉",
-      "primaryFoodId": "food-017",
-      "servings": 1,
-      "minutes": 25,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛肩ロース肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛肩ロース肉：薄切り。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-034.svg",
-      "imageAlt": "牛肩ロース肉のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-035",
-      "title": "牛ひき肉の野菜そぼろ丼",
-      "primaryFood": "牛ひき肉",
-      "primaryFoodId": "food-018",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛ひき肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "ご飯",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "にんじん",
-          "amount": "40g",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうが",
-          "amount": "少々",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛ひき肉：そのまま。",
-        "フライパンに主食材、みじん切りのにんじん、水を入れる。",
-        "ほぐしながら中心まで加熱し、しょうがとしょうゆを加える。",
-        "ご飯にのせる。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-035.svg",
-      "imageAlt": "牛ひき肉の野菜そぼろ丼の完成イメージ（イラスト）",
-      "imageStyle": "rice",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-036",
-      "title": "牛ひき肉と豆腐のつくね",
-      "primaryFood": "牛ひき肉",
-      "primaryFoodId": "food-018",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "牛ひき肉",
-          "amount": "120g",
-          "isPrimary": true
-        },
-        {
-          "name": "木綿豆腐",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "片栗粉",
-          "amount": "大さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "牛ひき肉：そのまま。",
-        "豆腐の水気を切り、主食材と片栗粉を混ぜる。",
-        "小さく平たい形にして油で両面を焼く。",
-        "ふたをして中心まで加熱し、しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-036.svg",
-      "imageAlt": "牛ひき肉と豆腐のつくねの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-037",
-      "title": "ロースハムの卵炒め",
-      "primaryFood": "ロースハム",
-      "primaryFoodId": "food-019",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "ロースハム",
-          "amount": "50g",
-          "isPrimary": true
-        },
-        {
-          "name": "卵",
-          "amount": "1個",
-          "isPrimary": false
-        },
-        {
-          "name": "小松菜",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1/2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "ロースハム：細切り。",
-        "油を熱し主食材と刻んだ小松菜を炒める。",
-        "肉の場合は中心まで加熱してから溶き卵を加える。",
-        "卵が固まるまで炒め、しょうゆを加える。"
-      ],
-      "notes": [
-        "卵は完全に火を通す。"
-      ],
-      "image": "images/recipe-037.svg",
-      "imageAlt": "ロースハムの卵炒めの完成イメージ（イラスト）",
-      "imageStyle": "egg",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-038",
-      "title": "ロースハムとトマトのサラダ",
-      "primaryFood": "ロースハム",
-      "primaryFoodId": "food-019",
-      "servings": 1,
-      "minutes": 10,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "ロースハム",
-          "amount": "50g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "レタス",
-          "amount": "60g",
-          "isPrimary": false
-        },
-        {
-          "name": "酢",
-          "amount": "小さじ2",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "ロースハム：細切り。",
-        "野菜を洗い水気を切り、食べやすく切る。",
-        "加熱済みの主食材を加え、酢と油で和える。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-038.svg",
-      "imageAlt": "ロースハムとトマトのサラダの完成イメージ（イラスト）",
-      "imageStyle": "salad",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-039",
-      "title": "ウインナーと野菜のスープ",
-      "primaryFood": "ウインナー",
-      "primaryFoodId": "food-020",
-      "servings": 1,
-      "minutes": 20,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "ウインナー",
-          "amount": "60g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "80g",
-          "isPrimary": false
-        },
-        {
-          "name": "にんじん",
-          "amount": "30g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "300ml",
-          "isPrimary": false
-        },
-        {
-          "name": "顆粒コンソメ",
-          "amount": "小さじ1/2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "ウインナー：斜め薄切り。",
-        "鍋に水と刻んだ野菜、主食材を入れ沸かす。",
-        "アクを取り、弱火で中心まで煮る。",
-        "コンソメを加える。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-039.svg",
-      "imageAlt": "ウインナーと野菜のスープの完成イメージ（イラスト）",
-      "imageStyle": "soup",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-040",
-      "title": "ウインナーとキャベツのフライパン蒸し",
-      "primaryFood": "ウインナー",
-      "primaryFoodId": "food-020",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "ウインナー",
-          "amount": "60g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "ウインナー：斜め薄切り。",
-        "キャベツをざく切りにしフライパンに敷く。",
-        "主食材を広げて水を加え、ふたをして中弱火で蒸す。",
-        "中心まで加熱してしょうゆをかける。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-040.svg",
-      "imageAlt": "ウインナーとキャベツのフライパン蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
         "たんぱく質源を活用"
       ]
     },
@@ -18067,6 +16158,4258 @@
         "carbohydrateG": 12.1
       },
       "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "meat-a1",
+      "title": "照り焼きチキン",
+      "description": "照り焼きチキン。鶏もも肉（皮あり）、こいくちしょうゆ、レタスを使い、しょうゆ、みりん、砂糖を加えて煮絡め、切って野菜と盛る。",
+      "primaryFood": "鶏もも肉（皮あり）",
+      "primaryFoodId": "food-004",
+      "primaryFoodIds": [
+        "food-003",
+        "food-004"
+      ],
+      "primaryFoodNames": [
+        "鶏もも肉（皮なし）",
+        "鶏もも肉（皮あり）"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏もも肉（皮あり）",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "002",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "レタス",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": "085",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ミニトマト",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": "084",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "肉の厚い部分を開き、皮を下にして中火で焼く。",
+        "裏返してふたをし、中心まで加熱する。",
+        "しょうゆ、みりん、砂糖を加えて煮絡め、切って野菜と盛る。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-a1.webp",
+      "imageAlt": "照り焼きチキンのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/7908",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 349.9,
+        "proteinG": 26.3,
+        "fatG": 21.4,
+        "carbohydrateG": 12.9,
+        "fiberG": 0.6
+      },
+      "costPerServingYen": 367.5,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-a2",
+      "title": "親子丼",
+      "description": "親子丼。鶏もも肉（皮なし）、鶏卵（全卵）、たまねぎを使い、溶き卵を加えて十分に加熱し、ご飯にのせてねぎを散らす。",
+      "primaryFood": "鶏もも肉（皮なし）",
+      "primaryFoodId": "food-003",
+      "primaryFoodIds": [
+        "food-003",
+        "food-004"
+      ],
+      "primaryFoodNames": [
+        "鶏もも肉（皮なし）",
+        "鶏もも肉（皮あり）"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏もも肉（皮なし）",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "032",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "006",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "白米",
+          "amount": "65g（炊飯前）",
+          "grams": 65,
+          "purchaseGrams": 65,
+          "foodId": "015",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "米65gを炊く（調理時間外）。肉を小さく切り、玉ねぎを薄切りにする。",
+        "水と調味料で玉ねぎと肉を煮て、肉の中心まで火を通す。",
+        "溶き卵を加えて十分に加熱し、ご飯にのせてねぎを散らす。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-a2.webp",
+      "imageAlt": "親子丼のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/7908",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 552.5,
+        "proteinG": 36.8,
+        "fatG": 15.9,
+        "carbohydrateG": 66.4,
+        "fiberG": 1.4
+      },
+      "costPerServingYen": 358.7,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-b1",
+      "title": "エビチリ風ささみ",
+      "description": "エビチリ風ささみ。鶏ささみ、にんにく、しょうがを使い、刻んだ香味野菜と残りの調味料を加えて絡める。",
+      "primaryFood": "鶏ささみ",
+      "primaryFoodId": "food-005",
+      "primaryFoodIds": [
+        "food-005"
+      ],
+      "primaryFoodNames": [
+        "鶏ささみ"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏ささみ",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "003",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ケチャップ",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "筋を取ったささみを一口大に切り、片栗粉を薄くまぶす。",
+        "油で両面を焼き、中心まで加熱する。",
+        "刻んだ香味野菜と残りの調味料を加えて絡める。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-b1.webp",
+      "imageAlt": "エビチリ風ささみのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/categories/1172",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 256.6,
+        "proteinG": 37,
+        "fatG": 6.3,
+        "carbohydrateG": 15.8,
+        "fiberG": 0.9
+      },
+      "costPerServingYen": 313.2,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-b2",
+      "title": "ささみとキャベツのねぎ和え",
+      "description": "ささみとキャベツのねぎ和え。鶏ささみ、キャベツ、長ねぎを使い、ささみをほぐし、刻みねぎ、ポン酢、ごまと和える。",
+      "primaryFood": "鶏ささみ",
+      "primaryFoodId": "food-005",
+      "primaryFoodIds": [
+        "food-005"
+      ],
+      "primaryFoodNames": [
+        "鶏ささみ"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏ささみ",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "003",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ポン酢",
+          "amount": "15g",
+          "grams": 15,
+          "purchaseGrams": 15,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "143",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "キャベツを切り、ささみと耐熱皿に入れて酒を振る。",
+        "ふんわりラップし600Wで4分を目安に加熱し、中心温度を確認して不足なら追加加熱する。",
+        "ささみをほぐし、刻みねぎ、ポン酢、ごまと和える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-b2.webp",
+      "imageAlt": "ささみとキャベツのねぎ和えのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/167586958996930963",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 175.7,
+        "proteinG": 27.1,
+        "fatG": 2.6,
+        "carbohydrateG": 11.7,
+        "fiberG": 3.6
+      },
+      "costPerServingYen": 245.2,
+      "missingNutrients": []
+    },
+    {
+      "id": "meat-c1",
+      "title": "もやしのつくねバーグ",
+      "description": "もやしのつくねバーグ。鶏ひき肉、もやし、しょうがを使い、油で両面を焼き、ふたをして中心まで加熱し、しょうゆとみりんを絡める。",
+      "primaryFood": "鶏ひき肉",
+      "primaryFoodId": "food-006",
+      "primaryFoodIds": [
+        "food-006"
+      ],
+      "primaryFoodNames": [
+        "鶏ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏ひき肉",
+          "amount": "120g",
+          "grams": 120,
+          "purchaseGrams": 120,
+          "foodId": "033",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "もやし",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "020",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "しょうが",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "もやしを短く折り、水気を切る。",
+        "ひき肉、もやし、ねぎ、しょうが、片栗粉を混ぜ、小判形にする。",
+        "油で両面を焼き、ふたをして中心まで加熱し、しょうゆとみりんを絡める。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-c1.webp",
+      "imageAlt": "もやしのつくねバーグのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "recipe.rakuten.co.jp",
+        "url": "https://recipe.rakuten.co.jp/recipe/1000014765/",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 325.9,
+        "proteinG": 23.8,
+        "fatG": 18.5,
+        "carbohydrateG": 16.8,
+        "fiberG": 1.6
+      },
+      "costPerServingYen": 282.4,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-c2",
+      "title": "ふわふわ豆腐ハンバーグ",
+      "description": "ふわふわ豆腐ハンバーグ。鶏ひき肉、木綿豆腐、たまねぎを使い、油で両面を焼いて中心まで加熱し、しょうゆとみりんを絡め、おろし大根とねぎを添える。",
+      "primaryFood": "鶏ひき肉",
+      "primaryFoodId": "food-006",
+      "primaryFoodIds": [
+        "food-006"
+      ],
+      "primaryFoodNames": [
+        "鶏ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 25,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏ひき肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "033",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "木綿豆腐",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "008",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "大根",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "087",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "豆腐の水気を切り、玉ねぎをみじん切りにする。",
+        "ひき肉、豆腐、玉ねぎ、片栗粉を混ぜて成形する。",
+        "油で両面を焼いて中心まで加熱し、しょうゆとみりんを絡め、おろし大根とねぎを添える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-c2.webp",
+      "imageAlt": "ふわふわ豆腐ハンバーグのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.takanofoods.co.jp",
+        "url": "https://www.takanofoods.co.jp/recipe/detail/000867.html",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 368.4,
+        "proteinG": 25.9,
+        "fatG": 21,
+        "carbohydrateG": 20.9,
+        "fiberG": 2.9
+      },
+      "costPerServingYen": 244,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-d1",
+      "title": "手羽元と卵のさっぱり煮",
+      "description": "手羽元と卵のさっぱり煮。鶏手羽元、鶏卵（全卵）、こいくちしょうゆを使い、ふたをして20〜25分ほど煮て骨の近くまで十分加熱し、卵を加えて味をなじませる。",
+      "primaryFood": "鶏手羽元",
+      "primaryFoodId": "food-007",
+      "primaryFoodIds": [
+        "food-007"
+      ],
+      "primaryFoodNames": [
+        "鶏手羽元"
+      ],
+      "servings": 1,
+      "minutes": 35,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏手羽元",
+          "amount": "180g（骨込み購入重量・可食部約126g）",
+          "grams": 126,
+          "purchaseGrams": 180,
+          "foodId": "034",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "006",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酢",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "砂糖",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "しょうが",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "卵を固ゆでにして殻をむく。",
+        "鍋に水、酢、しょうゆ、砂糖、しょうがと手羽元を入れて煮立てる。",
+        "ふたをして20〜25分ほど煮て骨の近くまで十分加熱し、卵を加えて味をなじませる。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-d1.webp",
+      "imageAlt": "手羽元と卵のさっぱり煮のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.mizkan.co.jp",
+        "url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=8659",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 339.5,
+        "proteinG": 30,
+        "fatG": 21.2,
+        "carbohydrateG": 10.1,
+        "fiberG": 0.1
+      },
+      "costPerServingYen": 312,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-d2",
+      "title": "手羽元と大根の甘酢煮",
+      "description": "手羽元と大根の甘酢煮。鶏手羽元、大根、こいくちしょうゆを使い、ふたをして25分ほど煮て骨の近くまで火を通し、ねぎを散らす。",
+      "primaryFood": "鶏手羽元",
+      "primaryFoodId": "food-007",
+      "primaryFoodIds": [
+        "food-007"
+      ],
+      "primaryFoodNames": [
+        "鶏手羽元"
+      ],
+      "servings": 1,
+      "minutes": 35,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏手羽元",
+          "amount": "180g（骨込み購入重量・可食部約126g）",
+          "grams": 126,
+          "purchaseGrams": 180,
+          "foodId": "034",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "大根",
+          "amount": "180g",
+          "grams": 180,
+          "purchaseGrams": 180,
+          "foodId": "087",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酢",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "砂糖",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "しょうが",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "大根を2cm程度の半月切りにして下ゆでする。",
+        "水、調味料、しょうがと手羽元、大根を鍋に入れる。",
+        "ふたをして25分ほど煮て骨の近くまで火を通し、ねぎを散らす。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。"
+      ],
+      "image": "images/meat-d2.webp",
+      "imageAlt": "手羽元と大根の甘酢煮のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "cookpad.com",
+        "url": "https://cookpad.com/jp/recipes/20729899",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 296,
+        "proteinG": 24.7,
+        "fatG": 16.3,
+        "carbohydrateG": 17.6,
+        "fiberG": 2.6
+      },
+      "costPerServingYen": 334.1,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-e1",
+      "title": "鶏レバーのしょうが甘辛煮",
+      "description": "鶏レバーのしょうが甘辛煮。鶏レバー、しょうが、こいくちしょうゆを使い、煮汁を絡めながら中心まで十分に加熱する。",
+      "primaryFood": "鶏レバー",
+      "primaryFoodId": "food-008",
+      "primaryFoodIds": [
+        "food-008"
+      ],
+      "primaryFoodNames": [
+        "鶏レバー"
+      ],
+      "servings": 1,
+      "minutes": 25,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏レバー",
+          "amount": "70g",
+          "grams": 70,
+          "purchaseGrams": 70,
+          "foodId": "035",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "砂糖",
+          "amount": "6g",
+          "grams": 6,
+          "purchaseGrams": 6,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "15g",
+          "grams": 15,
+          "purchaseGrams": 15,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "レバーの脂や血の塊を除き、一口大に切って水気を拭く。",
+        "鍋で水と調味料、細切りしょうがを煮立て、レバーを入れる。",
+        "煮汁を絡めながら中心まで十分に加熱する。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "レバーはビタミンAが多いため頻繁な摂取を推奨しない。妊娠中は摂取量に注意。"
+      ],
+      "image": "images/meat-e1.webp",
+      "imageAlt": "鶏レバーのしょうが甘辛煮のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.wellneo-sugar.co.jp",
+        "url": "https://www.wellneo-sugar.co.jp/recipe/1132/",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 144,
+        "proteinG": 14.2,
+        "fatG": 2.2,
+        "carbohydrateG": 12.7,
+        "fiberG": 0.2
+      },
+      "costPerServingYen": 125.4,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-e2",
+      "title": "鶏レバーのニラもやし炒め",
+      "description": "鶏レバーのニラもやし炒め。鶏レバー、ニラ、もやしを使い、もやしとニラを加えて炒め、しょうゆ、砂糖、酒を絡める。",
+      "primaryFood": "鶏レバー",
+      "primaryFoodId": "food-008",
+      "primaryFoodIds": [
+        "food-008"
+      ],
+      "primaryFoodNames": [
+        "鶏レバー"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "鶏レバー",
+          "amount": "70g",
+          "grams": 70,
+          "purchaseGrams": 70,
+          "foodId": "035",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ニラ",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "094",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "もやし",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "020",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "砂糖",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "レバーの脂や血の塊を除いて切り、水気を拭いて片栗粉をまぶす。",
+        "油と香味野菜でレバーを炒め、中心まで十分に加熱する。",
+        "もやしとニラを加えて炒め、しょうゆ、砂糖、酒を絡める。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "レバーはビタミンAが多いため頻繁な摂取を推奨しない。妊娠中は摂取量に注意。"
+      ],
+      "image": "images/meat-e2.webp",
+      "imageAlt": "鶏レバーのニラもやし炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "recipe.rakuten.co.jp",
+        "url": "https://recipe.rakuten.co.jp/recipe/1480004330/",
+        "type": "adapted_recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 190.4,
+        "proteinG": 16.9,
+        "fatG": 7.5,
+        "carbohydrateG": 14.1,
+        "fiberG": 2.9
+      },
+      "costPerServingYen": 343.7,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-f1",
+      "title": "砂肝と長ねぎの塩レモン炒め",
+      "description": "砂肝と長ねぎの塩レモン炒め。砂肝、長ねぎ、レモンを使い、長ねぎを加え、火が通ったら塩、こしょう、レモン汁で味を調える。",
+      "primaryFood": "砂肝",
+      "primaryFoodId": "food-009",
+      "primaryFoodIds": [
+        "food-009"
+      ],
+      "primaryFoodNames": [
+        "砂肝"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "砂肝",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "036",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "レモン",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "134",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "塩",
+          "amount": "0.7g",
+          "grams": 0.7,
+          "purchaseGrams": 0.7,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "にんにく",
+          "amount": "2g",
+          "grams": 2,
+          "purchaseGrams": 2,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "砂肝の硬い銀皮を必要に応じて除き、薄く切る。長ねぎは斜め切りにする。",
+        "ごま油で砂肝とにんにくを炒め、酒を加えてふたをする。",
+        "長ねぎを加え、火が通ったら塩、こしょう、レモン汁で味を調える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-f1.webp",
+      "imageAlt": "砂肝と長ねぎの塩レモン炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/184709938688296063",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 154.9,
+        "proteinG": 19.3,
+        "fatG": 5.9,
+        "carbohydrateG": 6.3,
+        "fiberG": 1.9
+      },
+      "costPerServingYen": 239.4,
+      "missingNutrients": [
+        "砂肝（炭水化物）"
+      ]
+    },
+    {
+      "id": "meat-f2",
+      "title": "砂肝のニラもやし炒め",
+      "description": "砂肝のニラもやし炒め。砂肝、ニラ、もやしを使い、もやしとニラを加えて手早く炒め、しょうゆとこしょうで仕上げる。",
+      "primaryFood": "砂肝",
+      "primaryFoodId": "food-009",
+      "primaryFoodIds": [
+        "food-009"
+      ],
+      "primaryFoodNames": [
+        "砂肝"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "砂肝",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "036",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ニラ",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "094",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "もやし",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "020",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "砂肝を薄切りにし、ニラを短く切る。",
+        "ごま油とにんにくで砂肝を炒め、酒を加えて十分に加熱する。",
+        "もやしとニラを加えて手早く炒め、しょうゆとこしょうで仕上げる。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-f2.webp",
+      "imageAlt": "砂肝のニラもやし炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "recipe.rakuten.co.jp",
+        "url": "https://recipe.rakuten.co.jp/recipe/1020020029/",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 179.1,
+        "proteinG": 22.5,
+        "fatG": 7.1,
+        "carbohydrateG": 7,
+        "fiberG": 3.2
+      },
+      "costPerServingYen": 342,
+      "missingNutrients": [
+        "砂肝（炭水化物）",
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-g1",
+      "title": "豚ヒレ肉のおろしたまねぎソテー",
+      "description": "豚ヒレ肉のおろしたまねぎソテー。豚ヒレ肉、たまねぎ、にんにくを使い、たまねぎ、にんにく、しょうゆ、みりんを加え、ソースを煮詰めて野菜と盛る。",
+      "primaryFood": "豚ヒレ肉",
+      "primaryFoodId": "food-010",
+      "primaryFoodIds": [
+        "food-010"
+      ],
+      "primaryFoodNames": [
+        "豚ヒレ肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ヒレ肉",
+          "amount": "120g",
+          "grams": 120,
+          "purchaseGrams": 120,
+          "foodId": "037",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "レタス",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": "085",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ミニトマト",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": "084",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "豚ヒレを1cm程度の厚さに切り、たまねぎとにんにくをすりおろす。",
+        "油を熱して肉の両面を焼き、弱火で中心まで加熱する。",
+        "たまねぎ、にんにく、しょうゆ、みりんを加え、ソースを煮詰めて野菜と盛る。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-g1.webp",
+      "imageAlt": "豚ヒレ肉のおろしたまねぎソテーのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/158890123692343788",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 237.6,
+        "proteinG": 28.6,
+        "fatG": 8.6,
+        "carbohydrateG": 12.8,
+        "fiberG": 1.7
+      },
+      "costPerServingYen": 531.4,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-g2",
+      "title": "豚ヒレ肉のピカタ",
+      "description": "豚ヒレ肉のピカタ。豚ヒレ肉、鶏卵（全卵）、オリーブオイルを使い、油を熱したフライパンで両面を焼き、中心まで火を通して野菜と盛る。",
+      "primaryFood": "豚ヒレ肉",
+      "primaryFoodId": "food-010",
+      "primaryFoodIds": [
+        "food-010"
+      ],
+      "primaryFoodNames": [
+        "豚ヒレ肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ヒレ肉",
+          "amount": "120g",
+          "grams": 120,
+          "purchaseGrams": 120,
+          "foodId": "037",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "006",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小麦粉",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "0.5g",
+          "grams": 0.5,
+          "purchaseGrams": 0.5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "レタス",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": "085",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ミニトマト",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": "084",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "豚ヒレを薄い輪切りにして軽くたたき、塩こしょうを振る。",
+        "小麦粉を薄くまぶして溶き卵にくぐらせる。",
+        "油を熱したフライパンで両面を焼き、中心まで火を通して野菜と盛る。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-g2.webp",
+      "imageAlt": "豚ヒレ肉のピカタのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/241974441460891986",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 295.3,
+        "proteinG": 33.8,
+        "fatG": 14.7,
+        "carbohydrateG": 9.1,
+        "fiberG": 0.8
+      },
+      "costPerServingYen": 521.2,
+      "missingNutrients": []
+    },
+    {
+      "id": "meat-h1",
+      "title": "豚肉のしょうが焼き",
+      "description": "豚肉のしょうが焼き。豚ロース肉、たまねぎ、しょうがを使い、しょうが、しょうゆ、みりん、酒を加えて煮絡め、千切りキャベツとトマトを添える。",
+      "primaryFood": "豚ロース肉",
+      "primaryFoodId": "food-011",
+      "primaryFoodIds": [
+        "food-011"
+      ],
+      "primaryFoodNames": [
+        "豚ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ロース肉",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "004",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "70g",
+          "grams": 70,
+          "purchaseGrams": 70,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ミニトマト",
+          "amount": "20g",
+          "grams": 20,
+          "purchaseGrams": 20,
+          "foodId": "084",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "たまねぎを薄切りにし、しょうがをすりおろす。",
+        "フライパンで豚肉とたまねぎを焼く。",
+        "しょうが、しょうゆ、みりん、酒を加えて煮絡め、千切りキャベツとトマトを添える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-h1.webp",
+      "imageAlt": "豚肉のしょうが焼きのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.kikkoman.co.jp",
+        "url": "https://www.kikkoman.co.jp/homecook/theme/popular/pork-loin.html",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 334.9,
+        "proteinG": 22,
+        "fatG": 19.4,
+        "carbohydrateG": 16.7,
+        "fiberG": 2.6
+      },
+      "costPerServingYen": 440.8,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-h2",
+      "title": "肉巻きキャベツの照り焼き",
+      "description": "肉巻きキャベツの照り焼き。豚ロース肉、キャベツ、こいくちしょうゆを使い、巻き終わりから焼き、ふたをして火を通す。しょうゆ、みりん、砂糖を煮絡める。",
+      "primaryFood": "豚ロース肉",
+      "primaryFoodId": "food-011",
+      "primaryFoodIds": [
+        "food-011"
+      ],
+      "primaryFoodNames": [
+        "豚ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 25,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ロース肉",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "004",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "キャベツを細く切り、電子レンジでしんなりするまで加熱して水気を絞る。",
+        "豚肉でキャベツを小分けに巻き、片栗粉を薄くまぶす。",
+        "巻き終わりから焼き、ふたをして火を通す。しょうゆ、みりん、砂糖を煮絡める。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-h2.webp",
+      "imageAlt": "肉巻きキャベツの照り焼きのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/210216223722438959",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 375.1,
+        "proteinG": 22.1,
+        "fatG": 22.4,
+        "carbohydrateG": 21.3,
+        "fiberG": 2.7
+      },
+      "costPerServingYen": 361.2,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-i1",
+      "title": "トマトドレッシングの豚しゃぶサラダ",
+      "description": "トマトドレッシングの豚しゃぶサラダ。豚もも肉、トマト、たまねぎを使い、レタスと豚肉を盛り、トマトドレッシングをかける。",
+      "primaryFood": "豚もも肉",
+      "primaryFoodId": "food-012",
+      "primaryFoodIds": [
+        "food-012"
+      ],
+      "primaryFoodNames": [
+        "豚もも肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚もも肉",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "038",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "トマト",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "083",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "レタス",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "085",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酢",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "トマトを角切り、たまねぎをみじん切りにしてしょうゆ、酢、油と混ぜる。",
+        "豚肉を少量ずつ湯に入れ、中心まで十分加熱して水気を切る。",
+        "レタスと豚肉を盛り、トマトドレッシングをかける。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-i1.webp",
+      "imageAlt": "トマトドレッシングの豚しゃぶサラダのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/171652216912871916",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 249.5,
+        "proteinG": 22.4,
+        "fatG": 14.4,
+        "carbohydrateG": 9.3,
+        "fiberG": 2
+      },
+      "costPerServingYen": 370.2,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-i2",
+      "title": "豚肉とにんじんの甘辛炒め",
+      "description": "豚肉とにんじんの甘辛炒め。豚もも肉、にんじん、ごま油を使い、酒、砂糖、しょうゆを加えて水分を飛ばし、ごまを振る。",
+      "primaryFood": "豚もも肉",
+      "primaryFoodId": "food-012",
+      "primaryFoodIds": [
+        "food-012"
+      ],
+      "primaryFoodNames": [
+        "豚もも肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚もも肉",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "038",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんじん",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "022",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま",
+          "amount": "2g",
+          "grams": 2,
+          "purchaseGrams": 2,
+          "foodId": "143",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "にんじんと豚肉を細めに切る。",
+        "ごま油でにんじんを炒め、豚肉を加えて十分加熱する。",
+        "酒、砂糖、しょうゆを加えて水分を飛ばし、ごまを振る。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-i2.webp",
+      "imageAlt": "豚肉とにんじんの甘辛炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/220682751076992216",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 295.1,
+        "proteinG": 22.6,
+        "fatG": 16.5,
+        "carbohydrateG": 14.7,
+        "fiberG": 3.1
+      },
+      "costPerServingYen": 291,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-j1",
+      "title": "豚バラともやしのとろみ炒め",
+      "description": "豚バラともやしのとろみ炒め。豚バラ肉、もやし、長ねぎを使い、酒、しょうゆを加え、水溶き片栗粉でとろみをつけ、長ねぎとこしょうを振る。",
+      "primaryFood": "豚バラ肉",
+      "primaryFoodId": "food-013",
+      "primaryFoodIds": [
+        "food-013"
+      ],
+      "primaryFoodNames": [
+        "豚バラ肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚バラ肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "039",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "もやし",
+          "amount": "200g",
+          "grams": 200,
+          "purchaseGrams": 200,
+          "foodId": "020",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "15g",
+          "grams": 15,
+          "purchaseGrams": 15,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "豚バラを食べやすく切り、長ねぎを刻む。",
+        "豚バラを油を足さずに炒め、もやしを加えて火を通す。",
+        "酒、しょうゆを加え、水溶き片栗粉でとろみをつけ、長ねぎとこしょうを振る。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-j1.webp",
+      "imageAlt": "豚バラともやしのとろみ炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "recipe.rakuten.co.jp",
+        "url": "https://recipe.rakuten.co.jp/recipe/1610016917/",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 361.5,
+        "proteinG": 16.1,
+        "fatG": 28.5,
+        "carbohydrateG": 11.3,
+        "fiberG": 3
+      },
+      "costPerServingYen": 312.7,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-j2",
+      "title": "豚バラとキャベツの蒸し料理",
+      "description": "豚バラとキャベツの蒸し料理。豚バラ肉、キャベツ、こいくちしょうゆを使い、肉の中心まで加熱できたら、しょうゆと酢を混ぜたたれとこしょうで仕上げる。",
+      "primaryFood": "豚バラ肉",
+      "primaryFoodId": "food-013",
+      "primaryFoodIds": [
+        "food-013"
+      ],
+      "primaryFoodNames": [
+        "豚バラ肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚バラ肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "039",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "200g",
+          "grams": 200,
+          "purchaseGrams": 200,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "15g",
+          "grams": 15,
+          "purchaseGrams": 15,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酢",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.1g",
+          "grams": 0.1,
+          "purchaseGrams": 0.1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "キャベツをざく切り、豚バラを食べやすく切る。",
+        "フライパンにキャベツと豚肉を重ねて酒と水を加え、ふたをして蒸す。",
+        "肉の中心まで加熱できたら、しょうゆと酢を混ぜたたれとこしょうで仕上げる。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに独自に調整した1人分。"
+      ],
+      "image": "images/meat-j2.webp",
+      "imageAlt": "豚バラとキャベツの蒸し料理のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.kikkoman.co.jp",
+        "url": "https://www.kikkoman.co.jp/homecook/search/recipe/00007403/",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 363.8,
+        "proteinG": 14.6,
+        "fatG": 28.5,
+        "carbohydrateG": 12,
+        "fiberG": 3.6
+      },
+      "costPerServingYen": 308.7,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-k1",
+      "title": "ポークジンジャー",
+      "description": "ポークジンジャー。豚肩ロース肉、たまねぎ、しょうがを使い、油を熱して肉を両面焼き、火が通ったらたれを入れて軽く煮詰める。千切りキャベツとトマトを添える。",
+      "primaryFood": "豚肩ロース肉",
+      "primaryFoodId": "food-014",
+      "primaryFoodIds": [
+        "food-014"
+      ],
+      "primaryFoodNames": [
+        "豚肩ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚肩ロース肉",
+          "amount": "120g",
+          "grams": 120,
+          "purchaseGrams": 120,
+          "foodId": "040",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "トマト",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": "083",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "豚肩ロースは筋を数か所切る。玉ねぎとしょうがをすりおろす。",
+        "しょうゆ、みりん、酒をすりおろした野菜に混ぜる。",
+        "油を熱して肉を両面焼き、火が通ったらたれを入れて軽く煮詰める。千切りキャベツとトマトを添える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。 個別レシピではなく特集を参考にしたアレンジ。"
+      ],
+      "image": "images/meat-k1.webp",
+      "imageAlt": "ポークジンジャーのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/15315",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 393.2,
+        "proteinG": 22.8,
+        "fatG": 26.2,
+        "carbohydrateG": 15.2,
+        "fiberG": 2.3
+      },
+      "costPerServingYen": 482.7,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-k2",
+      "title": "豚肩ロースのねぎ塩焼き",
+      "description": "豚肩ロースのねぎ塩焼き。豚肩ロース肉、もやし、長ねぎを使い、ねぎのたれを加え、さっと混ぜて盛り付ける。",
+      "primaryFood": "豚肩ロース肉",
+      "primaryFoodId": "food-014",
+      "primaryFoodIds": [
+        "food-014"
+      ],
+      "primaryFoodNames": [
+        "豚肩ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚肩ロース肉",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "040",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "もやし",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "020",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "レモン",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "134",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "1g",
+          "grams": 1,
+          "purchaseGrams": 1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.2g",
+          "grams": 0.2,
+          "purchaseGrams": 0.2,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "長ねぎを細く切り、レモン果汁、塩、こしょう、すりおろしたにんにくと混ぜる。",
+        "ごま油で薄切り豚肉を炒め、もやしを加えて火を通す。",
+        "ねぎのたれを加え、さっと混ぜて盛り付ける。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。 個別レシピではなく特集を参考にしたアレンジ。"
+      ],
+      "image": "images/meat-k2.webp",
+      "imageAlt": "豚肩ロースのねぎ塩焼きのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/15315",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 317.1,
+        "proteinG": 20.6,
+        "fatG": 23.5,
+        "carbohydrateG": 9,
+        "fiberG": 3.6
+      },
+      "costPerServingYen": 438.6,
+      "missingNutrients": []
+    },
+    {
+      "id": "meat-l1",
+      "title": "麻婆豆腐",
+      "description": "麻婆豆腐。豚ひき肉、絹ごし豆腐、長ねぎを使い、豆腐を加えて数分煮る。片栗粉を少量の水で溶いて加え、再び沸かしてとろみをつける。",
+      "primaryFood": "豚ひき肉",
+      "primaryFoodId": "food-015",
+      "primaryFoodIds": [
+        "food-015"
+      ],
+      "primaryFoodNames": [
+        "豚ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ひき肉",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "041",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "絹ごし豆腐",
+          "amount": "180g",
+          "grams": 180,
+          "purchaseGrams": 180,
+          "foodId": "009",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "25g",
+          "grams": 25,
+          "purchaseGrams": 25,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "米みそ",
+          "amount": "9g",
+          "grams": 9,
+          "purchaseGrams": 9,
+          "foodId": "148",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "6g",
+          "grams": 6,
+          "purchaseGrams": 6,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "豆板醤",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "2g",
+          "grams": 2,
+          "purchaseGrams": 2,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "豆腐を角切りにし、ねぎ、にんにく、しょうがを刻む。",
+        "ごま油で香味野菜と豚ひき肉を炒め、豆板醤、みそ、しょうゆ、砂糖、水を入れる。",
+        "豆腐を加えて数分煮る。片栗粉を少量の水で溶いて加え、再び沸かしてとろみをつける。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。"
+      ],
+      "image": "images/meat-l1.webp",
+      "imageAlt": "麻婆豆腐のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.kikkoman.co.jp",
+        "url": "https://www.kikkoman.co.jp/homecook/search/recipe/00055454/",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 320.6,
+        "proteinG": 22.5,
+        "fatG": 21.3,
+        "carbohydrateG": 15,
+        "fiberG": 3.1
+      },
+      "costPerServingYen": 290.3,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-l2",
+      "title": "厚揚げと豚ひき肉のとろとろ煮",
+      "description": "厚揚げと豚ひき肉のとろとろ煮。豚ひき肉、厚揚げ、長ねぎを使い、水溶き片栗粉でとろみをつけ、刻みねぎを散らす。",
+      "primaryFood": "豚ひき肉",
+      "primaryFoodId": "food-015",
+      "primaryFoodIds": [
+        "food-015"
+      ],
+      "primaryFoodNames": [
+        "豚ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "豚ひき肉",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "041",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "厚揚げ",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "076",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "15g",
+          "grams": 15,
+          "purchaseGrams": 15,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "105",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "9g",
+          "grams": 9,
+          "purchaseGrams": 9,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "厚揚げの表面の油を拭き、食べやすい大きさに切る。",
+        "ごま油でひき肉と刻んだしょうがを炒める。厚揚げ、水、しょうゆ、みりんを加えて煮る。",
+        "水溶き片栗粉でとろみをつけ、刻みねぎを散らす。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。"
+      ],
+      "image": "images/meat-l2.webp",
+      "imageAlt": "厚揚げと豚ひき肉のとろとろ煮のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/164828964135633388",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 341.4,
+        "proteinG": 22.3,
+        "fatG": 24.7,
+        "carbohydrateG": 10,
+        "fiberG": 1.3
+      },
+      "costPerServingYen": 213.5,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-m1",
+      "title": "牛肉とピーマンの青椒肉絲風",
+      "description": "牛肉とピーマンの青椒肉絲風。牛もも肉（赤身）、ピーマン、じゃがいもを使い、じゃがいもを加えて火を通し、ピーマンとにんにくを加える。しょうゆとオイスターソースで味を整える。",
+      "primaryFood": "牛もも肉（赤身）",
+      "primaryFoodId": "food-016",
+      "primaryFoodIds": [
+        "food-016"
+      ],
+      "primaryFoodNames": [
+        "牛もも肉（赤身）"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛もも肉（赤身）",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "005",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ピーマン",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "089",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "じゃがいも",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "024",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "6g",
+          "grams": 6,
+          "purchaseGrams": 6,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オイスターソース",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "牛肉、ピーマン、じゃがいもを細切りにする。じゃがいもは水にさらして水気を拭く。",
+        "牛肉に酒と片栗粉を絡め、ごま油で炒める。",
+        "じゃがいもを加えて火を通し、ピーマンとにんにくを加える。しょうゆとオイスターソースで味を整える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。 個別レシピではなく特集を参考にしたアレンジ。"
+      ],
+      "image": "images/meat-m1.webp",
+      "imageAlt": "牛肉とピーマンの青椒肉絲風のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/4943",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 252,
+        "proteinG": 20.8,
+        "fatG": 8.8,
+        "carbohydrateG": 28,
+        "fiberG": 10.9
+      },
+      "costPerServingYen": 493.3,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-m2",
+      "title": "牛赤身肉のガーリックステーキ",
+      "description": "牛赤身肉のガーリックステーキ。牛もも肉（赤身）、にんにく、オリーブオイルを使い、同じフライパンで肉を両面と側面から焼き、中心まで十分に加熱する。少し休ませて切り、レタスとにんにくを添える。",
+      "primaryFood": "牛もも肉（赤身）",
+      "primaryFoodId": "food-016",
+      "primaryFoodIds": [
+        "food-016"
+      ],
+      "primaryFoodNames": [
+        "牛もも肉（赤身）"
+      ],
+      "servings": 1,
+      "minutes": 20,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛もも肉（赤身）",
+          "amount": "120g",
+          "grams": 120,
+          "purchaseGrams": 120,
+          "foodId": "005",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんにく",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": "104",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "0.8g",
+          "grams": 0.8,
+          "purchaseGrams": 0.8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.2g",
+          "grams": 0.2,
+          "purchaseGrams": 0.2,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "レタス",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": "085",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "牛肉の水気を拭き、塩こしょうをする。にんにくは薄切りにする。",
+        "油でにんにくを弱火で焼き、色づいたら取り出す。",
+        "同じフライパンで肉を両面と側面から焼き、中心まで十分に加熱する。少し休ませて切り、レタスとにんにくを添える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。 個別レシピではなく特集を参考にしたアレンジ。 画像は中心が赤みのあるイメージだが、実際は十分に加熱すること。"
+      ],
+      "image": "images/meat-m2.webp",
+      "imageAlt": "牛赤身肉のガーリックステーキのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/curations/4943",
+        "type": "collection"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 199.4,
+        "proteinG": 26.2,
+        "fatG": 10.3,
+        "carbohydrateG": 3.7,
+        "fiberG": 0.9
+      },
+      "costPerServingYen": 493.8,
+      "missingNutrients": []
+    },
+    {
+      "id": "meat-n1",
+      "title": "牛肉とたまねぎの甘辛牛丼",
+      "description": "牛肉とたまねぎの甘辛牛丼。牛肩ロース肉、たまねぎ、白米を使い、肉に火が通り味がなじむまで弱めの中火で煮て、ご飯にのせ、紅しょうがを添える。",
+      "primaryFood": "牛肩ロース肉",
+      "primaryFoodId": "food-017",
+      "primaryFoodIds": [
+        "food-017"
+      ],
+      "primaryFoodNames": [
+        "牛肩ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 25,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛肩ロース肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "042",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "白米",
+          "amount": "70g（炊飯前）",
+          "grams": 70,
+          "purchaseGrams": 70,
+          "foodId": "015",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酒",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "紅しょうが",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "白米を炊いておく。たまねぎを薄切りにする。",
+        "鍋に水と調味料を入れ、玉ねぎを煮る。柔らかくなったら牛肉をほぐしながら加える。",
+        "肉に火が通り味がなじむまで弱めの中火で煮て、ご飯にのせ、紅しょうがを添える。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。 白米は炊飯前重量。調理時間に炊飯時間を含まない。"
+      ],
+      "image": "images/meat-n1.webp",
+      "imageAlt": "牛肉とたまねぎの甘辛牛丼のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.kikkoman.co.jp",
+        "url": "https://www.kikkoman.co.jp/homecook/search/recipe/00056395/",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 505.8,
+        "proteinG": 20.6,
+        "fatG": 14.7,
+        "carbohydrateG": 71.7,
+        "fiberG": 1.9
+      },
+      "costPerServingYen": 403.2,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-n2",
+      "title": "牛肉とキャベツのすき焼き風",
+      "description": "牛肉とキャベツのすき焼き風。牛肩ロース肉、キャベツ、たまねぎを使い、野菜がしんなりしたら牛肉を広げて加え、中心まで火を通す。",
+      "primaryFood": "牛肩ロース肉",
+      "primaryFoodId": "food-017",
+      "primaryFoodIds": [
+        "food-017"
+      ],
+      "primaryFoodNames": [
+        "牛肩ロース肉"
+      ],
+      "servings": 1,
+      "minutes": 25,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛肩ロース肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "042",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しいたけ",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "108",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "キャベツをざく切り、たまねぎをくし切り、しいたけを半分に切る。",
+        "鍋で水、しょうゆ、みりん、砂糖を煮立て、野菜を入れる。",
+        "野菜がしんなりしたら牛肉を広げて加え、中心まで火を通す。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。"
+      ],
+      "image": "images/meat-n2.webp",
+      "imageAlt": "牛肉とキャベツのすき焼き風のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "www.orangepage.net",
+        "url": "https://www.orangepage.net/recipes/112913",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 294.8,
+        "proteinG": 18.9,
+        "fatG": 14.3,
+        "carbohydrateG": 25.6,
+        "fiberG": 5.6
+      },
+      "costPerServingYen": 462,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-o1",
+      "title": "牛ひき肉とキャベツの辛みそ炒め",
+      "description": "牛ひき肉とキャベツの辛みそ炒め。牛ひき肉、キャベツ、長ねぎを使い、みそ、しょうゆ、豆板醤、砂糖、酒を混ぜて加え、全体を炒め合わせる。",
+      "primaryFood": "牛ひき肉",
+      "primaryFoodId": "food-018",
+      "primaryFoodIds": [
+        "food-018"
+      ],
+      "primaryFoodNames": [
+        "牛ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛ひき肉",
+          "amount": "80g",
+          "grams": 80,
+          "purchaseGrams": 80,
+          "foodId": "043",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "160g",
+          "grams": 160,
+          "purchaseGrams": 160,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "長ねぎ",
+          "amount": "35g",
+          "grams": 35,
+          "purchaseGrams": 35,
+          "foodId": "093",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "米みそ",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": "148",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "豆板醤",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ごま油",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "147",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酒",
+          "amount": "8g",
+          "grams": 8,
+          "purchaseGrams": 8,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "キャベツはざく切り、長ねぎは斜め切りにする。",
+        "ごま油で牛ひき肉を炒め、細かくほぐす。野菜を加えてしんなりするまで炒める。",
+        "みそ、しょうゆ、豆板醤、砂糖、酒を混ぜて加え、全体を炒め合わせる。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。"
+      ],
+      "image": "images/meat-o1.webp",
+      "imageAlt": "牛ひき肉とキャベツの辛みそ炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/330812978070815762",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 320.3,
+        "proteinG": 17.8,
+        "fatG": 20.7,
+        "carbohydrateG": 17.6,
+        "fiberG": 4.4
+      },
+      "costPerServingYen": 429.2,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-o2",
+      "title": "牛ひき肉の肉じゃが",
+      "description": "牛ひき肉の肉じゃが。牛ひき肉、じゃがいも、たまねぎを使い、水と調味料を入れ、ふたをして弱めの中火で煮る。じゃがいもが柔らかくなったら煮汁を少し煮詰める。",
+      "primaryFood": "牛ひき肉",
+      "primaryFoodId": "food-018",
+      "primaryFoodIds": [
+        "food-018"
+      ],
+      "primaryFoodNames": [
+        "牛ひき肉"
+      ],
+      "servings": 1,
+      "minutes": 30,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "牛ひき肉",
+          "amount": "65g",
+          "grams": 65,
+          "purchaseGrams": 65,
+          "foodId": "043",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "じゃがいも",
+          "amount": "160g",
+          "grams": 160,
+          "purchaseGrams": 160,
+          "foodId": "024",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "にんじん",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "022",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "12g",
+          "grams": 12,
+          "purchaseGrams": 12,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "みりん",
+          "amount": "10g",
+          "grams": 10,
+          "purchaseGrams": 10,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "和風顆粒だし",
+          "amount": "1g",
+          "grams": 1,
+          "purchaseGrams": 1,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "水",
+          "amount": "180g",
+          "grams": 180,
+          "purchaseGrams": 180,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "じゃがいもは芽と緑色の部分を取り除き、皮をむいて一口大にする。たまねぎとにんじんも切る。",
+        "鍋で油を熱し、牛ひき肉をほぐしながら炒める。野菜も加えてさっと炒める。",
+        "水と調味料を入れ、ふたをして弱めの中火で煮る。じゃがいもが柔らかくなったら煮汁を少し煮詰める。",
+        "肉は中心温度75℃で1分以上を目安に十分加熱する。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "参考元をもとに家庭向けに調整。"
+      ],
+      "image": "images/meat-o2.webp",
+      "imageAlt": "牛ひき肉の肉じゃがのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "hicbc.com",
+        "url": "https://hicbc.com/magazine/article/?id=kewpie-recipe-2026042501",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 368.1,
+        "proteinG": 16.1,
+        "fatG": 17,
+        "carbohydrateG": 46,
+        "fiberG": 16.3
+      },
+      "costPerServingYen": 409.8,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-p1",
+      "title": "キャベツとハムの卵炒め",
+      "description": "キャベツとハムの卵炒め。ロースハム、キャベツ、鶏卵（全卵）を使い、残りの油でキャベツとハムを炒め、しょうゆとこしょうで味をつける。",
+      "primaryFood": "ロースハム",
+      "primaryFoodId": "food-019",
+      "primaryFoodIds": [
+        "food-019"
+      ],
+      "primaryFoodNames": [
+        "ロースハム"
+      ],
+      "servings": 1,
+      "minutes": 10,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "ロースハム",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "044",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "キャベツ",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "019",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "006",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.2g",
+          "grams": 0.2,
+          "purchaseGrams": 0.2,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "キャベツをざく切りにし、ハムを短冊状に切る。卵は溶いておく。",
+        "油の半量を熱し、卵を炒めて固まり始めたら取り出す。",
+        "残りの油でキャベツとハムを炒め、しょうゆとこしょうで味をつける。",
+        "卵を戻して全体を混ぜ、卵に十分火を通す。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "食材重量は可食部基準。"
+      ],
+      "image": "images/meat-p1.webp",
+      "imageAlt": "キャベツとハムの卵炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/145871075966714355",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 229.4,
+        "proteinG": 15.7,
+        "fatG": 15.1,
+        "carbohydrateG": 9.2,
+        "fiberG": 2.8
+      },
+      "costPerServingYen": 188.3,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-p2",
+      "title": "きゅうりとハムの和風サラダ",
+      "description": "きゅうりとハムの和風サラダ。ロースハム、きゅうり、こいくちしょうゆを使い、ハムを細切りにする。",
+      "primaryFood": "ロースハム",
+      "primaryFoodId": "food-019",
+      "primaryFoodIds": [
+        "food-019"
+      ],
+      "primaryFoodNames": [
+        "ロースハム"
+      ],
+      "servings": 1,
+      "minutes": 10,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "ロースハム",
+          "amount": "30g",
+          "grams": 30,
+          "purchaseGrams": 30,
+          "foodId": "044",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "きゅうり",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "088",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "酢",
+          "amount": "5g",
+          "grams": 5,
+          "purchaseGrams": 5,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "3g",
+          "grams": 3,
+          "purchaseGrams": 3,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま",
+          "amount": "2g",
+          "grams": 2,
+          "purchaseGrams": 2,
+          "foodId": "143",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "0.3g",
+          "grams": 0.3,
+          "purchaseGrams": 0.3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "きゅうりを薄切りにして塩を振り、数分置いて水気を絞る。",
+        "ハムを細切りにする。",
+        "酢、しょうゆ、油を混ぜ、きゅうりとハムを和える。ごまを散らす。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "食材重量は可食部基準。"
+      ],
+      "image": "images/meat-p2.webp",
+      "imageAlt": "きゅうりとハムの和風サラダのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/374802713952649510",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 119.5,
+        "proteinG": 7.3,
+        "fatG": 8.5,
+        "carbohydrateG": 4.4,
+        "fiberG": 1.4
+      },
+      "costPerServingYen": 185.9,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
+    },
+    {
+      "id": "meat-q1",
+      "title": "ウインナーとじゃがいものジャーマンポテト風",
+      "description": "ウインナーとじゃがいものジャーマンポテト風。ウインナー、じゃがいも、たまねぎを使い、薄切りのたまねぎと斜め切りのウインナーを油で炒める。",
+      "primaryFood": "ウインナー",
+      "primaryFoodId": "food-020",
+      "primaryFoodIds": [
+        "food-020"
+      ],
+      "primaryFoodNames": [
+        "ウインナー"
+      ],
+      "servings": 1,
+      "minutes": 15,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "ウインナー",
+          "amount": "60g",
+          "grams": 60,
+          "purchaseGrams": 60,
+          "foodId": "045",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "じゃがいも",
+          "amount": "150g",
+          "grams": 150,
+          "purchaseGrams": 150,
+          "foodId": "024",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "たまねぎ",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "023",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "0.3g",
+          "grams": 0.3,
+          "purchaseGrams": 0.3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.3g",
+          "grams": 0.3,
+          "purchaseGrams": 0.3,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "じゃがいもの芽と緑色部分を除き、皮をむいて小さめの乱切りにする。",
+        "耐熱容器に入れ、少量の水を加えてふんわりラップし、600Wで4分程度加熱する。硬ければ追加加熱する。",
+        "薄切りのたまねぎと斜め切りのウインナーを油で炒める。",
+        "じゃがいもを加えて焼き色をつけ、塩とこしょうで調える。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "食材重量は可食部基準。"
+      ],
+      "image": "images/meat-q1.webp",
+      "imageAlt": "ウインナーとじゃがいものジャーマンポテト風のAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "delishkitchen.tv",
+        "url": "https://delishkitchen.tv/recipes/138330072514822413",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 333.2,
+        "proteinG": 10.1,
+        "fatG": 22.6,
+        "carbohydrateG": 32.3,
+        "fiberG": 14.2
+      },
+      "costPerServingYen": 242.2,
+      "missingNutrients": []
+    },
+    {
+      "id": "meat-q2",
+      "title": "ウインナーと小松菜の卵炒め",
+      "description": "ウインナーと小松菜の卵炒め。ウインナー、小松菜、鶏卵（全卵）を使い、残りの油でウインナーと小松菜の茎を炒め、葉を加える。",
+      "primaryFood": "ウインナー",
+      "primaryFoodId": "food-020",
+      "primaryFoodIds": [
+        "food-020"
+      ],
+      "primaryFoodNames": [
+        "ウインナー"
+      ],
+      "servings": 1,
+      "minutes": 10,
+      "difficulty": "家庭向け",
+      "ingredients": [
+        {
+          "name": "ウインナー",
+          "amount": "40g",
+          "grams": 40,
+          "purchaseGrams": 40,
+          "foodId": "045",
+          "isPrimary": true,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小松菜",
+          "amount": "100g",
+          "grams": 100,
+          "purchaseGrams": 100,
+          "foodId": "025",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "50g",
+          "grams": 50,
+          "purchaseGrams": 50,
+          "foodId": "006",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "オリーブオイル",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "146",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "4g",
+          "grams": 4,
+          "purchaseGrams": 4,
+          "foodId": "149",
+          "isPrimary": false,
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "こしょう",
+          "amount": "0.2g",
+          "grams": 0.2,
+          "purchaseGrams": 0.2,
+          "foodId": null,
+          "isPrimary": false,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "小松菜を洗って3cm程度に切り、茎と葉を分ける。ウインナーは斜め切りにする。",
+        "油の半量で溶き卵を炒めて取り出す。",
+        "残りの油でウインナーと小松菜の茎を炒め、葉を加える。",
+        "卵を戻し、しょうゆとこしょうを加え、卵に十分火を通す。"
+      ],
+      "notes": [
+        "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+        "材料の分量は表示人数分です。白米は炊飯前重量、手羽元は購入重量と可食重量を区別しています。",
+        "食材重量は可食部基準。"
+      ],
+      "image": "images/meat-q2.webp",
+      "imageAlt": "ウインナーと小松菜の卵炒めのAI生成イメージ",
+      "imageCredit": "AI生成の完成イメージ画像（実際の調理写真ではありません）",
+      "imageType": "ai-generated-webp",
+      "reference": {
+        "name": "oceans-nadia.com",
+        "url": "https://oceans-nadia.com/user/236306/recipe/428261",
+        "type": "recipe"
+      },
+      "tags": [
+        "家庭料理",
+        "肉類"
+      ],
+      "calculationMethod": "登録済み食材は食材マスターの可食部100gの成分値と既存の参考価格を重量換算し、人数で割っています。未登録調味料は仮定値を使用しています。栄養価・食費は目安で、食材や購入価格により変動します。加熱損失・酒の揮発・煮汁の残量は未反映です。",
+      "nutrition": {
+        "kcal": 251.1,
+        "proteinG": 12.5,
+        "fatG": 21.6,
+        "carbohydrateG": 4.4,
+        "fiberG": 2
+      },
+      "costPerServingYen": 370.6,
+      "missingNutrients": [
+        "こいくちしょうゆ（食物繊維）"
+      ]
     }
   ]
 }
