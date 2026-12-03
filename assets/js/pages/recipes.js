@@ -1,6 +1,6 @@
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
 
-const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージ（簡略イラスト）で、実際の材料や盛り付けと異なる場合があります。栄養価は未算出です。';
+const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
 function el(tag, text, cls) {
   const node = document.createElement(tag);
   if (text != null) node.textContent = text;
@@ -15,8 +15,8 @@ function image(recipe) {
   const img = el('img');
   img.width = 640; img.height = 420; img.loading = 'lazy';
   img.alt = recipe.imageAlt || recipe.title + 'の完成イメージ（イラスト）';
-  const caption = el('figcaption', '完成イメージ（イラスト）', 'small muted');
-  const fallback = () => { img.hidden = true; caption.textContent = '画像を表示できません。完成イメージ（イラスト）は準備中です。'; figure.classList.add('recipe-image-missing'); };
+  const caption = el('figcaption', recipe.imageCredit || '完成イメージ（イラスト）', 'small muted');
+  const fallback = () => { img.hidden = true; caption.textContent = '画像を表示できません。盛り付けイメージは準備中です。'; figure.classList.add('recipe-image-missing'); };
   img.addEventListener('error', fallback, {once: true});
   const src = recipeImageURL(recipe);
   if (src) img.src = src; else fallback();
@@ -85,6 +85,17 @@ export async function mountRecipe(main, foods) {
       list.append(term, el('dd', item.amount));
     }
     ingredients.append(list); intro.append(image(recipe), ingredients); main.append(intro);
+    if (recipe.nutrition) {
+      const summary = el('section', null, 'card section'); summary.append(el('h2', '費用・栄養（1人分・推定概算）'));
+      const n = recipe.nutrition;
+      summary.append(el('p', '費用：約' + recipe.costPerServingYen + '円 · エネルギー：約' + n.kcal + 'kcal'), el('p', 'たんぱく質 ' + n.proteinG + 'g · 脂質 ' + n.fatG + 'g · 炭水化物 ' + n.carbohydrateG + 'g'));
+      main.append(summary);
+    }
+    if (recipe.reference) {
+      const reference = el('section', null, 'card section'); reference.append(el('h2', 'タグ・参考元'));
+      reference.append(el('p', recipe.tags.join(' · ')), anchor(recipe.reference.url, recipe.reference.name + '（アレンジの参考元）'));
+      main.append(reference);
+    }
     const steps = el('section', null, 'card section'); steps.append(el('h2', '作り方'));
     const ordered = el('ol', null, 'recipe-steps'); ordered.append(...recipe.steps.map(s => el('li', s))); steps.append(ordered); main.append(steps);
     const notes = el('section', null, 'card section'); notes.append(el('h2', '注意点'));

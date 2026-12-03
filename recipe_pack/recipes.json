@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "description": "食材150種、各2レシピ。栄養価は未算出。調理時間は目安。",
+  "description": "食材150種・303レシピ。鶏むね肉6件と豆腐3件の価格・栄養は1人分の推定概算。",
   "foods": [
     {
       "id": "food-001",
       "name": "鶏むね肉（皮なし）",
       "category": "肉類",
       "recipeIds": [
-        "recipe-001",
-        "recipe-002"
+        "salad-chicken-skinless",
+        "chicken-mizore-skinless",
+        "chicken-ponzu-skinless"
       ],
       "relatedRecipeIds": []
     },
@@ -18,7 +19,10 @@
       "category": "肉類",
       "recipeIds": [
         "recipe-003",
-        "recipe-004"
+        "recipe-004",
+        "salad-chicken-skin-on",
+        "chicken-mizore-skin-on",
+        "chicken-ponzu-skin-on"
       ],
       "relatedRecipeIds": []
     },
@@ -618,8 +622,7 @@
       "name": "木綿豆腐",
       "category": "豆類・大豆製品",
       "recipeIds": [
-        "recipe-109",
-        "recipe-110"
+        "tofu-teriyaki"
       ],
       "relatedRecipeIds": [
         "recipe-012",
@@ -634,8 +637,8 @@
       "name": "絹ごし豆腐",
       "category": "豆類・大豆製品",
       "recipeIds": [
-        "recipe-111",
-        "recipe-112"
+        "tofu-chocolate",
+        "tofu-egg-ankake"
       ],
       "relatedRecipeIds": [
         "recipe-113",
@@ -774,7 +777,6 @@
         "recipe-134"
       ],
       "relatedRecipeIds": [
-        "recipe-001",
         "recipe-003",
         "recipe-004",
         "recipe-007",
@@ -866,7 +868,6 @@
         "recipe-140"
       ],
       "relatedRecipeIds": [
-        "recipe-002",
         "recipe-006",
         "recipe-014",
         "recipe-024",
@@ -942,7 +943,6 @@
         "recipe-146"
       ],
       "relatedRecipeIds": [
-        "recipe-002",
         "recipe-005",
         "recipe-006",
         "recipe-008",
@@ -1069,8 +1069,6 @@
         "recipe-088",
         "recipe-090",
         "recipe-092",
-        "recipe-110",
-        "recipe-111",
         "recipe-114",
         "recipe-116",
         "recipe-120",
@@ -1347,7 +1345,6 @@
         "recipe-074",
         "recipe-080",
         "recipe-085",
-        "recipe-109",
         "recipe-119",
         "recipe-296"
       ]
@@ -1904,9 +1901,7 @@
         "recipe-287",
         "recipe-288"
       ],
-      "relatedRecipeIds": [
-        "recipe-112"
-      ]
+      "relatedRecipeIds": []
     },
     {
       "id": "food-145",
@@ -1952,8 +1947,6 @@
         "recipe-058",
         "recipe-064",
         "recipe-067",
-        "recipe-110",
-        "recipe-111",
         "recipe-120",
         "recipe-121",
         "recipe-123",
@@ -1971,7 +1964,6 @@
         "recipe-298"
       ],
       "relatedRecipeIds": [
-        "recipe-001",
         "recipe-005",
         "recipe-008",
         "recipe-009",
@@ -2023,7 +2015,6 @@
         "recipe-088",
         "recipe-093",
         "recipe-094",
-        "recipe-109",
         "recipe-113",
         "recipe-114",
         "recipe-115",
@@ -2126,116 +2117,6 @@
     }
   ],
   "recipes": [
-    {
-      "id": "recipe-001",
-      "title": "鶏むね肉（皮なし）のキャベツ蒸し",
-      "primaryFood": "鶏むね肉（皮なし）",
-      "primaryFoodId": "food-001",
-      "servings": 1,
-      "minutes": 15,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏むね肉（皮なし）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "キャベツ",
-          "amount": "100g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "大さじ3",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏むね肉（皮なし）：そぎ切り。",
-        "フライパンにキャベツと主食材を重ならないように置き、水を加える。",
-        "ふたをして中弱火で加熱し、途中で返す。中心まで火を通す。",
-        "しょうゆをかける。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-001.svg",
-      "imageAlt": "鶏むね肉（皮なし）のキャベツ蒸しの完成イメージ（イラスト）",
-      "imageStyle": "meat",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-002",
-      "title": "鶏むね肉（皮なし）のトマト煮",
-      "primaryFood": "鶏むね肉（皮なし）",
-      "primaryFoodId": "food-001",
-      "servings": 1,
-      "minutes": 25,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "鶏むね肉（皮なし）",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "トマト",
-          "amount": "150g",
-          "isPrimary": false
-        },
-        {
-          "name": "たまねぎ",
-          "amount": "50g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "50ml",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "塩",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "鶏むね肉（皮なし）：そぎ切り。",
-        "油で薄切りのたまねぎと主食材を炒める。",
-        "刻んだトマトと水を加え、ふたをして弱火で煮る。",
-        "中心まで火が通ったら塩で味を整える。"
-      ],
-      "notes": [
-        "生肉の中心温度75℃で1分以上を目安に加熱。生肉に触れた器具は洗浄し、加熱済み食品と分ける。"
-      ],
-      "image": "images/recipe-002.svg",
-      "imageAlt": "鶏むね肉（皮なし）のトマト煮の完成イメージ（イラスト）",
-      "imageStyle": "stew",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
     {
       "id": "recipe-003",
       "title": "鶏むね肉（皮あり）の香ばし焼き",
@@ -7860,216 +7741,6 @@
         "家庭料理",
         "野菜を取り入れやすい",
         "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-109",
-      "title": "木綿豆腐のしょうが焼き",
-      "primaryFood": "木綿豆腐",
-      "primaryFoodId": "food-055",
-      "servings": 1,
-      "minutes": 10,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "木綿豆腐",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "しょうが",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "しょうゆ",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "油",
-          "amount": "小さじ1",
-          "isPrimary": false
-        },
-        {
-          "name": "小ねぎ",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "木綿豆腐：水切りし角切り。",
-        "水気を拭いた主食材を油で両面焼く。",
-        "しょうがとしょうゆを絡め、刻んだ小ねぎを散らす。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-109.svg",
-      "imageAlt": "木綿豆腐のしょうが焼きの完成イメージ（イラスト）",
-      "imageStyle": "tofu",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-110",
-      "title": "木綿豆腐と小松菜のみそ汁",
-      "primaryFood": "木綿豆腐",
-      "primaryFoodId": "food-055",
-      "servings": 1,
-      "minutes": 12,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "木綿豆腐",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "小松菜",
-          "amount": "60g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "250ml",
-          "isPrimary": false
-        },
-        {
-          "name": "米みそ",
-          "amount": "小さじ2",
-          "isPrimary": false
-        },
-        {
-          "name": "顆粒だし",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "木綿豆腐：水切りし角切り。",
-        "水と刻んだ小松菜、主食材を鍋に入れ煮る。",
-        "火が通ったら火を止め、だしとみそを溶く。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-110.svg",
-      "imageAlt": "木綿豆腐と小松菜のみそ汁の完成イメージ（イラスト）",
-      "imageStyle": "soup",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-111",
-      "title": "絹ごし豆腐と小松菜のみそ汁",
-      "primaryFood": "絹ごし豆腐",
-      "primaryFoodId": "food-056",
-      "servings": 1,
-      "minutes": 12,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "絹ごし豆腐",
-          "amount": "150g",
-          "isPrimary": true
-        },
-        {
-          "name": "小松菜",
-          "amount": "60g",
-          "isPrimary": false
-        },
-        {
-          "name": "水",
-          "amount": "250ml",
-          "isPrimary": false
-        },
-        {
-          "name": "米みそ",
-          "amount": "小さじ2",
-          "isPrimary": false
-        },
-        {
-          "name": "顆粒だし",
-          "amount": "少々",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "絹ごし豆腐：水切りする。",
-        "水と刻んだ小松菜、主食材を鍋に入れ煮る。",
-        "火が通ったら火を止め、だしとみそを溶く。"
-      ],
-      "notes": [
-        "加熱時間は食材の大きさや器具に応じて調整する。"
-      ],
-      "image": "images/recipe-111.svg",
-      "imageAlt": "絹ごし豆腐と小松菜のみそ汁の完成イメージ（イラスト）",
-      "imageStyle": "soup",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "野菜を取り入れやすい",
-        "たんぱく質源を活用"
-      ]
-    },
-    {
-      "id": "recipe-112",
-      "title": "絹ごし豆腐のココア生チョコ風（やわらかタイプ）",
-      "primaryFood": "絹ごし豆腐",
-      "primaryFoodId": "food-056",
-      "servings": 1,
-      "minutes": 10,
-      "difficulty": "初心者向け",
-      "ingredients": [
-        {
-          "name": "絹ごし豆腐",
-          "amount": "100g",
-          "isPrimary": true
-        },
-        {
-          "name": "純ココア",
-          "amount": "大さじ2（約12g）",
-          "isPrimary": false
-        },
-        {
-          "name": "砂糖",
-          "amount": "小さじ2",
-          "isPrimary": false
-        }
-      ],
-      "steps": [
-        "絹ごし豆腐：水切りする。",
-        "豆腐をキッチンペーパーで包み水切りし、滑らかにつぶす。",
-        "ココアと砂糖を混ぜ、小さな器に押し広げる。",
-        "冷蔵庫で1時間冷やし、スプーンで取り分ける。"
-      ],
-      "notes": [
-        "チョコレート不使用のため固い生チョコにはならない。冷蔵1時間は調理時間に含まない。"
-      ],
-      "image": "images/recipe-112.svg",
-      "imageAlt": "絹ごし豆腐のココア生チョコ風（やわらかタイプ）の完成イメージ（イラスト）",
-      "imageStyle": "choco",
-      "imageType": "original-svg-illustration",
-      "nutrition": null,
-      "tags": [
-        "手軽",
-        "家庭料理",
-        "たんぱく質源を活用",
-        "おやつ"
       ]
     },
     {
@@ -17451,6 +17122,951 @@
         "手軽",
         "家庭料理"
       ]
+    },
+    {
+      "id": "salad-chicken-skinless",
+      "title": "レンジでしっとりサラダチキン（皮なし）",
+      "servings": 2,
+      "costPerServingYen": 240,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮なし）",
+          "amount": "220g",
+          "isPrimary": true,
+          "grams": 220,
+          "foodId": "001",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "小さじ1/2",
+          "isPrimary": false,
+          "grams": 3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "小さじ1/3",
+          "isPrimary": false,
+          "grams": 1,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "うま味調味料",
+          "amount": "3振り",
+          "isPrimary": false,
+          "grams": 0.3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "鶏肉の厚みを均一にし、フォークで数か所刺す。",
+        "塩、砂糖、うま味調味料をなじませ、耐熱容器に入れて酒を加える。",
+        "ふんわりラップをし、600Wで3分加熱する。5分ほど置き、中心温度を確認する。",
+        "加熱不足なら30秒ずつ追加加熱し、中心75℃以上で1分間以上を確保する。",
+        "食べやすく切り分ける。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/salad-chicken.webp",
+      "imageAlt": "レンジでしっとりサラダチキンの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "料理研究家リュウジのバズレシピ",
+        "url": "https://www.youtube.com/watch?v=7il2sEYzMYA"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。",
+        "600Wで3分＋余熱5分は目安です。肉の厚さや皮の有無で加熱状態が変わるため、必ず中心温度を確認してください。",
+        "参考動画は直接取得できず、動画IDと該当料理の対応のみ外部記事で確認済みです。公開前に動画の再生可否を再確認してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮なし）",
+      "primaryFoodId": "food-001",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 125,
+        "proteinG": 25.6,
+        "fatG": 2.1,
+        "carbohydrateG": 1
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "chicken-mizore-skinless",
+      "title": "鶏むね肉の甘辛みぞれ煮（皮なし）",
+      "servings": 2,
+      "costPerServingYen": 341,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮なし）",
+          "amount": "250g",
+          "isPrimary": true,
+          "grams": 250,
+          "foodId": "001",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "大根",
+          "amount": "300g",
+          "isPrimary": false,
+          "grams": 300,
+          "foodId": "087",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ2",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酢",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "大さじ1.5",
+          "isPrimary": false,
+          "grams": 27,
+          "foodId": "149",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 4,
+          "foodId": "147",
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "大根をすりおろし、軽く水気を切る。",
+        "鶏肉を薄く切って片栗粉をまぶす。",
+        "フライパンにごま油を入れて鶏肉の両面を焼く。",
+        "大根おろしと残りの調味料を加えて煮込み、中心まで十分加熱する。",
+        "器に盛って小ねぎを散らす。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/chicken-mizore.webp",
+      "imageAlt": "鶏むね肉の甘辛みぞれ煮の盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "クラシル",
+        "url": "https://www.kurashiru.com/recipes/cc497c48-2264-4f0c-9860-27c6a3df6e08"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮なし）",
+      "primaryFoodId": "food-001",
+      "minutes": 20,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 261,
+        "proteinG": 30.8,
+        "fatG": 4.5,
+        "carbohydrateG": 23.6
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "chicken-ponzu-skinless",
+      "title": "鶏むね肉のポン酢照り焼き（皮なし）",
+      "servings": 1,
+      "costPerServingYen": 348,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮なし）",
+          "amount": "150g",
+          "isPrimary": true,
+          "grams": 150,
+          "foodId": "001",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "サラダ油",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 4,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "塩こしょう",
+          "amount": "少々",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "大さじ1/2",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ポン酢",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "鶏肉を薄切りにし、塩こしょうを振る。",
+        "片栗粉を薄くまぶす。",
+        "フライパンで油を熱して両面を焼き、中心まで十分加熱する。",
+        "みりん、砂糖、ポン酢を加えて絡める。",
+        "器に盛って小ねぎを散らす。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/chicken-ponzu.webp",
+      "imageAlt": "鶏むね肉のポン酢照り焼きの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "デリッシュキッチン",
+        "url": "https://delishkitchen.tv/recipes/250934092239996126"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮なし）",
+      "primaryFoodId": "food-001",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 266,
+        "proteinG": 35.5,
+        "fatG": 6.9,
+        "carbohydrateG": 16.2
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "salad-chicken-skin-on",
+      "title": "レンジでしっとりサラダチキン（皮あり）",
+      "servings": 2,
+      "costPerServingYen": 126,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮あり）",
+          "amount": "220g",
+          "isPrimary": true,
+          "grams": 220,
+          "foodId": "031",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "塩",
+          "amount": "小さじ1/2",
+          "isPrimary": false,
+          "grams": 3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "小さじ1/3",
+          "isPrimary": false,
+          "grams": 1,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "うま味調味料",
+          "amount": "3振り",
+          "isPrimary": false,
+          "grams": 0.3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "鶏肉の厚みを均一にし、フォークで数か所刺す。",
+        "塩、砂糖、うま味調味料をなじませ、耐熱容器に入れて酒を加える。",
+        "ふんわりラップをし、600Wで3分加熱する。5分ほど置き、中心温度を確認する。",
+        "加熱不足なら30秒ずつ追加加熱し、中心75℃以上で1分間以上を確保する。",
+        "食べやすく切り分ける。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/salad-chicken.webp",
+      "imageAlt": "レンジでしっとりサラダチキンの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "料理研究家リュウジのバズレシピ",
+        "url": "https://www.youtube.com/watch?v=7il2sEYzMYA"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。",
+        "600Wで3分＋余熱5分は目安です。肉の厚さや皮の有無で加熱状態が変わるため、必ず中心温度を確認してください。",
+        "参考動画は直接取得できず、動画IDと該当料理の対応のみ外部記事で確認済みです。公開前に動画の再生可否を再確認してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮あり）",
+      "primaryFoodId": "food-002",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 156,
+        "proteinG": 23.4,
+        "fatG": 6.5,
+        "carbohydrateG": 1
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "chicken-mizore-skin-on",
+      "title": "鶏むね肉の甘辛みぞれ煮（皮あり）",
+      "servings": 2,
+      "costPerServingYen": 212,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮あり）",
+          "amount": "250g",
+          "isPrimary": true,
+          "grams": 250,
+          "foodId": "031",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "大根",
+          "amount": "300g",
+          "isPrimary": false,
+          "grams": 300,
+          "foodId": "087",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ2",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "酢",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "大さじ1.5",
+          "isPrimary": false,
+          "grams": 27,
+          "foodId": "149",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ごま油",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 4,
+          "foodId": "147",
+          "calculationStatus": "food-master"
+        }
+      ],
+      "steps": [
+        "大根をすりおろし、軽く水気を切る。",
+        "鶏肉を薄く切って片栗粉をまぶす。",
+        "フライパンにごま油を入れて鶏肉の両面を焼く。",
+        "大根おろしと残りの調味料を加えて煮込み、中心まで十分加熱する。",
+        "器に盛って小ねぎを散らす。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/chicken-mizore.webp",
+      "imageAlt": "鶏むね肉の甘辛みぞれ煮の盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "クラシル",
+        "url": "https://www.kurashiru.com/recipes/cc497c48-2264-4f0c-9860-27c6a3df6e08"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮あり）",
+      "primaryFoodId": "food-002",
+      "minutes": 20,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 296,
+        "proteinG": 28.3,
+        "fatG": 9.5,
+        "carbohydrateG": 23.6
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "chicken-ponzu-skin-on",
+      "title": "鶏むね肉のポン酢照り焼き（皮あり）",
+      "servings": 1,
+      "costPerServingYen": 194,
+      "ingredients": [
+        {
+          "name": "鶏むね肉（皮あり）",
+          "amount": "150g",
+          "isPrimary": true,
+          "grams": 150,
+          "foodId": "031",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "サラダ油",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 4,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "塩こしょう",
+          "amount": "少々",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "大さじ1/2",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "砂糖",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "ポン酢",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        }
+      ],
+      "steps": [
+        "鶏肉を薄切りにし、塩こしょうを振る。",
+        "片栗粉を薄くまぶす。",
+        "フライパンで油を熱して両面を焼き、中心まで十分加熱する。",
+        "みりん、砂糖、ポン酢を加えて絡める。",
+        "器に盛って小ねぎを散らす。"
+      ],
+      "tags": [
+        "食費を抑えたい",
+        "タンパク質を取りたい",
+        "カロリーを抑えたい"
+      ],
+      "image": "images/chicken-ponzu.webp",
+      "imageAlt": "鶏むね肉のポン酢照り焼きの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（付け合わせは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "デリッシュキッチン",
+        "url": "https://delishkitchen.tv/recipes/250934092239996126"
+      },
+      "notes": [
+        "参考レシピをもとに、鶏むね肉の皮の有無・油量を調整し、手順を独自に文章化したアレンジです。",
+        "価格・栄養は1人分の推定概算で、参考サイトの公式栄養値ではありません。材料の分量は表示人数分です。",
+        "食材マスターの可食部100g値と既存単価を重量換算。未登録調味料は概算値、適量・少々は数量未確定のため計算対象外です。加熱による重量変化・酒の揮発・汁残りは補正していません。",
+        "付け合わせ・主食は計算に含みません。",
+        "鶏肉は中心75℃以上で1分間以上加熱してください。時間だけで判断せず、加熱不足なら追加加熱します。生肉に触れた器具は洗浄してください。"
+      ],
+      "primaryFood": "鶏むね肉（皮あり）",
+      "primaryFoodId": "food-002",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 308,
+        "proteinG": 32.5,
+        "fatG": 12.9,
+        "carbohydrateG": 16.2
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "tofu-chocolate",
+      "title": "豆腐の生チョコレート風デザート",
+      "servings": 4,
+      "costPerServingYen": 78,
+      "ingredients": [
+        {
+          "name": "絹ごし豆腐",
+          "amount": "80g",
+          "isPrimary": true,
+          "grams": 80,
+          "foodId": "009",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "ミルクチョコレート",
+          "amount": "100g",
+          "isPrimary": false,
+          "grams": 100,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "純ココア",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": 4,
+          "foodId": "144",
+          "calculationStatus": "estimated-quantity"
+        }
+      ],
+      "steps": [
+        "豆腐の水気を軽く取り、ミキサーで滑らかにする。",
+        "細かく割ったチョコレートを耐熱容器に入れ、600Wで約1分を目安に加熱し、混ぜて溶かす。必要に応じて短時間ずつ追加加熱する。",
+        "豆腐とチョコレートを均一に混ぜ、シートを敷いた容器に広げる。",
+        "冷蔵庫で約1時間、切れる硬さまで冷やす。",
+        "8等分してココアをまぶす。"
+      ],
+      "tags": [
+        "家庭料理",
+        "デザート"
+      ],
+      "image": "images/tofu-chocolate.webp",
+      "imageAlt": "豆腐の生チョコレート風デザートの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（主食・飾りは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "デリッシュキッチン",
+        "url": "https://delishkitchen.tv/recipes/171814920021606803"
+      },
+      "notes": [
+        "材料は全量、費用・栄養は1人分の推定概算です。参考元の公式栄養値ではありません。",
+        "登録食材は既存マスターの100g成分値と参考単価、未登録調味料・チョコレートは別途概算値を使用しています。",
+        "小ねぎの適量は数量未確定のため計算対象外です。主食・飾りは計算に含みません。",
+        "水切り・加熱による重量変化や汁残りは補正せず、油・調味料は全量摂取として計算しています。",
+        "全量8個・4人分、1人分は2個です。90分は冷却時間を含みます。",
+        "ココアの適量は全量4gと仮定して計算。実際の使用量で栄養・費用は変わります。",
+        "冷蔵保存し早めに食べてください。ミントは盛り付け例です。低カロリー・高タンパク質とは分類していません。"
+      ],
+      "primaryFood": "絹ごし豆腐",
+      "primaryFoodId": "food-056",
+      "minutes": 90,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 153,
+        "proteinG": 3,
+        "fatG": 9.4,
+        "carbohydrateG": 14.6
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "tofu-teriyaki",
+      "title": "豆腐の照り焼きステーキ",
+      "servings": 2,
+      "costPerServingYen": 73,
+      "ingredients": [
+        {
+          "name": "木綿豆腐",
+          "amount": "300g",
+          "isPrimary": true,
+          "grams": 300,
+          "foodId": "008",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ2",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "サラダ油",
+          "amount": "大さじ2",
+          "isPrimary": false,
+          "grams": 24,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "大さじ2",
+          "isPrimary": false,
+          "grams": 36,
+          "foodId": "149",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "砂糖",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 3,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "小さじ1",
+          "isPrimary": false,
+          "grams": 6,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        }
+      ],
+      "steps": [
+        "豆腐の水気を切り、一口大に切る。",
+        "片栗粉を薄くまぶす。",
+        "フライパンに油を熱し、豆腐を崩さないように返しながら各面を焼く。",
+        "酒、醤油、砂糖、みりんを合わせて加え、煮絡める。",
+        "器に盛り、小ねぎを散らす。"
+      ],
+      "tags": [
+        "手軽",
+        "家庭料理"
+      ],
+      "image": "images/tofu-teriyaki.webp",
+      "imageAlt": "豆腐の照り焼きステーキの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（主食・飾りは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "デリッシュキッチン",
+        "url": "https://delishkitchen.tv/recipes/147573575568589289"
+      },
+      "notes": [
+        "材料は全量、費用・栄養は1人分の推定概算です。参考元の公式栄養値ではありません。",
+        "登録食材は既存マスターの100g成分値と参考単価、未登録調味料・チョコレートは別途概算値を使用しています。",
+        "小ねぎの適量は数量未確定のため計算対象外です。主食・飾りは計算に含みません。",
+        "水切り・加熱による重量変化や汁残りは補正せず、油・調味料は全量摂取として計算しています。",
+        "サラダ油は同梱レシピどおり大さじ2（24g）を使用します。"
+      ],
+      "primaryFood": "木綿豆腐",
+      "primaryFoodId": "food-055",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 281,
+        "proteinG": 11.9,
+        "fatG": 19.4,
+        "carbohydrateG": 14.2
+      },
+      "imageType": "ai-generated-webp"
+    },
+    {
+      "id": "tofu-egg-ankake",
+      "title": "豆腐のふんわり卵あんかけ",
+      "servings": 2,
+      "costPerServingYen": 127,
+      "ingredients": [
+        {
+          "name": "絹ごし豆腐",
+          "amount": "300g",
+          "isPrimary": true,
+          "grams": 300,
+          "foodId": "009",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "鶏卵（全卵）",
+          "amount": "1個",
+          "isPrimary": false,
+          "grams": 50,
+          "foodId": "006",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "しょうが",
+          "amount": "1/2かけ",
+          "isPrimary": false,
+          "grams": 5,
+          "foodId": "105",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "水",
+          "amount": "150ml",
+          "isPrimary": false,
+          "grams": 150,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "料理酒",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 15,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "みりん",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "こいくちしょうゆ",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 18,
+          "foodId": "149",
+          "calculationStatus": "food-master"
+        },
+        {
+          "name": "和風顆粒だし",
+          "amount": "小さじ1/3",
+          "isPrimary": false,
+          "grams": 1,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "片栗粉",
+          "amount": "大さじ1",
+          "isPrimary": false,
+          "grams": 9,
+          "foodId": null,
+          "calculationStatus": "estimated"
+        },
+        {
+          "name": "小ねぎ",
+          "amount": "適量",
+          "isPrimary": false,
+          "grams": null,
+          "foodId": null,
+          "calculationStatus": "quantity-unspecified"
+        }
+      ],
+      "steps": [
+        "豆腐を耐熱皿に移し、600Wで約2分温める。",
+        "生姜を細く切る。分量の水の一部で片栗粉を溶いておく。",
+        "鍋に残りの水、酒、みりん、醤油、だし、生姜を入れて煮立てる。",
+        "水溶き片栗粉を混ぜながら加え、とろみをつける。",
+        "溶き卵を回し入れ、十分に火を通す。",
+        "豆腐に卵あんをかけ、小ねぎを散らす。"
+      ],
+      "tags": [
+        "手軽",
+        "家庭料理"
+      ],
+      "image": "images/tofu-egg-ankake.webp",
+      "imageAlt": "豆腐のふんわり卵あんかけの盛り付けイメージ",
+      "imageCredit": "AI生成の盛り付けイメージ（主食・飾りは材料・栄養計算に含みません）",
+      "reference": {
+        "name": "デリッシュキッチン",
+        "url": "https://delishkitchen.tv/recipes/397951067544880179"
+      },
+      "notes": [
+        "材料は全量、費用・栄養は1人分の推定概算です。参考元の公式栄養値ではありません。",
+        "登録食材は既存マスターの100g成分値と参考単価、未登録調味料・チョコレートは別途概算値を使用しています。",
+        "小ねぎの適量は数量未確定のため計算対象外です。主食・飾りは計算に含みません。",
+        "水切り・加熱による重量変化や汁残りは補正せず、油・調味料は全量摂取として計算しています。",
+        "卵1個は可食部50g、生姜1/2かけは5gと仮定しています。卵は十分に加熱してください。"
+      ],
+      "primaryFood": "絹ごし豆腐",
+      "primaryFoodId": "food-056",
+      "minutes": 15,
+      "difficulty": "初心者向け",
+      "nutrition": {
+        "kcal": 173,
+        "proteinG": 11.8,
+        "fatG": 7.8,
+        "carbohydrateG": 12.1
+      },
+      "imageType": "ai-generated-webp"
     }
   ]
 }

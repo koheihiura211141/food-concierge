@@ -7,7 +7,7 @@ export function matchFood(name, foods) {
   return matches.length === 1 ? matches[0] : null;
 }
 export function recipeImageURL(recipe) {
-  if (!/^images\/recipe-\d{3}\.svg$/.test(recipe.image)) return null;
+  if (!/^images\/(?:recipe-\d{3}\.svg|(?:salad-chicken|chicken-mizore|chicken-ponzu|tofu-chocolate|tofu-teriyaki|tofu-egg-ankake)\.webp)$/.test(recipe.image)) return null;
   return new URL('../../recipe_pack/' + recipe.image, import.meta.url).href;
 }
 export async function getRecipePack() {
