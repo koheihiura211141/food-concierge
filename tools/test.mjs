@@ -73,6 +73,24 @@ export async function runTests(baseURL){const results=[];const test=(name,fn)=>{
  test('保存不可時は失敗を通知し一時値を保持',()=>{local.setItem=()=>{throw Error('denied')};assert.equal(storage.save('session',true),false);assert.equal(storage.read('session'),true);assert.match(storage.storageError(),/保存できません/);local.setItem=(k,v)=>map.set(k,v)});
  const pub=await load(path.join(root,'assets/js/pages/public.js'));await pub.evaluate();const extras=await load(path.join(root,'assets/js/pages/extras.js'));await extras.evaluate();const common=cache.get(path.join(root,'assets/js/common.js')).namespace;
 
+ test('公開検索は入口の目的を優先し、通常検索は保存済み目的を選ばない',()=>{
+  const previous=storage.read('search');
+  storage.save('search',{'public-foods':{goal:'diet'}});
+  const stop=Error('初期フォーム取得');
+  try{
+   for(const [query,goal] of [['',''],['?goal=protein','protein'],['?goal=saving','saving'],['?goal=invalid','']]){
+    context.location={search:query};
+    const main={innerHTML:'',querySelector(){throw stop}};
+    assert.throws(()=>pub.namespace.mountSearch(main,foods,'foods',false),error=>error===stop);
+    assert.match(main.innerHTML,/<h1>食材・レシピ検索<\/h1>/);
+    const select=main.innerHTML.match(/<select[^>]*name="goal"[^>]*>([\s\S]*?)<\/select>/)[1];
+    assert.ok(select.includes('value="'+goal+'" selected'));
+   }
+   const home=pub.namespace.home(foods);
+   assert.ok(home.includes('foods.html?goal=protein'));
+   assert.ok(!home.includes('recommend.html'));
+  }finally{storage.save('search',previous)}
+ });
  const mine=await load(path.join(root,'assets/js/pages/my-recipes.js'));await mine.evaluate();
  const calculator=await load(path.join(root,'assets/js/recipe-calculator.js'));await calculator.evaluate();
  const calculate=calculator.namespace.calculateRecipe;

@@ -8,7 +8,9 @@ import {auth,dashboard,purchases,purchaseForm,settings,bindPurchaseDeletes} from
 import {inventory,inventoryForm,recipeList,recipeDetail,expenses,shopping,waste} from './extras.js';
 // 登録画像の読み込みに失敗しても、共通プレースホルダーに戻す。
 document.addEventListener('error',event=>{const img=event.target;if(img?.tagName==='IMG'&&img.hasAttribute('data-food-image')&&!img.src.endsWith('/food-placeholder.svg')){img.src=new URL('../../images/food-placeholder.svg',import.meta.url).href;img.alt+='（画像未準備）'}},true);
-navigation();
+// 旧おすすめページも、目的と検索条件を保って共通ページへ移す。
+if(page==='recommend')location.replace('foods.html'+location.search+location.hash);
+else navigation();
 installFavorites();
 const main=document.querySelector('#main');
 const personal=isApp&&!['app/login','app/register','app/my-recipes','app/my-recipe'].includes(page);
@@ -23,7 +25,8 @@ async function start(){
   switch(page){
    case 'index':main.innerHTML=home(foods);if(location.hash==='#purposes')main.querySelector('#purposes').scrollIntoView({behavior:'instant',block:'start'});break;
    case 'ranking':case 'app/ranking':mountRanking(main,foods,personal);break;
-   case 'recommend':case 'app/recommend':mountSearch(main,foods,'recommend',personal);break;
+   case 'recommend':return;
+   case 'app/recommend':mountSearch(main,foods,'recommend',personal);break;
    case 'foods':mountSearch(main,foods,'foods',false);break;
    case 'food-detail':detail(main,foods);await mountFoodRecipes(main,foods);break;
    case 'recipe':await mountRecipe(main,foods);break;
