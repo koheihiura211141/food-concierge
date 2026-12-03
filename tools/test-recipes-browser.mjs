@@ -8,7 +8,7 @@ import {runRecipeTests} from './test-recipes.mjs';
 const qa=path.resolve('.qa'); await mkdir(qa,{recursive:true});
 const data=await runRecipeTests();
 const server=await serve(path.resolve('.'),4175,'/food-concierge');
-const chrome=spawn(process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe',[
+const chrome=spawn(globalThis.process?.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe',[
   '--headless=new','--disable-gpu','--no-sandbox','--no-first-run','--no-default-browser-check',
   '--remote-debugging-port=9335','--user-data-dir='+path.join(qa,'recipe-chrome-profile'),'about:blank'
 ],{windowsHide:true,stdio:'ignore'});
@@ -95,6 +95,32 @@ try {
     await wait("document.querySelector('#result-count').textContent==='0件'");
     checks.push(label+': 肉34品の画像・栄養・外部リンク・幅、鶏もも共有と切替、にんじん関連、削除済みID、料理検索の重複排除・0件表示');
     checks.push(label+': 食材検索・ランキング・目的別提案');
+    const vegetables=(await (await fetch('http://127.0.0.1:4175/food-concierge/recipe_pack/recipes.json')).json()).recipes.filter(r=>r.id.startsWith('veg-'));
+    for(const recipe of vegetables){
+      await navigate('recipe.html?id='+recipe.id);
+      await wait("document.querySelector('.recipe-figure img')?.naturalWidth>0");
+      assert.equal(await evaluate("document.querySelector('h1').textContent"),recipe.title);
+      assert.equal(await evaluate("document.querySelector('.recipe-figure img').getAttribute('src').endsWith('/'+"+JSON.stringify(recipe.image)+")"),true);
+      assert.equal(await evaluate('document.documentElement.scrollWidth <= innerWidth'),true);
+      assert.equal(await evaluate("document.querySelector('a[target=_blank]')?.href"),new URL(recipe.reference.url).href);
+      assert.ok(await evaluate("document.querySelector('#main').textContent.includes('AI生成の完成イメージ') && document.querySelector('#main').textContent.includes('栄養価・食費は目安') && document.querySelector('#main').textContent.includes('食物繊維')"));
+      if(recipe.id==='veg-a1'||recipe.id==='veg-ad2'){
+        const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});
+        await writeFile(path.join(qa,recipe.id+'-'+label+'.png'),Buffer.from(shot.data,'base64'));
+      }
+    }
+    await navigate('food-detail.html?id=021');
+    await wait("document.querySelector('#food-recipes a[href*=veg-c1]')");
+    assert.equal(await evaluate("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length"),2);
+    await navigate('food-detail.html?id=008');
+    await wait("document.querySelector('#food-recipes a[href*=veg-z1]')");
+    await navigate('recipe.html?id=recipe-133');
+    assert.match(await evaluate("document.querySelector('h1').textContent"),/見つかりません/);
+    await navigate('recommend.html?q=キャベツ&goal=');
+    await evaluate("document.querySelector('[data-view=recipes]').click()");
+    await wait("document.querySelector('#results a[href*=veg-a1]')");
+    assert.equal(await evaluate("!!document.querySelector('#results a[href*=recipe-133]')"),false);
+    checks.push(label+': 野菜60件の料理名・画像・栄養・参考元・幅、野菜の主材料2品、豆腐の関連レシピ、旧ID非表示、キャベツ検索');
   }
   await navigate('recipe.html?id=unknown');assert.match(await evaluate("document.querySelector('h1').textContent"),/見つかりません/);
   await navigate('food-detail.html?id=unknown');assert.match(await evaluate("document.querySelector('#main').textContent"),/食材が見つかりません/);

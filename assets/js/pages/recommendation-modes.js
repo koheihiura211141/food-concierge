@@ -8,6 +8,7 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
  const row=document.createElement('div');row.className='recommend-title-row';title.before(row);row.append(title);
  const buttons=document.createElement('div');buttons.className='recommend-modes';buttons.setAttribute('role','group');buttons.setAttribute('aria-label','探す対象');
  buttons.innerHTML=[['foods','食材を探す','ingredient-detective.png'],['recipes','料理を探す','recipe-chef.png']].map(([value,label,image])=>`<button type="button" class="recommend-mode" data-view="${value}" aria-pressed="${value==='foods'}" aria-controls="results"><img src="${url('assets/images/'+image)}" alt="" width="80" height="80"><span>${label}</span></button>`).join('');row.append(buttons);
+ const submit=main.querySelector('form [type="submit"]'),foodSubmitLabel=submit.textContent;
  const results=main.querySelector('#results'),pages=main.querySelector('#pagination'),count=main.querySelector('#result-count');
  async function render(){
   const current=++version;
@@ -34,7 +35,7 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
   recipes=b.dataset.view==='recipes';version++;
   buttons.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String((button.dataset.view==='recipes')===recipes)));
   results.classList.toggle('recipe-search-results',recipes);
-  main.querySelector('form [type="submit"]').textContent=recipes?'料理を提案する':'食材を提案する';
+  submit.textContent=recipes?(foodSubmitLabel==='検索する'?'レシピを検索する':'レシピを提案する'):foodSubmitLabel;
   main.querySelector('form').requestSubmit();
  });
  return render;

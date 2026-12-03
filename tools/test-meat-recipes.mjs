@@ -11,7 +11,11 @@ export async function runMeatTests(){
  assert.equal(hash(masterText),fixture.foodMasterHash,'150品目マスターを一切変更しない');
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
  assert.equal(pack.recipes.length,fixture.after);
- for(const old of fixture.retained)assert.equal(hash(JSON.stringify(pack.recipes.find(r=>r.id===old.id))),old.hash,old.id+'を変更しない');
+ const vegetableMigration=await read('tools/vegetable-migration-fixture.json');
+ for(const old of fixture.retained){
+  if(vegetableMigration.removed.some(r=>r.id===old.id)){assert.ok(!pack.recipes.some(r=>r.id===old.id));continue;}
+  assert.equal(hash(JSON.stringify(pack.recipes.find(r=>r.id===old.id))),old.hash,old.id+'を変更しない');
+ }
  for(const old of fixture.removed){
   assert.ok(!pack.recipes.some(r=>r.id===old.id));
   assert.ok(pack.foods.every(f=>![...f.recipeIds,...f.relatedRecipeIds].includes(old.id)));
@@ -45,4 +49,4 @@ export async function runMeatTests(){
  await writeFile(new URL('../.qa/meat-test-results.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
  return result;
 }
-if(process.argv[1]?.endsWith('test-meat-recipes.mjs'))console.log(await runMeatTests());
+if(globalThis.process?.argv[1]?.endsWith('test-meat-recipes.mjs'))console.log(await runMeatTests());

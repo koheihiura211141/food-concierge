@@ -58,7 +58,10 @@ export async function runTests(baseURL){const results=[];const test=(name,fn)=>{
  test('正しい購入の検証',()=>assert.deepEqual(validation.purchaseErrors({foodId:id,price:300,weight:500,date:validation.today()}),{}));
  const map=new Map();const local={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v),removeItem:k=>map.delete(k)};
  const document={body:{dataset:{page:'index'}}};const context=vm.createContext({console,URL,URLSearchParams,Date,Intl,Math,crypto:globalThis.crypto,localStorage:local,document});const cache=new Map();
- async function load(file){file=path.resolve(file);if(cache.has(file))return cache.get(file);const source=await readFile(file,'utf8');const m=new vm.SourceTextModule(source,{context,identifier:file,initializeImportMeta(meta){meta.url=pathToFileURL(file).href}});cache.set(file,m);await m.link((spec,ref)=>load(path.resolve(path.dirname(ref.identifier),spec)));return m}
+ // VM自身に依存モジュールのリンクを任せ、共有依存の並行ロードも同じPromiseにまとめる。
+ const moduleLoads=new Map();
+ function getModule(file){file=path.resolve(file);if(!moduleLoads.has(file))moduleLoads.set(file,(async()=>{const source=await readFile(file,'utf8');const m=new vm.SourceTextModule(source,{context,identifier:file,initializeImportMeta(meta){meta.url=pathToFileURL(file).href}});cache.set(file,m);return m})());return moduleLoads.get(file)}
+ async function load(file){const m=await getModule(file);if(m.status==='unlinked')await m.link((spec,ref)=>getModule(path.resolve(path.dirname(ref.identifier),spec)));return m}
  const storageModule=await load(path.join(root,'assets/js/storage.js'));await storageModule.evaluate();const storage=storageModule.namespace;
  test('初回は空データ',()=>assert.deepEqual(JSON.parse(JSON.stringify(storage.read('purchases'))),[]));
  test('保存・再読み込み',()=>{assert.equal(storage.save('session',true),true);assert.equal(storage.read('session'),true)});

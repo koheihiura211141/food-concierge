@@ -2,6 +2,7 @@ import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
 import {calculateMeatRecipe} from '../meat-recipe-calculation.js';
+import {calculateVegetableRecipe} from '../vegetable-recipe-calculation.js';
 
 const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
 function el(tag, text, cls) {
@@ -75,6 +76,7 @@ export async function mountRecipe(main, foods) {
     const origin = foods.find(f => f.id === params.get('food'));
     const originPack = origin && pack.foods.find(p => matchFood(p.name, foods)?.id === origin.id);
     recipe = calculateMeatRecipe(recipe, foods, params.get('variant') || origin?.name || recipe.primaryFood);
+    recipe = calculateVegetableRecipe(recipe, foods);
     const primary = matchFood(recipe.primaryFood, foods);
     const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
@@ -110,6 +112,8 @@ export async function mountRecipe(main, foods) {
       const link = anchor(recipe.reference.url, recipe.reference.name + '（アレンジの参考元・外部サイト）');
       link.target = '_blank'; link.rel = 'noopener noreferrer';
       reference.append(el('p', recipe.tags.join(' · ')), link);
+      const sourceURL = el('p', recipe.reference.url, 'small muted');
+      sourceURL.style.overflowWrap = 'anywhere'; reference.append(sourceURL);
       main.append(reference);
     }
     const steps = el('section', null, 'card section'); steps.append(el('h2', '作り方'));
