@@ -24,6 +24,32 @@
 .home-hero .hero-caption{font-size:12px;padding:8px 12px}
 }
 
-/* Header banner logo */
-.site-header .brand-logo{display:block;width:260px;height:auto}
-@media(max-width:480px){.site-header .brand-logo{width:clamp(160px,55vw,220px)}}
+/* Individually positioned kitchen objects retain their natural proportions. */
+.site-header{background-color:#fbfaf4;background-image:linear-gradient(#e7e2d333 1px,transparent 1px),linear-gradient(90deg,#e7e2d32b 1px,transparent 1px);background-size:72px 30px;border-bottom:0;box-shadow:0 2px 5px #65442312}
+.site-header:before{content:"";position:absolute;pointer-events:none;right:8px;top:0;width:86px;height:128px;background:url('../images/kitchen-tools.png') right top / contain no-repeat;z-index:1}
+.site-header .header-inner{position:relative;max-width:1440px;min-height:142px;padding:14px 104px 24px 74px;gap:100px}
+.site-header .header-inner:after{content:"";position:absolute;pointer-events:none;bottom:0;left:calc((1440px - max(1440px,100vw))/2);right:calc((1440px - max(1440px,100vw))/2);height:15px;background:repeating-linear-gradient(0deg,#b9824530 0 1px,transparent 1px 4px),linear-gradient(#efc58b 0 14%,#d59d5d 16% 28%,#f0c68b 30% 69%,#bd874b 72% 79%,#e4b276 82%);border-top:2px solid #f8ddb6;box-shadow:0 -1px #c69352}
+.site-header .brand{position:relative;z-index:2;align-self:center}
+.site-header .brand:before,.site-header .brand:after{content:"";position:absolute;pointer-events:none;background-position:center bottom;background-size:contain;background-repeat:no-repeat}
+.site-header .brand:before{background-image:url('../images/kitchen-jars.png');width:59px;height:65px;left:-65px;bottom:-15px}
+.site-header .brand:after{background-image:url('../images/kitchen-board.png');width:108px;height:123px;left:calc(100% - 4px);bottom:-26px;z-index:-1}
+.site-header .brand-logo{display:block;width:300px;height:auto;filter:drop-shadow(0 1px 2px #fffdf6)}
+.site-header .desktop-nav{position:relative;z-index:2;gap:0;padding:0;background:transparent}
+.site-header .desktop-nav a{color:#244c2e;white-space:nowrap;font-weight:700;padding:8px 12px;font-size:14px}
+.site-header .desktop-nav a+a{border-left:1px solid #b7c2aa;border-radius:0}
+.site-header .desktop-nav a[aria-current=page]{background:#e8eddd8c;border-radius:4px}
+.site-header .desktop-nav a:hover{background:#e8eddd;border-radius:4px}
+.site-header .desktop-nav .btn{margin-left:8px;border:1px solid #a3ad8c;border-radius:5px;background:#fffdf7}
+.site-header .menu-toggle{position:relative;z-index:2;color:#244c2e;background:#fffdf5ed;border-color:#a3ad8c;font-weight:700;flex-shrink:0}
+.site-header .mobile-menu{position:relative;z-index:3;background:#fffdf8;border-top-color:#dac7a8}
+@media(max-width:1399px){.site-header .header-inner{gap:80px;padding-left:64px;padding-right:84px}.site-header .brand-logo{width:270px}.site-header .desktop-nav a{padding-inline:8px;font-size:13px}.site-header .brand:after{width:90px;height:116px}}
+@media(max-width:1199px){.site-header .desktop-nav{display:none}.site-header .menu-toggle{display:block}.site-header .mobile-menu:not([hidden]){display:block}}
+@media(max-width:600px){.site-header:before{right:0;width:45px;height:78px}.site-header .header-inner{min-height:120px;padding:12px 42px 26px 38px;gap:10px}.site-header .brand-logo{width:clamp(150px,45vw,240px)}.site-header .brand:before{width:30px;height:40px;left:-33px;bottom:-12px}.site-header .brand:after{width:50px;height:72px;left:calc(100% - 12px);bottom:-26px}.site-header .menu-toggle{font-size:13px;padding:7px;min-height:40px;margin-left:12px}}
+/* Larger produce and corner utensils, with blur only behind navigation labels. */
+.site-header:before{right:0;width:200px;height:115px;background-size:150px auto;background-position:right -5px;mask-image:linear-gradient(#000 0 95%,transparent);-webkit-mask-image:linear-gradient(#000 0 95%,transparent)}
+.site-header .brand:after{background-image:url('../images/kitchen-board-v2.png');width:146px;height:132px;left:calc(100% + 1px);bottom:-26px}
+.site-header .desktop-nav a{background-color:#fbfaf44d;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);text-shadow:0 1px 2px #fff}
+.site-header .desktop-nav .btn{background-color:#fffdf79c}
+.site-header .menu-toggle{backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+@media(max-width:1399px){.site-header .brand:after{width:132px;height:126px;left:calc(100% + 1px)}}
+@media(max-width:600px){.site-header:before{width:130px;height:92px;background-size:120px auto}.site-header .brand:after{width:72px;height:76px;left:calc(100% + 1px);bottom:-26px}}
