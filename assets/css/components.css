@@ -55,3 +55,15 @@
 .food-card .food-inline-note{font-size:12px;font-weight:400;color:var(--muted);margin-inline-start:4px}.food-card .food-info h3 .food-inline-note{font-size:13px}
 
 .food-card [data-food-tag="節約"]{background:#e2efdc;color:#35521b;border-color:#a5bf8c}
+.recommend-title-row{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.recommend-title-row h1{margin:0}
+.recommend-modes{display:flex;gap:8px}
+.recommend-mode{display:flex;align-items:center;gap:6px;padding:3px 12px 3px 4px;border:2px solid #e1edbe;border-radius:16px;background:#f1f8d7;color:#493a28;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 2px 5px #73542614;transition:background .15s,border-color .15s}.recommend-mode[data-view="recipes"]{background:#fff3d7;border-color:#f1dfb6}
+.recommend-mode img{width:80px;height:80px;object-fit:contain;flex-shrink:0}
+.recommend-mode[aria-pressed="true"]{background:#e7f3bd;border-color:#a3bc64;box-shadow:0 2px 5px #6b803522}.recommend-mode[data-view="recipes"][aria-pressed="true"]{background:#ffebbd;border-color:#d8ad62;box-shadow:0 2px 5px #b27c3022}
+.recommend-mode:hover{background:#e7f3bd;border-color:#a3bc64}.recommend-mode[data-view="recipes"]:hover{background:#ffebbd;border-color:#d8ad62}
+.recommend-mode:focus-visible{outline:3px solid #d88123;outline-offset:4px}
+.recipe-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.recommended-recipe-image{display:block;width:100%;height:auto;aspect-ratio:640/420;object-fit:contain;border-radius:12px;background:#f7faf6}
+.recipe-search-results .empty,.recipe-search-results .alert{grid-column:1/-1}
+@media(max-width:600px){.recommend-title-row{gap:16px}.recommend-modes{width:100%;gap:10px}.recommend-mode{flex:1;justify-content:center;padding:3px 6px;gap:4px;font-size:.95rem}.recommend-mode img{width:58px;height:64px}.recipe-search-results{grid-template-columns:1fr}}
