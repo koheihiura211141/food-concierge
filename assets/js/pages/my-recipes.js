@@ -1,3 +1,4 @@
+import {recipeMetadata} from '../recipe-metadata.js';
 
 import {read,save,uid} from '../storage.js';
 import {esc,url,heading,field,notify,saved,confirmAction} from '../common.js';
@@ -82,7 +83,7 @@ export async function mountMyRecipes(main,foods=[]){
    if(!r)return '';
    const href=type==='pack'?url('recipe.html?id='+encodeURIComponent(canonicalId)):url('app/recipe-detail.html?id='+encodeURIComponent(id));
    const image=type==='pack'?recipeImageURL(r):null;
-   return '<article class="card compact-recipe-card">'+cardPhoto(image,r.title||r.name)+'<div class="compact-recipe-body"><h3><a href="'+esc(href)+'">'+esc(r.title||r.name)+'</a></h3>'+recipeMetrics(r.nutrition?.kcal,r.costPerServingYen)+'<p class="small muted recipe-serving">1人分'+(r.nutrition?'・推定概算':'')+'</p>'+favoriteMarkup(key)+'</div></article>';
+   return '<article class="card compact-recipe-card">'+cardPhoto(image,r.title||r.name)+'<div class="compact-recipe-body"><h3><a href="'+esc(href)+'">'+esc(r.title||r.name)+'</a></h3>'+'<p class="small muted recipe-serving">'+esc(recipeMetadata(r))+'</p>'+favoriteMarkup(key)+'</div></article>';
   }).join('');
   favorites.innerHTML=cards||'<p class="muted">レシピの♡を押すと、ここに表示されます。</p>';
   if(loadError)favorites.insertAdjacentHTML('beforeend','<p class="alert error" role="alert">既存レシピを取得できませんでした。再読み込みしてください。</p>');

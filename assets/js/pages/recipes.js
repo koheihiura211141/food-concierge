@@ -1,3 +1,4 @@
+import {recipeMetadata} from '../recipe-metadata.js';
 import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL, selectRecipeVersion} from '../recipe-service.js';
@@ -32,7 +33,7 @@ function image(recipe) {
   if (src) img.src = src; else fallback();
   figure.append(img, caption); return figure;
 }
-function metadata(recipe) { return recipe.servings + '人分 · ' + recipe.minutes + '分 · ' + recipe.difficulty; }
+const metadata = recipeMetadata;
 function card(recipe, food, canonicalId=recipe.id) {
   const article = el('article', null, 'card recipe-card');
   const title = el('h3');

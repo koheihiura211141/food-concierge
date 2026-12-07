@@ -1,4 +1,5 @@
-import {scrollToSearchResults} from '../search-pagination.js';
+import {recipeMetadata} from '../recipe-metadata.js';
+import {scrollToSearchResults,paginationMarkup} from '../search-pagination.js';
 import {favoriteMarkup} from './my-recipes.js';
 ﻿import {getRecipePack,matchFood,recipeImageURL,selectRecipeVersion} from '../recipe-service.js';
 import {sortSearchResults} from '../food-service.js';
@@ -29,8 +30,8 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
    let page=1;
    function paint(){
     count.textContent=found.length+'件';
-    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f,canonicalId})=>`<article class="card recipe-card">${favoriteMarkup("pack:"+canonicalId)}<a href="${esc(url('recipe.html?id='+encodeURIComponent(canonicalId)+(f.recipeOnlyId?'':'&food='+encodeURIComponent(f.id))))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(r.servings)}人分 · ${esc(r.minutes)}分 · ${esc(r.difficulty)}</p><p class="small">主食材：${esc(f.name)}${f.recipeOnlyId?'（レシピ用補助データ）':''}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
-    pages.innerHTML=Array.from({length:Math.ceil(found.length/8)},(_,i)=>`<button type="button" data-recipe-page="${i+1}" ${page===i+1?'aria-current="page"':''}>${i+1}</button>`).join('');
+    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f,canonicalId})=>`<article class="card recipe-card">${favoriteMarkup("pack:"+canonicalId)}<a href="${esc(url('recipe.html?id='+encodeURIComponent(canonicalId)+(f.recipeOnlyId?'':'&food='+encodeURIComponent(f.id))))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(recipeMetadata(r))}</p><p class="small">主食材：${esc(f.name)}${f.recipeOnlyId?'（レシピ用補助データ）':''}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
+    pages.innerHTML=paginationMarkup(Math.ceil(found.length/8),page,'data-recipe-page');
     pages.querySelectorAll('button').forEach(b=>b.onclick=()=>{page=Number(b.dataset.recipePage);paint();scrollToSearchResults(main)});
    }paint();
   }catch{if(current!==version||!recipes)return;count.textContent='読み込み失敗';results.innerHTML='<div class="alert error" role="alert">料理を取得できませんでした。<button class="btn secondary" type="button">再試行</button></div>';results.querySelector('button').onclick=render}
