@@ -6,6 +6,7 @@
     "start": "node tools/serve.mjs",
     "test": "node --experimental-vm-modules tools/run-tests.mjs",
     "test:recipes:browser": "node tools/test-recipes-browser.mjs",
+    "test:seafood:browser": "node tools/test-seafood-recipes-browser.mjs",
     "data:build": "node tools/import-foods.mjs",
     "prices:build": "node tools/import-prices.mjs",
     "images:build": "node tools/import-food-images.mjs",

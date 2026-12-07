@@ -11,7 +11,11 @@ export async function runVegetableTests(){
  assert.equal(hash(masterText),fixture.foodMasterHash);
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
  assert.equal(master.length,150);assert.equal(pack.recipes.length,fixture.after);
- for(const r of fixture.retained)assert.equal(hash(JSON.stringify(pack.recipes.find(k=>k.id===r.id))),r.hash,r.id+'保持');
+ const seafoodMigration=await read('tools/seafood-migration-fixture.json');
+ for(const r of fixture.retained){
+  if(seafoodMigration.removed.some(k=>k.id===r.id)){assert.ok(!pack.recipes.some(k=>k.id===r.id));continue;}
+  assert.equal(hash(JSON.stringify(pack.recipes.find(k=>k.id===r.id))),r.hash,r.id+'保持');
+ }
  assert.equal(fixture.retained.length,241);
  for(const r of fixture.removed){
   assert.ok(!pack.recipes.some(k=>k.id===r.id));

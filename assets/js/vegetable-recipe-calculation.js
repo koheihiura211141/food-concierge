@@ -20,6 +20,10 @@ export const vegetableEstimates = Object.freeze({...condimentEstimates,
 
 export function calculateVegetableRecipe(recipe, foods) {
   if (!recipe.id.startsWith('veg-')) return recipe;
+  return calculateIngredientRecipe(recipe, foods);
+}
+
+export function calculateIngredientRecipe(recipe, foods, estimates = vegetableEstimates) {
   const totals=[0,0,0,0,0,0], missingNutrients=[];
   for (const item of recipe.ingredients) {
     const food=foods.find(f=>f.id===item.foodId);
@@ -29,7 +33,7 @@ export function calculateVegetableRecipe(recipe, foods) {
       return food[key];
     }).concat(food.price);
     else {
-      values=vegetableEstimates[item.name]?.slice();
+      values=estimates[item.name]?.slice();
       if(values && values[5]===null) values[5]=foods.find(f=>f.name==='白米').price/2.2;
     }
     if(!values || values.some(v=>!Number.isFinite(v))) throw Error('計算用データ不足: '+item.name);

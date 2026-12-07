@@ -1,0 +1,1773 @@
+{
+  "before": 301,
+  "after": 301,
+  "foodMasterHash": "985e8cc667ecde590f6c2d9c73bbfebfe4f798d8cefe7ac022868afc60029bc7",
+  "removed": [
+    {
+      "id": "recipe-041",
+      "title": "マサバの簡単みそ煮",
+      "primaryFoodId": "food-021"
+    },
+    {
+      "id": "recipe-042",
+      "title": "マサバのフライパン焼き",
+      "primaryFoodId": "food-021"
+    },
+    {
+      "id": "recipe-043",
+      "title": "サバ水煮缶の簡単混ぜご飯",
+      "primaryFoodId": "food-022"
+    },
+    {
+      "id": "recipe-044",
+      "title": "サバ水煮缶のトマト煮",
+      "primaryFoodId": "food-022"
+    },
+    {
+      "id": "recipe-045",
+      "title": "サバ味噌煮缶の簡単混ぜご飯",
+      "primaryFoodId": "food-023"
+    },
+    {
+      "id": "recipe-046",
+      "title": "サバ味噌煮缶とキャベツの温野菜和え",
+      "primaryFoodId": "food-023"
+    },
+    {
+      "id": "recipe-047",
+      "title": "シロサケと野菜の蒸し料理",
+      "primaryFoodId": "food-024"
+    },
+    {
+      "id": "recipe-048",
+      "title": "シロサケのフライパン焼き",
+      "primaryFoodId": "food-024"
+    },
+    {
+      "id": "recipe-049",
+      "title": "ギンザケと野菜の蒸し料理",
+      "primaryFoodId": "food-025"
+    },
+    {
+      "id": "recipe-050",
+      "title": "ギンザケのフライパン焼き",
+      "primaryFoodId": "food-025"
+    },
+    {
+      "id": "recipe-051",
+      "title": "マイワシの簡単みそ煮",
+      "primaryFoodId": "food-026"
+    },
+    {
+      "id": "recipe-052",
+      "title": "マイワシのフライパン焼き",
+      "primaryFoodId": "food-026"
+    },
+    {
+      "id": "recipe-053",
+      "title": "イワシ水煮缶の簡単混ぜご飯",
+      "primaryFoodId": "food-027"
+    },
+    {
+      "id": "recipe-054",
+      "title": "イワシ水煮缶とキャベツの温野菜和え",
+      "primaryFoodId": "food-027"
+    },
+    {
+      "id": "recipe-055",
+      "title": "マアジのフライパン焼き",
+      "primaryFoodId": "food-028"
+    },
+    {
+      "id": "recipe-056",
+      "title": "マアジと野菜の蒸し料理",
+      "primaryFoodId": "food-028"
+    },
+    {
+      "id": "recipe-057",
+      "title": "サンマのフライパン焼き",
+      "primaryFoodId": "food-029"
+    },
+    {
+      "id": "recipe-058",
+      "title": "サンマの簡単みそ煮",
+      "primaryFoodId": "food-029"
+    },
+    {
+      "id": "recipe-059",
+      "title": "キハダマグロのフライパン焼き",
+      "primaryFoodId": "food-030"
+    },
+    {
+      "id": "recipe-060",
+      "title": "キハダマグロと野菜の蒸し料理",
+      "primaryFoodId": "food-030"
+    },
+    {
+      "id": "recipe-061",
+      "title": "カツオのフライパン焼き",
+      "primaryFoodId": "food-031"
+    },
+    {
+      "id": "recipe-062",
+      "title": "カツオのしょうが醤油焼き",
+      "primaryFoodId": "food-031"
+    },
+    {
+      "id": "recipe-063",
+      "title": "マダラと野菜の蒸し料理",
+      "primaryFoodId": "food-032"
+    },
+    {
+      "id": "recipe-064",
+      "title": "マダラの簡単みそ煮",
+      "primaryFoodId": "food-032"
+    },
+    {
+      "id": "recipe-065",
+      "title": "ブリのしょうが醤油焼き",
+      "primaryFoodId": "food-033"
+    },
+    {
+      "id": "recipe-066",
+      "title": "ブリのフライパン焼き",
+      "primaryFoodId": "food-033"
+    },
+    {
+      "id": "recipe-067",
+      "title": "カレイの簡単みそ煮",
+      "primaryFoodId": "food-034"
+    },
+    {
+      "id": "recipe-068",
+      "title": "カレイと野菜の蒸し料理",
+      "primaryFoodId": "food-034"
+    },
+    {
+      "id": "recipe-069",
+      "title": "ホッケのフライパン焼き",
+      "primaryFoodId": "food-035"
+    },
+    {
+      "id": "recipe-070",
+      "title": "ホッケと野菜の蒸し料理",
+      "primaryFoodId": "food-035"
+    },
+    {
+      "id": "recipe-071",
+      "title": "シラス干しの簡単混ぜご飯",
+      "primaryFoodId": "food-036"
+    },
+    {
+      "id": "recipe-072",
+      "title": "シラス干しの卵炒め",
+      "primaryFoodId": "food-036"
+    },
+    {
+      "id": "recipe-073",
+      "title": "ツナ水煮缶とトマトのサラダ",
+      "primaryFoodId": "food-037"
+    },
+    {
+      "id": "recipe-074",
+      "title": "ツナ水煮缶の簡単混ぜご飯",
+      "primaryFoodId": "food-037"
+    },
+    {
+      "id": "recipe-075",
+      "title": "ツナ油漬け缶とトマトのサラダ",
+      "primaryFoodId": "food-038"
+    },
+    {
+      "id": "recipe-076",
+      "title": "ツナ油漬け缶とキャベツの温野菜和え",
+      "primaryFoodId": "food-038"
+    },
+    {
+      "id": "recipe-077",
+      "title": "ブラックタイガーとピーマンの炒め物",
+      "primaryFoodId": "food-039"
+    },
+    {
+      "id": "recipe-078",
+      "title": "ブラックタイガーと野菜の蒸し料理",
+      "primaryFoodId": "food-039"
+    },
+    {
+      "id": "recipe-079",
+      "title": "スルメイカとピーマンの炒め物",
+      "primaryFoodId": "food-040"
+    },
+    {
+      "id": "recipe-080",
+      "title": "スルメイカのしょうが醤油焼き",
+      "primaryFoodId": "food-040"
+    },
+    {
+      "id": "recipe-081",
+      "title": "マダコとピーマンの炒め物",
+      "primaryFoodId": "food-041"
+    },
+    {
+      "id": "recipe-082",
+      "title": "マダコとトマトのサラダ",
+      "primaryFoodId": "food-041"
+    },
+    {
+      "id": "recipe-083",
+      "title": "ホタテとピーマンの炒め物",
+      "primaryFoodId": "food-042"
+    },
+    {
+      "id": "recipe-084",
+      "title": "ホタテと野菜の蒸し料理",
+      "primaryFoodId": "food-042"
+    },
+    {
+      "id": "recipe-085",
+      "title": "アサリと白菜のスープ",
+      "primaryFoodId": "food-043"
+    },
+    {
+      "id": "recipe-086",
+      "title": "アサリの和風スパゲッティ",
+      "primaryFoodId": "food-043"
+    },
+    {
+      "id": "recipe-087",
+      "title": "ちくわとキャベツの温野菜和え",
+      "primaryFoodId": "food-044"
+    },
+    {
+      "id": "recipe-088",
+      "title": "ちくわの卵炒め",
+      "primaryFoodId": "food-044"
+    }
+  ],
+  "retained": [
+    {
+      "id": "recipe-003",
+      "hash": "fb42c969de8bb8207ec8a75721ef5e2799b200e3ced692089d6dd8ee0999432d"
+    },
+    {
+      "id": "recipe-004",
+      "hash": "c6e0ac884e7c9e42ce64d031082913210fd82dd9070f81a04d3865d74b25f1d6"
+    },
+    {
+      "id": "recipe-089",
+      "hash": "6a335d047f5d90720a5e993bd43f21e5b030961dca5c414371cd59e374ca0330"
+    },
+    {
+      "id": "recipe-090",
+      "hash": "9325b7651e8b7e7b5ba667ba1d6ffd028ff9e163e7b881df23986e7d28c614e5"
+    },
+    {
+      "id": "recipe-091",
+      "hash": "3c8b7a10801eb1ec021fa97d864aa0e20ca5557161709280c15602721ab67703"
+    },
+    {
+      "id": "recipe-092",
+      "hash": "fdcf0bc83ab808bb747ad83ab69b94d8e517ba099c36f7c7234ed08b781450f2"
+    },
+    {
+      "id": "recipe-093",
+      "hash": "5fabccf0d59218abbfdaf9ca007c6b39c0ac35b81279b34497c72a41c732edfd"
+    },
+    {
+      "id": "recipe-094",
+      "hash": "09be8f7106738ea503e4bbc06285e7ea024e1d9248436fd1ceb616ab1b0e346f"
+    },
+    {
+      "id": "recipe-095",
+      "hash": "c75f2bd52e6ee03a33b2d1659757f2477a5cd28ec37c7b90ff4f42533133fb13"
+    },
+    {
+      "id": "recipe-096",
+      "hash": "7486c35c0ead9a40b11c1a76c84ebd9a586e4838747bdcf00d16c352b13f6702"
+    },
+    {
+      "id": "recipe-097",
+      "hash": "0a14d9b20a6125543a11aefc0cbc25831605d80f2f80f6f1cd4d8c378c7da057"
+    },
+    {
+      "id": "recipe-098",
+      "hash": "30483db88acb50dea3a2146bdf9df2805215faf599f83ba2c1185ec9ea9dff5f"
+    },
+    {
+      "id": "recipe-099",
+      "hash": "5eb6f96bbfe139a21a256036af4ee7ffe6dc32ac18ddc91a3761b970f9f2cfa9"
+    },
+    {
+      "id": "recipe-100",
+      "hash": "9df6fff03dd3f913cd901db93ad7bafc172551030866e4c2b51211be77390623"
+    },
+    {
+      "id": "recipe-101",
+      "hash": "56d843e65723ca23866f56f84305298373e92d7a9c9611da65f5985ff2d4c3b0"
+    },
+    {
+      "id": "recipe-102",
+      "hash": "1a44d9d08655a7cb0098f58f61a1235a789e3a156cce06f7cdbf671171f12f69"
+    },
+    {
+      "id": "recipe-103",
+      "hash": "8afaf82993541da10c3081ef2d2b011e25cc325d4d2232fc70d8734eb4c27e8f"
+    },
+    {
+      "id": "recipe-104",
+      "hash": "9a78888370365341df9d7225f711cfd1fa4946f8cccff94e8e05a82d539cbf0c"
+    },
+    {
+      "id": "recipe-105",
+      "hash": "17ae8c53472deeb21112bca601ec4fd9955606155c8acd6d1c06edf4d677508c"
+    },
+    {
+      "id": "recipe-106",
+      "hash": "470d08336e4cf381b34d4c64fb1923c8e234910ff48a9e39407e834bd3803214"
+    },
+    {
+      "id": "recipe-107",
+      "hash": "607e34d845c765b6b0f995411c8a16756cd405029d5500452bf6a950322873eb"
+    },
+    {
+      "id": "recipe-108",
+      "hash": "41fef0c561d75bc9803b4844d21882d757fbdcc29d751dddff2d032fbb7969a8"
+    },
+    {
+      "id": "recipe-113",
+      "hash": "b221335c385f0d91da69583b854767db462b394b03a7b0dcd1173710b3016dfc"
+    },
+    {
+      "id": "recipe-114",
+      "hash": "ddf3e3b6362ecad385f7acec0949d09d6566dd1ac313ae75c6df0c14c5a48aff"
+    },
+    {
+      "id": "recipe-115",
+      "hash": "411a4f70cdedf9e5f10d4d11082c1f1166a90e28637fe7f80359b49c215a5c19"
+    },
+    {
+      "id": "recipe-116",
+      "hash": "a80a26b7fb434e20c762f7151f298a7766d2a1ce43d8aeab212a50f2b81f0766"
+    },
+    {
+      "id": "recipe-117",
+      "hash": "60d92191ade7dbd24ce3aa7518eb30f80c7bca2416fc150b8c67160364e03c26"
+    },
+    {
+      "id": "recipe-118",
+      "hash": "cc06bc08fd27bae289e95ae52e7509859f12592e45d148feaab585b0531065c2"
+    },
+    {
+      "id": "recipe-119",
+      "hash": "bf0407101723d73b352a860757499f0a7d4c457043820a1bddfb7c5b5d580849"
+    },
+    {
+      "id": "recipe-120",
+      "hash": "6c41f6b51b47d80cbeccf5290f2fb9fdc80a3ed4577f2a59a76920f9219e7631"
+    },
+    {
+      "id": "recipe-121",
+      "hash": "61cebe1ff3b6dd13edaa49b6126743919e1d8b1e21d55d101df10c4d1c55d981"
+    },
+    {
+      "id": "recipe-122",
+      "hash": "e6e3563a32f30e6e21e62fc9360ab0cd983dcbedec6bbc6950e5a9c988d8339e"
+    },
+    {
+      "id": "recipe-123",
+      "hash": "8b53a979bbbcc84d3647db895f2d776f0934473ae0f7950c742b44da89ca4593"
+    },
+    {
+      "id": "recipe-124",
+      "hash": "4b96608e2baae4d63a4bb77816614af0ae992f901ab4ed701d9f89e54e7e00b6"
+    },
+    {
+      "id": "recipe-125",
+      "hash": "a99d47212ca1cff8ec431990c968a2b241a55c4cf041528ca8f18a90eb28cebb"
+    },
+    {
+      "id": "recipe-126",
+      "hash": "1ab12c32964a168c08746d13d86dac86836aec784b37212114437a9976ccbe68"
+    },
+    {
+      "id": "recipe-127",
+      "hash": "24b49277f995c3fb46b21d81f1798b4d9398b6243b774816eef791f26f37cebd"
+    },
+    {
+      "id": "recipe-128",
+      "hash": "02e7f1dcf320636b07550b4f19adab43d2615f1d7d83266ad503d93c0106d62a"
+    },
+    {
+      "id": "recipe-129",
+      "hash": "6752bb46f902d96fab1ce76bdabbd984af6793970bfc325fb1cccb169249b19e"
+    },
+    {
+      "id": "recipe-130",
+      "hash": "838ae533114a09aaa4f1363b0a9c5e073015cfa2e92f5b7ec82fcffefeada07f"
+    },
+    {
+      "id": "recipe-131",
+      "hash": "7a95070b925438a046126bc4f8a70e732377a4c2b138338cf8f881108828b38d"
+    },
+    {
+      "id": "recipe-132",
+      "hash": "e8e8c749aef033f10132a0fdf6ad5521149cf7e2e09f99cf20c7639759594baa"
+    },
+    {
+      "id": "recipe-193",
+      "hash": "5a1fab3892919eade1de296fa2b8b7290da280003d4d76f11e5561341a83a444"
+    },
+    {
+      "id": "recipe-194",
+      "hash": "19b7a6ca3b6775c0750303210afdde349cca1604b69a2d377a040d2760639633"
+    },
+    {
+      "id": "recipe-195",
+      "hash": "bca1d46f76eb1cc51e18e9a75fcd7836da0465ff69eec763a6bd8aac9c362687"
+    },
+    {
+      "id": "recipe-196",
+      "hash": "d55f75e4aad0a0b464191451c23089c726d75a6b7e124a763874b2fa2e234616"
+    },
+    {
+      "id": "recipe-197",
+      "hash": "1b15d3ba0b74f37bf6b525fc42cf7e003f8c6f9ad00c1263f0ffa14eefaa286d"
+    },
+    {
+      "id": "recipe-198",
+      "hash": "a7e81a740cf28ae83afa83759264bdf822b0c1542359da61e8386e22432b1f8f"
+    },
+    {
+      "id": "recipe-199",
+      "hash": "6535d01c7f4179e04d7af6296d2b417aa45a36ab5ef421c992c880acb3ff5754"
+    },
+    {
+      "id": "recipe-200",
+      "hash": "11ef839d646490c3a389c6339de09537cae8038780e6ceab40a6aeb82998bd7e"
+    },
+    {
+      "id": "recipe-201",
+      "hash": "9e135349a713bc55ef5a8af2846ad5e747a0bf74f9d098aa48d9a325a42bd3bf"
+    },
+    {
+      "id": "recipe-202",
+      "hash": "5ff47514fd1c55d73d6346c758aec923c0d83a16814eff7893816a17a33d1687"
+    },
+    {
+      "id": "recipe-203",
+      "hash": "620f4f6aaeba93aebbbe99daf5bb674eb3c992882a30f5c614295a04c1f1fdf0"
+    },
+    {
+      "id": "recipe-204",
+      "hash": "9369b0d967d6f64e2c8679fb3a5d0c91c34b562990f6c9721d7444a1bf2999fa"
+    },
+    {
+      "id": "recipe-205",
+      "hash": "545ec9d78941c5038fbe2133dfccc3bfe3f51365155a3a1809cb2768f362c984"
+    },
+    {
+      "id": "recipe-206",
+      "hash": "a73dceb1fba575dd1789ffc965f76c4cd811cf33d609d1de226197486c92f1c9"
+    },
+    {
+      "id": "recipe-207",
+      "hash": "2af3680fa1e576f2c1b096a0e1b884541c163778cd0bd5854982b00772cde459"
+    },
+    {
+      "id": "recipe-208",
+      "hash": "e696e91debfdf3c0425a2d4f8f2988e320ad487fb8420aefb3885639ac1852a9"
+    },
+    {
+      "id": "recipe-209",
+      "hash": "f4051d89ddcfa34b490a1b656959f92d508ef464a20fb3412b905f70fb17097b"
+    },
+    {
+      "id": "recipe-210",
+      "hash": "edb5400ff01af504f35e381db6e4abde9d9449ddcd0bc009ee1000eae7053396"
+    },
+    {
+      "id": "recipe-211",
+      "hash": "20083fa5cb74c4891fdaae5b2daedd76c870ef8c522785bdea20884320c57a8b"
+    },
+    {
+      "id": "recipe-212",
+      "hash": "dc5d36e172ee101b6ce27d632091f86063d3c74e049277a45ea98b233525fcb7"
+    },
+    {
+      "id": "recipe-213",
+      "hash": "be7625b154df7ee19cf10efcca8033ad3de20a3a6f28f2295257e65bf6357347"
+    },
+    {
+      "id": "recipe-214",
+      "hash": "b16c301032289184a00e7d0713414dfbc7d1391556f8a37f4e51370e17e36a06"
+    },
+    {
+      "id": "recipe-215",
+      "hash": "49e4817ec02ce6dedd924f2bfb757b13e94616cd9d2d7e8ce124bbe28aa72644"
+    },
+    {
+      "id": "recipe-216",
+      "hash": "12f21ddc1e1ccdd942a30a3d5817362dfb578d08166a8e89f017c051cf7c08bd"
+    },
+    {
+      "id": "recipe-217",
+      "hash": "a3deb8c439eb4086f1e0083d6dae9c3676892dcd5ccfd423cb6ee7db348bb83a"
+    },
+    {
+      "id": "recipe-218",
+      "hash": "3a0c2417defc29480081664e1f24177cb8146cf9fc9283839676a5a3dacbe022"
+    },
+    {
+      "id": "recipe-219",
+      "hash": "6c4dc3f16c1d5aaa1f26a98311d88e155c94c971e10b11deddd56fbc4425177b"
+    },
+    {
+      "id": "recipe-220",
+      "hash": "73b6a25e67e33e8171c20929073dd53c5266c1c4f6a0b3f837a0c34af4461ef0"
+    },
+    {
+      "id": "recipe-221",
+      "hash": "bebe4a377973515f5efa8e61cec81444c1387c61e608eb295676184f49ebc74c"
+    },
+    {
+      "id": "recipe-222",
+      "hash": "3dbba0360d63d8040d5c595a5c5b878778ed73745d1ddd732b1bc9ed3b613b02"
+    },
+    {
+      "id": "recipe-223",
+      "hash": "7b1e1713d897636d334a89db3bd04e3b53c45345d61388aab1267d2dd61e5a90"
+    },
+    {
+      "id": "recipe-224",
+      "hash": "d3a75ac2454e95b7ea90cf11a1d62a94fd368f5156d844f14799e8c31530dbbd"
+    },
+    {
+      "id": "recipe-225",
+      "hash": "51099c330c96633c72fa23810e4f400b474f3101be7baaf73920ef5922c2aea9"
+    },
+    {
+      "id": "recipe-226",
+      "hash": "444b7fd88459064fbbac5584f033018d2a0e9f4be89e5e94202c1aab490ab5bf"
+    },
+    {
+      "id": "recipe-227",
+      "hash": "3ee36814f4210bf2d3f53bd2907baf889756d13f7ca29df746a2b3368263937f"
+    },
+    {
+      "id": "recipe-228",
+      "hash": "23e6ceb160509e3b796ab1196fc46348da913b4c1282282b16f7b6fb0de13221"
+    },
+    {
+      "id": "recipe-229",
+      "hash": "91709f9c6c28dfad54c2b0dc1826f0700de127b01421be7001777515d0813b6f"
+    },
+    {
+      "id": "recipe-230",
+      "hash": "ab915954be67351353f548d31295e07c7e3a304bd70930c943a415240be1871d"
+    },
+    {
+      "id": "recipe-231",
+      "hash": "3c6432bfca5d85349d932f7051fe6ed956ccc3c228cec6468b86ccd668b886be"
+    },
+    {
+      "id": "recipe-232",
+      "hash": "4afbaf075869e0bb21e7c82580717afc45f40d381d3293129bb72277801a1e7f"
+    },
+    {
+      "id": "recipe-233",
+      "hash": "d2bfe85be0b4f9e248c5fc9e3bc4432ccf2b60011ba4baae21ba16c78b2247d7"
+    },
+    {
+      "id": "recipe-234",
+      "hash": "7e62c96fcc15d503030e186f64e4d21362045cd7db9588b8426ed5c9aeca24a5"
+    },
+    {
+      "id": "recipe-235",
+      "hash": "dcc0a7ed5459b5216085e04972368139680d82984e9d9f8920ff94995f4dfd61"
+    },
+    {
+      "id": "recipe-236",
+      "hash": "86d1fdacff1d637eeef0dd9e7a1a1d92f278c8a98eb6411864162ceb02d89efb"
+    },
+    {
+      "id": "recipe-237",
+      "hash": "ed3748fdf9a3bd3442a027bc6323b9d57a3a148f51aea185fcbbe42a9e2ae7a4"
+    },
+    {
+      "id": "recipe-238",
+      "hash": "795964e1627c8ad2bf18fadc514369977851da0fadad06e5b7bedde2e971adf5"
+    },
+    {
+      "id": "recipe-239",
+      "hash": "6c069cb96938503344c1a3c1e08c2eafb003353c901de578f2d8ffcd44625fab"
+    },
+    {
+      "id": "recipe-240",
+      "hash": "dce3de7b72bbfc1dbb2e779e749051728456bb9cba6f49b5cecbde95d725e15d"
+    },
+    {
+      "id": "recipe-241",
+      "hash": "496d11c2257bef1be1a7e29c551d5451846f7d9ff40b4648f6edded8f98f56a2"
+    },
+    {
+      "id": "recipe-242",
+      "hash": "8a279a4435afb6162eb03e46414c6b9ac576e0e22be56c12f5a6fbc0f8cd398b"
+    },
+    {
+      "id": "recipe-243",
+      "hash": "10c2b83e3a946b0873d611830fc51523e152791de2e7c6ff96703631c333ae19"
+    },
+    {
+      "id": "recipe-244",
+      "hash": "b9ffa5cdf259e66678e39b89480a0785edd2e8fe0bc25b18e383e4a2128fb8cc"
+    },
+    {
+      "id": "recipe-245",
+      "hash": "5a72e35668a3219ca96071792c4dcd0f1b2a38a8b15455cd297b53aa0cd7d049"
+    },
+    {
+      "id": "recipe-246",
+      "hash": "12b92015fa2a8b170a7e54ff655ff4c31f860e590ea386add9f27bf2f1065f25"
+    },
+    {
+      "id": "recipe-247",
+      "hash": "1645ede474344ab0221d5296d397673c83d46a512f316540425494c990803d37"
+    },
+    {
+      "id": "recipe-248",
+      "hash": "49c38aedf1fcc4279ba155c844659f78d916812a6cb9a1ff3aacc13e2c2e89a4"
+    },
+    {
+      "id": "recipe-249",
+      "hash": "1090165c1eaf47ea31088a44477ee2c66bcb9abcf960b5695dbdef01e02abe8e"
+    },
+    {
+      "id": "recipe-250",
+      "hash": "eac46a5b1dd2d7006b9a5dca147cc8e196858f0cdf21939e1073ae13f36356d5"
+    },
+    {
+      "id": "recipe-251",
+      "hash": "403f098b39ed0f48cb0d81ef19eb2d2d1f093eb71904bd0e615489e01a8bcc1c"
+    },
+    {
+      "id": "recipe-252",
+      "hash": "dbf7ee35b3094cc9e62ad34265bacadbcf4f549bc34a10ffdffa078261d863c7"
+    },
+    {
+      "id": "recipe-253",
+      "hash": "43249feaa1d758a6b794a27e53e1472b7ea1a0494eb95d9e7a8d70c8a5e8d1aa"
+    },
+    {
+      "id": "recipe-254",
+      "hash": "2b085a45572561881666e6999cdf8abb70f948bf5dcd5fb9d62bf424158e783f"
+    },
+    {
+      "id": "recipe-255",
+      "hash": "2d3f14510f7c1bddcde1cb4bfbafa391f6e919e55ec67286b5897f97f0a8e01d"
+    },
+    {
+      "id": "recipe-256",
+      "hash": "ea46bbb22b95a7f85815cbf4ee7af22398126c30c23e112919757c533eb962d7"
+    },
+    {
+      "id": "recipe-257",
+      "hash": "189a605a39417ccaa94fc2030b32597bcf8db59924314c415b094ed8115ae418"
+    },
+    {
+      "id": "recipe-258",
+      "hash": "be311bd7c09f194198f8709679fae2e2e3249f83c04e71ca9568c3d8b8f80eb2"
+    },
+    {
+      "id": "recipe-259",
+      "hash": "880c3a4817217334071422dabbd6113666e91d495db6763380f574498ea7a408"
+    },
+    {
+      "id": "recipe-260",
+      "hash": "3b1c5d91535ca672007ad9fbdc34253f9005e5f4b581709c324f04f49740071d"
+    },
+    {
+      "id": "recipe-261",
+      "hash": "dbe34bc5583df82dcae60787f36533df0871f4c862e51cc977ad1c5c1fe4911d"
+    },
+    {
+      "id": "recipe-262",
+      "hash": "d185d9b10a9189305c348f9b9dbadf1c0700be9f3c835f442ac5c657d1774266"
+    },
+    {
+      "id": "recipe-263",
+      "hash": "e57b3e3988d735889ec9ddac61f9eeae758e87b0a9ae132bed5b742d10b88fed"
+    },
+    {
+      "id": "recipe-264",
+      "hash": "7b71b83e904b319e0436efca6e1a6f7ba8d3ce235436591b29d5bfe5d4f2b8ff"
+    },
+    {
+      "id": "recipe-265",
+      "hash": "2c9c0407fa683db2f2e6297fb38dce84e7f3d7e102dd73ae62781828df931a32"
+    },
+    {
+      "id": "recipe-266",
+      "hash": "624ad986cf80bec5fdada26dbd3734a23e2c7dd92033911f84206ac9b3f25ab7"
+    },
+    {
+      "id": "recipe-267",
+      "hash": "932f8d6cc442a2696f96a4b976630779d5fd7bf775aa8af07fce52367f9f2295"
+    },
+    {
+      "id": "recipe-268",
+      "hash": "39632b62f2e4840802b1aea0961095e5dcc6f0e1d1c528c2deff2bfd9bc3682f"
+    },
+    {
+      "id": "recipe-269",
+      "hash": "efd4c4cccaca890efd90889f36a3aedc9785e99ba5de7cf4503a551ce40ef617"
+    },
+    {
+      "id": "recipe-270",
+      "hash": "7045326a9b4ee3b5c649a8707d2717fc138877a793ec87928d941c7f15513baf"
+    },
+    {
+      "id": "recipe-271",
+      "hash": "55fd87aba91f1a3e431bbef69a3fbedc7c620dfe876626f807bddd5f66028a6c"
+    },
+    {
+      "id": "recipe-272",
+      "hash": "133744ff80158c3a815eb495c54b22e4802c905387b97ac6bf7dfa178f0126be"
+    },
+    {
+      "id": "recipe-273",
+      "hash": "91f6d3afd17fe26ff76ed49b6fe4dc826cd2f0c1e9ad31dde35f23976ce41518"
+    },
+    {
+      "id": "recipe-274",
+      "hash": "92c460241631bd4d5d870447c8cf57742693772560511eaa9007dbc510cdcbff"
+    },
+    {
+      "id": "recipe-275",
+      "hash": "a3e948ff9237c48534bcb80f3a7c1987e2fcadc16e846115d619aa11ec4e4c53"
+    },
+    {
+      "id": "recipe-276",
+      "hash": "7c8b217fc44076332758d240a38b0601d2ff13e49e829bc397a79073c584dd95"
+    },
+    {
+      "id": "recipe-277",
+      "hash": "4b7b93bc238d4ac6f3950bcb9541908b6555f07634671ae47b6c4e2b36afad39"
+    },
+    {
+      "id": "recipe-278",
+      "hash": "5096c6c5805e33f9314436eb2e0074f9761cb2ccdf583b80491ae95bd3a3730c"
+    },
+    {
+      "id": "recipe-279",
+      "hash": "3a041e211024dd5c9c63a4a4af7fad7028a2c459fa5956cebd626d0783d851f0"
+    },
+    {
+      "id": "recipe-280",
+      "hash": "87b93f01b30cef54b3c4fc483a35a9dec6f9fffafb8795d39cce57c89ec0c2a4"
+    },
+    {
+      "id": "recipe-281",
+      "hash": "25d1d7b9e2d19fc569f383372b325d39844dadacca2692d1da4b2171be64b919"
+    },
+    {
+      "id": "recipe-282",
+      "hash": "1cf4a50dcf9d5b37f7f7ccd658ceac5efd2af8e0bc874f3f0fdc2fc2aac9262d"
+    },
+    {
+      "id": "recipe-283",
+      "hash": "39266ee26482915c180abe7532f6e78ce6f74b8931bc1fc5451682212693f959"
+    },
+    {
+      "id": "recipe-284",
+      "hash": "d3eeb09663f8cc1bd8c0df45533b19ee9e97606f76a589fc96b3f1f74bb8d601"
+    },
+    {
+      "id": "recipe-285",
+      "hash": "0068c617faf929eda4def6ca6f15c6bc27ef1ead20f3da3690cc94ac46707cd7"
+    },
+    {
+      "id": "recipe-286",
+      "hash": "f0a277a7dda43968e9d44ea9eae6dbe3814ddb7d9c0203e3cdfa55918f6b1717"
+    },
+    {
+      "id": "recipe-287",
+      "hash": "19075d399b4102d25285d0f68c82feb05b9e826b98fa4a15db6124da7ea342f8"
+    },
+    {
+      "id": "recipe-288",
+      "hash": "15552f18095e19697e2b6f334665d2181db35ef308fe6da1635537b308b163a6"
+    },
+    {
+      "id": "recipe-289",
+      "hash": "e667b723d16197918932284c4ea687e0e6f6ed02c8cd46984ea2734a91e4385b"
+    },
+    {
+      "id": "recipe-290",
+      "hash": "c387a9efe9c502e6768cebb1c1b4ded880a75074487cad3a61291313e784c007"
+    },
+    {
+      "id": "recipe-291",
+      "hash": "420ea7fb1a0d02aa5e07d12a865f685cc676afdf91a625e815e132ac3ceebe9e"
+    },
+    {
+      "id": "recipe-292",
+      "hash": "20e09423dddbee78f9c1d88f636f8792167cc4f7689efdafb943a8fd991ffd16"
+    },
+    {
+      "id": "recipe-293",
+      "hash": "c21df9a6ecf547725f28dfadaca4b1e464dcdb89dc73000c026599bf3be4c380"
+    },
+    {
+      "id": "recipe-294",
+      "hash": "548686b1429fa103de35bf7db913947ee179bb3c04c875e0c1e333796b5a7018"
+    },
+    {
+      "id": "recipe-295",
+      "hash": "f24061848f97746534603a1d6bc12b9f33b00a9b12d85ef2d4d6e971ee8e4382"
+    },
+    {
+      "id": "recipe-296",
+      "hash": "be488eb683370f1ac91a54cce58f2d2a76feb51eda3f2d58bce045b117200808"
+    },
+    {
+      "id": "recipe-297",
+      "hash": "7b074202f55f0fa1e0d63e3a4133324d1d0ec76144a5a19fe823408a7d157bc5"
+    },
+    {
+      "id": "recipe-298",
+      "hash": "f46461403e34d642c2cc11b75d720468b9fea8e7072e550f1ac81ac279f9749b"
+    },
+    {
+      "id": "recipe-299",
+      "hash": "67d966729841562676a27376ff5f598ca36a3623ce49820af112770fb183f0ee"
+    },
+    {
+      "id": "recipe-300",
+      "hash": "9a2dbba0b29db2fef10040115acbfae79d1856d24d098ac52f2ecade4370f997"
+    },
+    {
+      "id": "salad-chicken-skinless",
+      "hash": "0984d4061e7faf155e8014a2240760e6670ed5a8b500dd89312315e3ddd51844"
+    },
+    {
+      "id": "chicken-mizore-skinless",
+      "hash": "0e624914815d80070ab82c5a2e3de7231ff45f0b33e9d3541549a7e53bef66fb"
+    },
+    {
+      "id": "chicken-ponzu-skinless",
+      "hash": "5762083b2ff22a37733b919a34a38edbfd28625572e9cf49aa4c3331d0a21167"
+    },
+    {
+      "id": "salad-chicken-skin-on",
+      "hash": "40a657c0f9c2555ab0f0c0afc74e907eacf7e772c16b79aa7d47b883da7d56e7"
+    },
+    {
+      "id": "chicken-mizore-skin-on",
+      "hash": "1bb610f272e5905c2a218584869cdbc0b79d8fe035ff7e5c1ef7dc202c063f16"
+    },
+    {
+      "id": "chicken-ponzu-skin-on",
+      "hash": "8ba7945e76591f8a5be29fe4e1b3db5d823c321991d2ce83c751ec22f096b466"
+    },
+    {
+      "id": "tofu-chocolate",
+      "hash": "bc8a087eefd92bca99089547c367108d494ffc59f2b8e6374869adca4d490f39"
+    },
+    {
+      "id": "tofu-teriyaki",
+      "hash": "7be5ee536c7aa150ac1d819ba1d8ee393622ab4e5c082dc387d1e3bad2533b18"
+    },
+    {
+      "id": "tofu-egg-ankake",
+      "hash": "df5dec86a86ad459589827cb9f70e42e45dc3f75135f426a27eca53e52bdb5a9"
+    },
+    {
+      "id": "meat-a1",
+      "hash": "9699c0bd73687dcdbfcdb243ee24b76cc6fb3a8f46ac08a077824278e6a98964"
+    },
+    {
+      "id": "meat-a2",
+      "hash": "63f2d1b2eba80aff021d253d07687d2a62b79cf096ada103ec81fa4918710035"
+    },
+    {
+      "id": "meat-b1",
+      "hash": "7d84515b3a2b7ddefa4d04c93482801d809513a529788289bd65b9a0960abc12"
+    },
+    {
+      "id": "meat-b2",
+      "hash": "8f527065cdb081fb8275666704db673334a77db64233e1bd01984f93677ff6a0"
+    },
+    {
+      "id": "meat-c1",
+      "hash": "508bc068516c099b2d689051d3ffea35ca627b285b19ff8ef2f0bfd26c075760"
+    },
+    {
+      "id": "meat-c2",
+      "hash": "ea5d541af99456993e68d170dda26d9268b6a67e23c9ee6de5f32097ad42e46f"
+    },
+    {
+      "id": "meat-d1",
+      "hash": "ca52d8aab385f18aa8930977db39463ccc4c104b43298238e92ccd42d4fdad66"
+    },
+    {
+      "id": "meat-d2",
+      "hash": "3ba0e6725e56fff7de0cc79d49d3bec0f02367409cf8bd53d1f569b6b86a27d3"
+    },
+    {
+      "id": "meat-e1",
+      "hash": "3a22134b6c87414d1d571f12b5479372ce1fd4e37290c6771be06c93c7ec8fd5"
+    },
+    {
+      "id": "meat-e2",
+      "hash": "46d38818635f5f932991f0c692544ca6bb82b9f3ea291078210224b67f043982"
+    },
+    {
+      "id": "meat-f1",
+      "hash": "222428055c0bc0cb401c5a2a8d361761e07a74abda807869c137e8a3e42c6ac1"
+    },
+    {
+      "id": "meat-f2",
+      "hash": "68dcde1c0ea67074c223c178ee6b678b2b35c97af51af7bb2332645e633e8ea9"
+    },
+    {
+      "id": "meat-g1",
+      "hash": "df241a1f3c4263b168a354a1ec73823014e6f7db600db1be20a97f5cd3686f8d"
+    },
+    {
+      "id": "meat-g2",
+      "hash": "95c80fc295729c6a3aca7c7430ff1a737558f54b54cae94acf18f8b5ee04054c"
+    },
+    {
+      "id": "meat-h1",
+      "hash": "cb9bacd0a8b999c4ccf55fe1504dbb37167115e8478b771c604aaf9065865197"
+    },
+    {
+      "id": "meat-h2",
+      "hash": "c70cd48f3d2b584c21097055dfcb8b9d276b262e919807c25928a50d1172f0f5"
+    },
+    {
+      "id": "meat-i1",
+      "hash": "ee7c623c777836d9e92497cecf4ae2a291b20874cf87480d058e3b97e5ab56cf"
+    },
+    {
+      "id": "meat-i2",
+      "hash": "112b7a628518263ee786417bced0869344910576106d913a1ae3c0986415afc4"
+    },
+    {
+      "id": "meat-j1",
+      "hash": "52c50479eeb4173cf96139c22917ad1326dd5e75dfd519918bccfdefd6eea6e3"
+    },
+    {
+      "id": "meat-j2",
+      "hash": "ae2c748ddf9024d88bc36aca6591152f75bb3b8033e7be565ba1af194bd0a19d"
+    },
+    {
+      "id": "meat-k1",
+      "hash": "9af16f19cbb1151d34023f265633ea8a12cf8a9f52d0817515e32399bedaa5e3"
+    },
+    {
+      "id": "meat-k2",
+      "hash": "4d7ccaec1cc853dafe4bcc7e06d6a95bbd496310a8fa1dbe20874f04beb55e53"
+    },
+    {
+      "id": "meat-l1",
+      "hash": "cc6a1946717bf914bf7643d319ff6a8faece989af136128a11d3c5c86ae06925"
+    },
+    {
+      "id": "meat-l2",
+      "hash": "3f14e7553860d5a88d4a8a01a11201155cd4833a0e3104b3b43bc0662ff7dc17"
+    },
+    {
+      "id": "meat-m1",
+      "hash": "ca86523e939666d734baf214b881e05faf9a4a481d3edda79310895b1242f77c"
+    },
+    {
+      "id": "meat-m2",
+      "hash": "796c25f47e5ad820d3b902ae4200a1125ad26853b2ced67865bd60f1c65c7755"
+    },
+    {
+      "id": "meat-n1",
+      "hash": "ebcd365863d8d96e8b2e9fbebb857ee2072b912be7a9ac572176e40f05a04d1c"
+    },
+    {
+      "id": "meat-n2",
+      "hash": "89fb3e8d4d8f0128cfbd33ce9507808cc77272f68e8763826c16c307976cbb14"
+    },
+    {
+      "id": "meat-o1",
+      "hash": "9cb6dba1e8b9cb4ca986b11242f7901e69f6d25bb9383e1b348509497ba1a514"
+    },
+    {
+      "id": "meat-o2",
+      "hash": "9d2bebe4838270ff35e6752e4844d21d1a804c6cd51df8ae42d27e5d878cc406"
+    },
+    {
+      "id": "meat-p1",
+      "hash": "d9e2b14cd1c83a1d0850826d2dc46c9386a8fee161045a85908def1cf2416f4d"
+    },
+    {
+      "id": "meat-p2",
+      "hash": "58960dc14b9fff66fb2069479953c1756dbf991eea5c7251ae3dec54ed62e219"
+    },
+    {
+      "id": "meat-q1",
+      "hash": "a6cd28e0e15376e737179bcf4b6985c6daf116da3e42f93a366d78b77dbe3a55"
+    },
+    {
+      "id": "meat-q2",
+      "hash": "6102a39d4bb6ccd8dda3fe8cd7c8a440ef02b4c8b3f22b207930e37b463e6c7d"
+    },
+    {
+      "id": "veg-a1",
+      "hash": "03b4f03e8b763c9b9ecc69d7f96789b56be952c84d51ffbdb241cbb4d831c78a"
+    },
+    {
+      "id": "veg-a2",
+      "hash": "e642c11fe0cbf56511c1ae586f09e1809e6644530f4ee1384112523a09655ee4"
+    },
+    {
+      "id": "veg-b1",
+      "hash": "b8edd121a793de5315caa939033f50d5680fedfe79930cd4bb50eb04e18473aa"
+    },
+    {
+      "id": "veg-b2",
+      "hash": "2ebeed050ffb679f94e6a4abf8d05968c00eb539624498064aeb6702a18feac0"
+    },
+    {
+      "id": "veg-c1",
+      "hash": "d9ccbb87ae8618c2c6a235cf659516605c1e4c973018f97aa8b9f90f06aaf3af"
+    },
+    {
+      "id": "veg-c2",
+      "hash": "8f4ba30212c42eccf484df2fc8e38e87880192dbeecff40497fad1d7b36b2ae7"
+    },
+    {
+      "id": "veg-d1",
+      "hash": "f5b1991d835c31025c802ec0686cb18879992dd3cd8e6b6295bcfd256de1fdda"
+    },
+    {
+      "id": "veg-d2",
+      "hash": "6a8f62adf24d5431d4a4a582bfe296ef1487f70dd498dd8f13c1dcfeede18280"
+    },
+    {
+      "id": "veg-e1",
+      "hash": "a05e017879bf9b79a8fb9f737fb6777ca594454b6010dcfb349c2c80f2a6191e"
+    },
+    {
+      "id": "veg-e2",
+      "hash": "8985363576b39a00ae900237b97447db43a4f8a591fc5cea15b975ff411e922e"
+    },
+    {
+      "id": "veg-f1",
+      "hash": "0d4417cd10c7981091dd933737b41966bd42c70080fd382d4d778d800a92df97"
+    },
+    {
+      "id": "veg-f2",
+      "hash": "8605d7c3d22574f301a64ea5ae6fcdcde82bf46f13609499488d6f285c03db54"
+    },
+    {
+      "id": "veg-g1",
+      "hash": "f5c7ce37e980d55ed06af2860b49be440ee01f4a1e00134b692668175456497f"
+    },
+    {
+      "id": "veg-g2",
+      "hash": "ae0b7bc8595da8516f1858b0581fa5b23a2d23de88a32320e4644a473be3e312"
+    },
+    {
+      "id": "veg-h1",
+      "hash": "1044913d436bfcefddbeca93b1b1fa06951e96a603d23feba9287f1374b01e0c"
+    },
+    {
+      "id": "veg-h2",
+      "hash": "f1969e6ed921d148fb65e23ffc0887f3635c938a508516ff77f85ba53bb44e5a"
+    },
+    {
+      "id": "veg-i1",
+      "hash": "fe461369d326d5daa4af244edb5a7ffc37c0f9fb2e25d4d080c5b8dc5b3ef5f6"
+    },
+    {
+      "id": "veg-i2",
+      "hash": "d8d392cff08d3c04f03e3999537da49a27a5800b350dd5de16debee981ec776c"
+    },
+    {
+      "id": "veg-j1",
+      "hash": "2723fb8605192c3850fe880ab72f3d033a86659c0531b5bfd08f00459cd016bb"
+    },
+    {
+      "id": "veg-j2",
+      "hash": "10159a0a651649990303ff754abb637ffeddf20ea1f528d64238ff96dde57aa8"
+    },
+    {
+      "id": "veg-k1",
+      "hash": "b29fc83feb52bdfde4d7eb5a4a4d30107e8fbf2d507be9c6bd01aa4bf877c841"
+    },
+    {
+      "id": "veg-k2",
+      "hash": "c98d2146944f3f3f539b9a52a1e7fa52fd463b5aa43d817f90784cd844102af7"
+    },
+    {
+      "id": "veg-l1",
+      "hash": "e5ba7f6bb423494345d5dd0ab063e053dcd80771791a072c6958d92db9cc1577"
+    },
+    {
+      "id": "veg-l2",
+      "hash": "820357c6f94f9eb82fa00d791a5e03f52621deac8adc89fa354c343b966eac85"
+    },
+    {
+      "id": "veg-m1",
+      "hash": "3a65913ad6bb161b4bd140c052decf5924065aa3bf8db58caf2e6247aa0e9524"
+    },
+    {
+      "id": "veg-m2",
+      "hash": "e7d4357490f8348ab0ffdb5d1d266899f493f0be517320484b0b4ab7893b8130"
+    },
+    {
+      "id": "veg-n1",
+      "hash": "e59f2c8ffbf4ae4d7dbf94766d6cda8f2f776d739dd26297838ef6afd2428268"
+    },
+    {
+      "id": "veg-n2",
+      "hash": "dd1924a117c8a11c16abf7e9ca02e0ca7a99068b6525a5d99c41763fb35e0085"
+    },
+    {
+      "id": "veg-o1",
+      "hash": "77ca1bfd8da243934fa7bba54d05fd8dc576c73d4b2f3f0f1637135e072f555a"
+    },
+    {
+      "id": "veg-o2",
+      "hash": "4d74beba39b5cf95fb06a031e58d766fd18d999d2760f768650e4e89fa79b368"
+    },
+    {
+      "id": "veg-p1",
+      "hash": "9aaf03fa047c9972d7702f35651fa334b898900b4c6f874d94f8ef018a52856e"
+    },
+    {
+      "id": "veg-p2",
+      "hash": "018b959b5e78b856f5b1e6b91f0d7d6f3d49497d800ce0daa4c966c3d9bde84c"
+    },
+    {
+      "id": "veg-q1",
+      "hash": "b411a1f2fc85f128818147159b44abdb9c205388fb376cc5659aca79705a2c35"
+    },
+    {
+      "id": "veg-q2",
+      "hash": "6377737258d0242a651bba365e7445d266bd9a8cc01387edc712f8244f3dd013"
+    },
+    {
+      "id": "veg-r1",
+      "hash": "0c6001e55a43291687ad409df915a8b729d115d67095f9d0bbe236346c7eca8e"
+    },
+    {
+      "id": "veg-r2",
+      "hash": "72414cd256921bd4ed12122b07e78d8119fd684d85dc3bff90cc974b13eeeccc"
+    },
+    {
+      "id": "veg-s1",
+      "hash": "b5aa3b27234cc3512eaf1b7cb04da2a0c839d2404b4acf4ef7d34437505dfe07"
+    },
+    {
+      "id": "veg-s2",
+      "hash": "33dfe2832cc5b8ab6aa26299a840b89c37819bfc878734c4bafd333d455d36e7"
+    },
+    {
+      "id": "veg-t1",
+      "hash": "e19239aa75e2ea4b2be73de19a4b0d1ea7fbf5ab9978e535e4eff51095d664a5"
+    },
+    {
+      "id": "veg-t2",
+      "hash": "430e81271c3eb3183da64c63b6610e3571e5315a4470f006a2734b15af1ee035"
+    },
+    {
+      "id": "veg-u1",
+      "hash": "1b1d636098d99d8c93ac689b62a886b31754a20bc83249eb4d9d57d7648230a5"
+    },
+    {
+      "id": "veg-u2",
+      "hash": "c47c9e97d175332ca2431132141ff017c974f6ebf11293e620ba27a14bf1f228"
+    },
+    {
+      "id": "veg-v1",
+      "hash": "f7ac015b855f9248c39700305e89df9a28950415357a332445ea39a8933f047a"
+    },
+    {
+      "id": "veg-v2",
+      "hash": "db7150d437420576d627fb3ec5143114aa9f9f6ae9014133c45e20a44eddc08d"
+    },
+    {
+      "id": "veg-w1",
+      "hash": "8112c916aaff9b343f050c0fedb62ea4b740598aca265317a2cf84558f2f63bf"
+    },
+    {
+      "id": "veg-w2",
+      "hash": "c784c3dc373ae9ee1076d8c4be194f30a23d53c56b2f2ccecc3e35498eefaec1"
+    },
+    {
+      "id": "veg-x1",
+      "hash": "79ab7227c765c139aae421736adc600003470d23c8cd74e5e1b645cefd189571"
+    },
+    {
+      "id": "veg-x2",
+      "hash": "dc59d98384070a0725773fb6c97def4a265d1428fb020c86f9231a54adafb1b2"
+    },
+    {
+      "id": "veg-y1",
+      "hash": "2d8ea1ab3c51f653e8f7a34d58c743d8ff5f1059fa3a6a5cd267250a152c6501"
+    },
+    {
+      "id": "veg-y2",
+      "hash": "056f8243b0a0791fc0a843e56a39a63deda6c056776fa4e2dbff59cf3e7bd1f8"
+    },
+    {
+      "id": "veg-z1",
+      "hash": "1d3c3735dff8f8d5060416e2ed8dcae873192798eba818b2eb590907a7e595cd"
+    },
+    {
+      "id": "veg-z2",
+      "hash": "65f2625137719e31812947346499800d67b4f8a0505b4c7393f739b6893a3b02"
+    },
+    {
+      "id": "veg-aa1",
+      "hash": "2664482dde883985101b2f02740e9157a2c37ecc36250db05b182c6da367d10a"
+    },
+    {
+      "id": "veg-aa2",
+      "hash": "188737332757c095fc15f3ae6db06a92a8d9906ebb5fb6c0ce1bd9e2a4e08134"
+    },
+    {
+      "id": "veg-ab1",
+      "hash": "9b462d33fa52342e76a8e99bf190410ba22e298387352b990c14556c399bcdf9"
+    },
+    {
+      "id": "veg-ab2",
+      "hash": "cb2fdabb52e632d8aec9505fdba31d78855bb012d721e30668c7769417c2cc16"
+    },
+    {
+      "id": "veg-ac1",
+      "hash": "66b695870a81a915e2ea49b035cd2401bc11fa60305c9f8c1ce1829d89de084e"
+    },
+    {
+      "id": "veg-ac2",
+      "hash": "7561d7a1609a63fb71605842045952e9e483550ef4c925a1df351dd86667c1d0"
+    },
+    {
+      "id": "veg-ad1",
+      "hash": "6821fb95c26bf41820fa43cbb033e0bb066007fe23e93fcfaa1e98c2496ad0ea"
+    },
+    {
+      "id": "veg-ad2",
+      "hash": "bc76c37d1dba5bff7c97688ed0f34cf7b2cf2a93fb7dd8783e16949fc971835c"
+    }
+  ],
+  "added": [
+    {
+      "id": "seafood-a1",
+      "title": "サバの味噌煮",
+      "sourceHash": "82a908c6014f3811bab18772f93aefb6d471532d7c86f0a580398b9e954c3cba",
+      "imageHash": "8c82d50f8a569b37cd779d28039ca9a166a3074bf1b798eb0cbd45738bd19ff4"
+    },
+    {
+      "id": "seafood-a2",
+      "title": "焼きサバの南蛮漬け",
+      "sourceHash": "d6c94abff73ddd8330dcf6a14cf39e97ec3b446a015a5bd892e27fcba8fced2a",
+      "imageHash": "7f0f39bb544d7e9a6e3c3bd0f201d380d831f002d4fd820ee828df6938c80be2"
+    },
+    {
+      "id": "seafood-b1",
+      "title": "サバ缶の具だくさん味噌汁",
+      "sourceHash": "f0d7b498645f94327e889b58ae2f4fb4343da612723a1ec23a8edf7b1587f253",
+      "imageHash": "384c54faeb20dc8d88e3ffbc4c95380aac257f4824514d301ba0c31de5a83bcc"
+    },
+    {
+      "id": "seafood-b2",
+      "title": "サバ缶のトマト煮",
+      "sourceHash": "a92839f325640c344565996279f136bf4baa360629b5dba94da4f142f41f5998",
+      "imageHash": "2357acbf16a8d128840b85465ef21babad4ff3a8d79747188b15c5f7a2799ac9"
+    },
+    {
+      "id": "seafood-c1",
+      "title": "サバ味噌缶と白菜の煮物",
+      "sourceHash": "27d380832dc6957d19b60fbd02409f8689a1bae11a238532164d5650de5ee9cb",
+      "imageHash": "f6d179fde9dd039b4c70a7d6be2f6e3462ae1e5314f716f7c7ebf1b9376828d4"
+    },
+    {
+      "id": "seafood-c2",
+      "title": "サバ味噌缶の卵とじ丼",
+      "sourceHash": "1b50e94e63820da21ca96e42cf9f771cc99d7d18078fa02c63a8ebc0b551c5cf",
+      "imageHash": "bacb0c5af3c23d5878fe175b973bde9e665674df64950d3af797402167bf4eef"
+    },
+    {
+      "id": "seafood-d1",
+      "title": "鮭ときのこのホイル焼き",
+      "sourceHash": "b7a278fd4e00a59a796a22f4f65320d76f0d425f3dffbce2cefa5f94fe3e1024",
+      "imageHash": "e0d22984326f594f79aac4d93b5b15e72289d3f7586d009decde368ed510619c"
+    },
+    {
+      "id": "seafood-d2",
+      "title": "鮭の揚げない南蛮漬け",
+      "sourceHash": "965c186b8435aeaae07de8eabbfc2fa18bf3927fa81a3a16978cf57cd660e829",
+      "imageHash": "91b3e6e17365f85209dbee37a4ecd05d576fec0273179f865ee51cc2bf4cfb36"
+    },
+    {
+      "id": "seafood-e1",
+      "title": "銀鮭のバター醤油ムニエル",
+      "sourceHash": "b450c0f2aea2af6356834d7b529e7bbe12848f514f6050d8d3c75fa568d99077",
+      "imageHash": "260f0a8c268708dc19ce3df1ef9ac3983ccf8b789fe0927082204353fa754dd1"
+    },
+    {
+      "id": "seafood-e2",
+      "title": "銀鮭のちゃんちゃん焼き",
+      "sourceHash": "32c784460f0fb25ddcf98c1ce96fdfb2b99235bb61660bf35e75821aca72d5f9",
+      "imageHash": "43759cac6e1fb92e45d80b4bc0f8ad12ded7a68e851ddff74a8f2a6943fead7d"
+    },
+    {
+      "id": "seafood-f1",
+      "title": "イワシの梅しょうが煮",
+      "sourceHash": "68678e474dc1f6d9ecf5de7de567ac377d313232db3eedb702524a241a3b79c5",
+      "imageHash": "e82f1eb6e44d7da34b4523c4667766a55c29b3344a6dc47b115008f7a868c78f"
+    },
+    {
+      "id": "seafood-f2",
+      "title": "イワシの南蛮漬け",
+      "sourceHash": "65c0e6493cec9f1a4ba701a3460160f643d20025f93e37292a432e96af57ef44",
+      "imageHash": "79d6c336a91c4209dd7f25461bbff2f99bb7349d2ee70b611fce5f33dea7573b"
+    },
+    {
+      "id": "seafood-g1",
+      "title": "イワシ缶の卵とじ",
+      "sourceHash": "63696a3462c69596c27fd9a67769be3a144cb76a853c8887a52d86fd7357bae2",
+      "imageHash": "dad9bf7682d3e78a341e19b34825b2af970fb48f2ccb20c15300c7c888361b9d"
+    },
+    {
+      "id": "seafood-g2",
+      "title": "イワシ缶の炊き込みご飯",
+      "sourceHash": "d777344f8eb91a41a88c41e68156a5928c0c071481689e885a4529d0ea6fb0ea",
+      "imageHash": "7ed7036155ebc18c3a96623d2b74e24c865cabbb85db4e1dfe99140435a268f8"
+    },
+    {
+      "id": "seafood-h1",
+      "title": "アジのなめろう",
+      "sourceHash": "7172da4e611e51488fb5c3ea6c2ba947505350ac00b78406568db6dae2b22478",
+      "imageHash": "405928e72700e45c236d192f0cd2aae447c0eea3cb91eeb1211cd3303f35f1ef"
+    },
+    {
+      "id": "seafood-h2",
+      "title": "揚げ焼きアジフライ",
+      "sourceHash": "672b791211f0c439e6c538c7590c09c91c7851ed30acee32dfc8e43226b4a3f1",
+      "imageHash": "1ae3f4254555bf4287811ad020a00da3aaa77752d18e65439eed9ff183939d0e"
+    },
+    {
+      "id": "seafood-i1",
+      "title": "サンマの塩焼きおろし添え",
+      "sourceHash": "f83aecf1701e104923590342937be5161a8ef2c8af6b37ff6bb7b6cdd7125de6",
+      "imageHash": "d5142dc48fae91f011d4c8d51d45f4728542f0737802c77b1568f1056ab21e69"
+    },
+    {
+      "id": "seafood-i2",
+      "title": "サンマの甘辛蒲焼き",
+      "sourceHash": "b54d4c9720e235b6d520085da7ca859d4de70faddfbae7871518f8f45d83c01c",
+      "imageHash": "618a62210f4e5dd35e5ca76ba5641dde81afe11d80300b69616518241413af01"
+    },
+    {
+      "id": "seafood-j1",
+      "title": "マグロの漬け丼",
+      "sourceHash": "024b708139fa529fdfd4c508f1980c2ea219dcc50b29f301a30325f8a86886e9",
+      "imageHash": "d37e35ce10786e582a7c8c95f62d6d623d2a013502ec9e14956a944fcb2baceb"
+    },
+    {
+      "id": "seafood-j2",
+      "title": "マグロのガーリックステーキ",
+      "sourceHash": "0446b53c97f8cc2febe7aefb62579e8b178249886dc716754395eae0f9a89425",
+      "imageHash": "6eb7bba69ebd9cf70d5cd1cce00765bf28a50bea195e2cf1f710275591236d38"
+    },
+    {
+      "id": "seafood-k1",
+      "title": "カツオのたたき韓国風",
+      "sourceHash": "99706b78c4a847be7e2cedfa63b508ac01ba6dee5cfebdd4e66f0aa9609e4a48",
+      "imageHash": "4e0949a2fbf28d73c69d0c8edd04d7fa86ec45ba4fc7209cbfde67e497c19f2e"
+    },
+    {
+      "id": "seafood-k2",
+      "title": "カツオの竜田揚げ",
+      "sourceHash": "629b19147606f1f40799546883a6697de97405bb62be9e8f75927ae65f13fee7",
+      "imageHash": "0e15d128d18be9ab7669d71f6ca3b263c56fa617c00b41bc6c27ea374c6fa0a8"
+    },
+    {
+      "id": "seafood-l1",
+      "title": "タラと白菜の酒蒸し",
+      "sourceHash": "8380621926e3e98142c735d47de328ef1540e94ab1a862425e5b088cde24e1f0",
+      "imageHash": "5eaf80901d71bd57c961027e2d5aa7252c6be7f92a9565deab4c1f3617a0b735"
+    },
+    {
+      "id": "seafood-l2",
+      "title": "タラの簡単アクアパッツァ",
+      "sourceHash": "a94320ddeb78483d57bfc53f76b3855fa67c56f7ac6d3bef46d162305f1bf460",
+      "imageHash": "b792abbd944c95002ca5915bd7469a169f4b28fd1b6e2d1de6ff23a52f7bb19e"
+    },
+    {
+      "id": "seafood-m1",
+      "title": "ブリの照り焼き",
+      "sourceHash": "43dc73884954f7cb484c2a6a70d420bb244e39917796da8332475ba26c3f785d",
+      "imageHash": "c0ea60dc2e50ab46f148b588ad475ab6f5b197fe3b8f9f1154008a865baa52b1"
+    },
+    {
+      "id": "seafood-m2",
+      "title": "ブリ大根",
+      "sourceHash": "49b469600353591ce3e0610e7367a2110c2d875ec02bccbfef5f930f6411aa42",
+      "imageHash": "8fe621a7c914e82fd82387d1687931330be8588a2db76adc2cad58610e7a5d30"
+    },
+    {
+      "id": "seafood-n1",
+      "title": "カレイのしょうが煮",
+      "sourceHash": "b9969c4f84a871886a65e95eb365bd9c62c3bc2a6f9ba6fc31e0f5f38c0d7bc3",
+      "imageHash": "c9fad7f65877dfba5a56bdc9bcf66143037c9b3b14462a12c2e246d05f78be4f"
+    },
+    {
+      "id": "seafood-n2",
+      "title": "カレイのバタームニエル",
+      "sourceHash": "4ba59c404ff646c00e101466bbac2c4f0657e0ce5ee0408a252595a497f18cda",
+      "imageHash": "6c33d47a5e8294d6296ed472e414581bee759ed7273e5f4699bc6ada96b6122c"
+    },
+    {
+      "id": "seafood-o1",
+      "title": "生ホッケのフライ",
+      "sourceHash": "d8aa7794db02ab52510e923f9ed75bb9b9d1e3092e40d8b76e3900069e9628ff",
+      "imageHash": "4773dc229286d4c6f7999010460197d0657b0d8e9f7229898b9be49fe853659e"
+    },
+    {
+      "id": "seafood-o2",
+      "title": "生ホッケのしょうゆ煮",
+      "sourceHash": "db097373b410ea23526198ecdbb20cbb0f37c1f1d1f4e5de8241cd207aa6ebd7",
+      "imageHash": "96a517603ac6510ff4689ab5657294bac2de1c2611bebeff615ecc0d9d780904"
+    },
+    {
+      "id": "seafood-p1",
+      "title": "しらすと温泉卵の丼",
+      "sourceHash": "4235456346a28fcb887ac2d1fc96b9c0e3330765199dee5c782b103a96064e19",
+      "imageHash": "28f9d55e69590494d01c79b2c282904dfd1188414d728a0c718dee347508ac37"
+    },
+    {
+      "id": "seafood-p2",
+      "title": "しらす入りだし巻き卵",
+      "sourceHash": "7329ed11e676ffaf7550a56e29001c9397655c5a9c23e40622f49e96bb97748e",
+      "imageHash": "2c6b7b88424c75b9784af3d0c5ec923cf408247bd80c6523dc5246c97e3ba803"
+    },
+    {
+      "id": "seafood-q1",
+      "title": "ツナと卵のサラダ",
+      "sourceHash": "e75b64ae0ebd9c72a07d29a0489dff01dcc5a8c1752bef6f78e8d060b81fed94",
+      "imageHash": "93f2125841edb8316a5ee34bf44f471a5f6cfee28155fcb538513e6ba221937d"
+    },
+    {
+      "id": "seafood-q2",
+      "title": "ツナと豆腐の和風つくね",
+      "sourceHash": "8cfd906dce1ea96152dac5983b8b79b58ffaf4169ab1e8fd4bf6605db07bf59c",
+      "imageHash": "b18e581528288d1aa32e9bac03faf80c4ca82b5eb64f2ced47b80d497ffa01f3"
+    },
+    {
+      "id": "seafood-r1",
+      "title": "ツナときのこの和風パスタ",
+      "sourceHash": "10b54aa60a572caa1113bd05e68dd0a15dd28dcd088a2f63f6e1a4fc7891e9d6",
+      "imageHash": "2bba16d788221e7418086a8d31ae5a9e0b62fb13ba7de57db094f1d2b2e64c7b"
+    },
+    {
+      "id": "seafood-r2",
+      "title": "ツナと塩昆布の炊き込みご飯",
+      "sourceHash": "b4d46bba191b114bf1315276172a8c8acc54343ddbf217b931c4a2e516b17d56",
+      "imageHash": "e129dcebe0b5bdcc1972f86beaa5096041a1bfc801f1d36a4bca713343741411"
+    },
+    {
+      "id": "seafood-s1",
+      "title": "簡単エビチリ",
+      "sourceHash": "ba41387c8b492c64f7260d8b819dd67a718736377662e5d8b39d6ab3124dc5a5",
+      "imageHash": "2178e234c839c44fa52baf1383ccfe9cf5ea151405521e4d47134128f97dba02"
+    },
+    {
+      "id": "seafood-s2",
+      "title": "エビとブロッコリーの塩炒め",
+      "sourceHash": "86f39f2aba574c7dc37b923483b10361c8816f41b86c89783a93d9d615f662c7",
+      "imageHash": "28908e57f3c1e73fe81e9e83af4ceefd2e3b3ff40ca50f98d4dc2c54b3405570"
+    },
+    {
+      "id": "seafood-t1",
+      "title": "イカと大根の煮物",
+      "sourceHash": "af916f6a27d7468408f93e5c95b014ed6dd21a71e0ae91a59a43b74e9adecaba",
+      "imageHash": "f3e57ac7e1793a70f41a89ac98e4281e9e0eb3d63ed678d0361fab9ea9af5618"
+    },
+    {
+      "id": "seafood-t2",
+      "title": "イカのガーリックバター焼き",
+      "sourceHash": "33ab57097b1631415a0e5d7328096e4a70cb238eb547b81f6e7e111fdce29016",
+      "imageHash": "b7da73e2e47fd758721a08d5f9bf207066dd2bd7b20747ed855ae53fc97bebb2"
+    },
+    {
+      "id": "seafood-u1",
+      "title": "タコときゅうりの酢の物",
+      "sourceHash": "72978b112bac200d0fcc5e19481df120005d7a9d52973470b4e861ad9ea20bc3",
+      "imageHash": "49687674b57ebb7560469c1fe44c52de2f2b96d0f950fdbfe1197d44af7cd9c2"
+    },
+    {
+      "id": "seafood-u2",
+      "title": "タコのカレー風味唐揚げ",
+      "sourceHash": "43a034ed0f65cbfec7fe140dcfa260aeeefffca3eb8e9af61e455152a8a0e9bd",
+      "imageHash": "5ca76d9d655a4590667d4c7ad9f37bb8f9cd5ea2653d9e17ddb63ff2c0fcc885"
+    },
+    {
+      "id": "seafood-v1",
+      "title": "ホタテのバター醤油焼き",
+      "sourceHash": "79759bdf70ad5029dc8f54a17b4d7529bb9d38a5aaf7df8ffee51ea7d18af25c",
+      "imageHash": "748e329ccd7404063e247c264f069ea2bdc0923a59f95ab71f7d0a51c20c6ee8"
+    },
+    {
+      "id": "seafood-v2",
+      "title": "ホタテと白菜の中華うま煮",
+      "sourceHash": "b4d01f21d3d24abb9ff9c8848f7d77dbac4b3b064021ab9589e123516494abff",
+      "imageHash": "e5f21390604c819f791f7131193e35c4809aead2a8555636a314d58c6828511d"
+    },
+    {
+      "id": "seafood-w1",
+      "title": "アサリの酒蒸し",
+      "sourceHash": "56991b816d887e0cc3c0229770717cde228b344cf7ffc74528477c84cda75b5e",
+      "imageHash": "78d0c92ed680d4b496e84cf5c0649c8fb1a41b52d9bcac614d8bd8e9cfaf978c"
+    },
+    {
+      "id": "seafood-w2",
+      "title": "和風ボンゴレパスタ",
+      "sourceHash": "5d0d860b314b99aa5853bdae68e904cc49d42b20dd15846b578b2dcd79c90710",
+      "imageHash": "36e45511da9ce698d5c179cfb7c7d42d3588c50c1b280a0394543e20b4885b1f"
+    },
+    {
+      "id": "seafood-x1",
+      "title": "ちくわの揚げない磯辺焼き",
+      "sourceHash": "79c93cab80a786b7b64d7d17a05dd84a1cd00a4611096437c1f188717a9528d2",
+      "imageHash": "b40823dbfbd4b17a4522337fd7468c55aa0b983eb0915df0ec0eb3f7c264033b"
+    },
+    {
+      "id": "seafood-x2",
+      "title": "ちくわと卵の甘辛炒め",
+      "sourceHash": "169f1ffb28b9697addbfbad82bfd8201252af41e0a81d9fb41921397b90f74e3",
+      "imageHash": "7e5535f1553b104f816f5bd8a1e571a1098e714d25f7d0e0c1491121a0a0fccf"
+    }
+  ],
+  "ambiguous": [],
+  "merged": [],
+  "corrections": [
+    {
+      "id": "seafood-g2",
+      "change": "米75gに対する1合目盛りを0.5合へ修正。水と調味液を合わせ約100g。イワシは汁を切った身重量に統一。"
+    },
+    {
+      "id": "seafood-i2",
+      "change": "丼に使う白米150gを炊飯後重量として明示。"
+    },
+    {
+      "id": "seafood-j1",
+      "change": "漬けだれを煮立てて冷ます工程と刺身用・冷蔵の指定を追加。"
+    },
+    {
+      "id": "seafood-j1",
+      "change": "丼に使う白米150gを炊飯後重量として明示。"
+    },
+    {
+      "id": "seafood-j2",
+      "change": "添付画像・元手順のレア仕上げに合わせ、刺身用マグロの使用を明記。"
+    },
+    {
+      "id": "seafood-p1",
+      "change": "丼に使う白米150gを炊飯後重量として明示。"
+    },
+    {
+      "id": "seafood-p2",
+      "change": "材料欄のサラダ油を使う工程を明記。しらすは添付画像・元手順どおり上に添える。"
+    },
+    {
+      "id": "seafood-r2",
+      "change": "米75gに対する1合目盛りを0.5合へ修正。水と調味液を合わせ約100g。材料欄に炊飯用の水91gを追加。"
+    },
+    {
+      "id": "seafood-s1",
+      "change": "材料欄に水溶き片栗粉用の水15gを追加し、洗浄用片栗粉との混同を解消。"
+    }
+  ],
+  "mappings": [
+    {
+      "recipe": "seafood-c2",
+      "name": "白米（炊飯後）",
+      "sourceFoodId": "food-104",
+      "mappedFoodId": null
+    },
+    {
+      "recipe": "seafood-f2",
+      "name": "赤パプリカ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-081"
+    },
+    {
+      "recipe": "seafood-g1",
+      "name": "卵",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-045"
+    },
+    {
+      "recipe": "seafood-g2",
+      "name": "白米",
+      "sourceFoodId": "food-015",
+      "mappedFoodId": "food-104"
+    },
+    {
+      "recipe": "seafood-h1",
+      "name": "白いりごま",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-143"
+    },
+    {
+      "recipe": "seafood-h2",
+      "name": "卵",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-045"
+    },
+    {
+      "recipe": "seafood-h2",
+      "name": "キャベツ",
+      "sourceFoodId": "food-061",
+      "mappedFoodId": "food-067"
+    },
+    {
+      "recipe": "seafood-h2",
+      "name": "レモン",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-133"
+    },
+    {
+      "recipe": "seafood-i2",
+      "name": "白米",
+      "sourceFoodId": "food-015",
+      "mappedFoodId": null
+    },
+    {
+      "recipe": "seafood-j1",
+      "name": "白米",
+      "sourceFoodId": "food-015",
+      "mappedFoodId": null
+    },
+    {
+      "recipe": "seafood-j1",
+      "name": "きゅうり",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-079"
+    },
+    {
+      "recipe": "seafood-j1",
+      "name": "刻みのり",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-136"
+    },
+    {
+      "recipe": "seafood-j1",
+      "name": "白いりごま",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-143"
+    },
+    {
+      "recipe": "seafood-j2",
+      "name": "ほうれん草",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-075"
+    },
+    {
+      "recipe": "seafood-j2",
+      "name": "エリンギ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-101"
+    },
+    {
+      "recipe": "seafood-j2",
+      "name": "赤パプリカ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-081"
+    },
+    {
+      "recipe": "seafood-p1",
+      "name": "白米",
+      "sourceFoodId": "food-015",
+      "mappedFoodId": null
+    },
+    {
+      "recipe": "seafood-p1",
+      "name": "温泉卵",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-045"
+    },
+    {
+      "recipe": "seafood-p2",
+      "name": "卵",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-045"
+    },
+    {
+      "recipe": "seafood-q1",
+      "name": "卵",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-045"
+    },
+    {
+      "recipe": "seafood-q1",
+      "name": "きゅうり",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-079"
+    },
+    {
+      "recipe": "seafood-q1",
+      "name": "プレーンヨーグルト",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-050"
+    },
+    {
+      "recipe": "seafood-q2",
+      "name": "木綿豆腐",
+      "sourceFoodId": "food-111",
+      "mappedFoodId": "food-055"
+    },
+    {
+      "recipe": "seafood-r1",
+      "name": "スパゲッティ",
+      "sourceFoodId": "food-118",
+      "mappedFoodId": "food-113"
+    },
+    {
+      "recipe": "seafood-r1",
+      "name": "しめじ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-098"
+    },
+    {
+      "recipe": "seafood-r1",
+      "name": "エリンギ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-101"
+    },
+    {
+      "recipe": "seafood-r1",
+      "name": "刻みのり",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-136"
+    },
+    {
+      "recipe": "seafood-r2",
+      "name": "白米",
+      "sourceFoodId": "food-015",
+      "mappedFoodId": "food-104"
+    },
+    {
+      "recipe": "seafood-r2",
+      "name": "しょうゆ",
+      "sourceFoodId": null,
+      "mappedFoodId": "food-149"
+    },
+    {
+      "recipe": "seafood-s2",
+      "name": "ブロッコリー",
+      "sourceFoodId": "food-065",
+      "mappedFoodId": "food-069"
+    }
+  ]
+}

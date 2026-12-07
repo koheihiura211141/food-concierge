@@ -25,7 +25,7 @@ try {
   const send=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial;const timer=setTimeout(()=>{pending.delete(id);reject(Error('CDP timeout: '+method))},10000);pending.set(id,{resolve:r=>{clearTimeout(timer);resolve(r)},reject:e=>{clearTimeout(timer);reject(e)}});socket.send(JSON.stringify({id,method,params}))});
   const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
   const wait=async expression=>{for(let i=0;i<150;i++){if(await evaluate(expression))return;await delay(50)}throw Error('Timeout: '+expression)};
-  const navigate=async file=>{await send('Page.navigate',{url:'http://127.0.0.1:4175/food-concierge/'+file});await wait("location.href === " + JSON.stringify(new URL(file,'http://127.0.0.1:4175/food-concierge/').href) + " && document.readyState==='complete' && !document.querySelector('.loading') && !!document.querySelector('#main h1')");};
+  const navigate=async file=>{const url=new URL(file,'http://127.0.0.1:4175/food-concierge/');await send('Page.navigate',{url:url.href});if(url.pathname.endsWith('/recommend.html'))url.pathname=url.pathname.replace('/recommend.html','/foods.html');await wait("location.href === " + JSON.stringify(url.href) + " && document.readyState==='complete' && !document.querySelector('.loading') && !!document.querySelector('#main h1')");};
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   const checks=[];
   for(const [label,width,height] of [['pc',1440,1000],['tablet',768,1024],['sp',390,844]]){

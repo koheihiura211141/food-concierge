@@ -37,7 +37,7 @@ export async function runRecipeTests() {
     assert.ok(skinOn.nutrition.kcal > skinless.nutrition.kcal);
   }
   assert.equal(images.size,298);
-  assert.equal((await readdir(new URL('../recipe_pack/images/',import.meta.url))).filter(f=>f.endsWith('.svg')).length,198);
+  assert.equal((await readdir(new URL('../recipe_pack/images/',import.meta.url))).filter(f=>f.endsWith('.svg')).length,150);
   assert.deepEqual(unmatched,[]); assert.equal(mapped.size,150);
   assert.equal(matchFood('鶏むね肉（皮なし）',foods)?.id,'001');
   assert.equal(matchFood('鶏むね肉',foods),null);

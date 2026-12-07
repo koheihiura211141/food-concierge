@@ -3,6 +3,7 @@ import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
 import {calculateMeatRecipe} from '../meat-recipe-calculation.js';
 import {calculateVegetableRecipe} from '../vegetable-recipe-calculation.js';
+import {calculateSeafoodRecipe} from '../seafood-recipe-calculation.js';
 
 const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
 function el(tag, text, cls) {
@@ -77,6 +78,7 @@ export async function mountRecipe(main, foods) {
     const originPack = origin && pack.foods.find(p => matchFood(p.name, foods)?.id === origin.id);
     recipe = calculateMeatRecipe(recipe, foods, params.get('variant') || origin?.name || recipe.primaryFood);
     recipe = calculateVegetableRecipe(recipe, foods);
+    recipe = calculateSeafoodRecipe(recipe, foods);
     const primary = matchFood(recipe.primaryFood, foods);
     const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }

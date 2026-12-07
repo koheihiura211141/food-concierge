@@ -12,8 +12,9 @@ export async function runMeatTests(){
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
  assert.equal(pack.recipes.length,fixture.after);
  const vegetableMigration=await read('tools/vegetable-migration-fixture.json');
+ const seafoodMigration=await read('tools/seafood-migration-fixture.json');
  for(const old of fixture.retained){
-  if(vegetableMigration.removed.some(r=>r.id===old.id)){assert.ok(!pack.recipes.some(r=>r.id===old.id));continue;}
+  if([...vegetableMigration.removed,...seafoodMigration.removed].some(r=>r.id===old.id)){assert.ok(!pack.recipes.some(r=>r.id===old.id));continue;}
   assert.equal(hash(JSON.stringify(pack.recipes.find(r=>r.id===old.id))),old.hash,old.id+'を変更しない');
  }
  for(const old of fixture.removed){
