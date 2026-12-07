@@ -52,14 +52,14 @@ try {
       assert.ok(await evaluate("document.querySelector('a[href^=\"https://\"]') !== null"));
       if (id==='chicken-mizore-skin-on') { const addedShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true}); await writeFile(path.join(qa,'recipes-added-'+label+'.png'),Buffer.from(addedShot.data,'base64')); }
     }
-    await navigate('food-detail.html?id=031');await wait("document.querySelectorAll('#food-recipes .recipe-card').length===5");
+    await navigate('food-detail.html?id=031');await wait("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length===3");
     await navigate('food-detail.html?id=008');await wait("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length===1");
     assert.equal(await evaluate("document.querySelector('#food-recipes > .recipe-grid:first-of-type h3').textContent"),'豆腐の照り焼きステーキ');
     await navigate('food-detail.html?id=009');await wait("document.querySelectorAll('#food-recipes > .recipe-grid:first-of-type .recipe-card').length===2");
     assert.equal(await evaluate("document.querySelector('#food-recipes > .recipe-grid:first-of-type').textContent.includes('豆腐の生チョコレート風デザート')"),true);
     checks.push(label+': 木綿1件・絹ごし2件の材料別表示');
     checks.push(label+': 追加9件の詳細・WebP・概算値・参考元、皮あり5件、横はみ出しなし');
-    await navigate('recipe.html?id=recipe-300');await wait("document.querySelector('.recipe-steps')");checks.push(label+': 末尾レシピへの直接アクセス');
+    await navigate('recipe.html?id=nuts-g2');await wait("document.querySelector('.recipe-steps')");checks.push(label+': 末尾食材かつお節の新レシピへの直接アクセス');
     await navigate('foods.html?q=鶏'); assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));
     await navigate('ranking.html');assert.ok(await evaluate("document.querySelectorAll('tbody tr').length>0"));
     await navigate('recommend.html?goal=protein&q=');assert.ok(await evaluate("document.querySelectorAll('.food-card').length>0"));

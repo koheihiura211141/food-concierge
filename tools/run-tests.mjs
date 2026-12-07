@@ -1,6 +1,12 @@
+import {runEggDairyTests} from './test-eggdairy-recipes.mjs';
+import {runStapleTests} from './test-staple-recipes.mjs';
+import {runNutsTests} from './test-nuts-recipes.mjs';
+import {runFruitSeasoningTests} from './test-fruit-seasoning-recipes.mjs';
+import {runSampleCleanupTests} from './test-sample-cleanup.mjs';
 import {runMeatTests} from './test-meat-recipes.mjs';
 import {runVegetableTests} from './test-vegetable-recipes.mjs';
 import {runSeafoodTests} from './test-seafood-recipes.mjs';
+import {runSoyMushroomTests} from './test-soy-mushroom-recipes.mjs';
 import {runTests} from './test.mjs';import {runFoodDataTests} from './test-food-data.mjs';import {runPriceTests} from './test-prices.mjs';
 import {runRecipeTests} from './test-recipes.mjs';
-const regression=await runTests();const data=await runFoodDataTests();const prices=await runPriceTests();const recipes=await runRecipeTests();const meat=await runMeatTests();const vegetables=await runVegetableTests();const seafood=await runSeafoodTests();console.log(JSON.stringify({passed:regression.passed+data.passed+prices.passed,regression,data,prices,recipes,meat,vegetables,seafood},null,2));
+const regression=await runTests();const data=await runFoodDataTests();const prices=await runPriceTests();const recipes=await runRecipeTests();const meat=await runMeatTests();const vegetables=await runVegetableTests();const seafood=await runSeafoodTests();const soyMushroom=await runSoyMushroomTests();const eggDairy=await runEggDairyTests();const staples=await runStapleTests();const nuts=await runNutsTests();const fruitSeasoning=await runFruitSeasoningTests();const sampleCleanup=await runSampleCleanupTests();console.log(JSON.stringify({passed:regression.passed+data.passed+prices.passed,regression,data,prices,recipes,meat,vegetables,seafood,soyMushroom,eggDairy,staples,nuts,fruitSeasoning,sampleCleanup},null,2));

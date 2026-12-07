@@ -1,3 +1,4 @@
+import {currentRecipeCount,latestRemoved} from './current-recipe-migrations.mjs';
 import assert from 'node:assert/strict';
 import {readFile,stat,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -6,14 +7,16 @@ import {calculateVegetableRecipe} from '../assets/js/vegetable-recipe-calculatio
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
 const hash=v=>createHash('sha256').update(v).digest('hex');
 export async function runVegetableTests(){
+ const eggDairyMigration=await read('tools/eggdairy-migration-fixture.json');
  const pack=await read('recipe_pack/recipes.json'),fixture=await read('tools/vegetable-migration-fixture.json');
  const masterText=await readFile(new URL('../assets/data/foods.json',import.meta.url));
  assert.equal(hash(masterText),fixture.foodMasterHash);
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
- assert.equal(master.length,150);assert.equal(pack.recipes.length,fixture.after);
+ assert.equal(master.length,150);assert.equal(pack.recipes.length,currentRecipeCount);
  const seafoodMigration=await read('tools/seafood-migration-fixture.json');
+ const soyMushroomMigration=await read('tools/soy-mushroom-migration-fixture.json');
  for(const r of fixture.retained){
-  if(seafoodMigration.removed.some(k=>k.id===r.id)){assert.ok(!pack.recipes.some(k=>k.id===r.id));continue;}
+  if([...seafoodMigration.removed,...soyMushroomMigration.removed,...eggDairyMigration.removed,...latestRemoved].some(k=>k.id===r.id)){assert.ok(!pack.recipes.some(k=>k.id===r.id));continue;}
   assert.equal(hash(JSON.stringify(pack.recipes.find(k=>k.id===r.id))),r.hash,r.id+'保持');
  }
  assert.equal(fixture.retained.length,241);
@@ -50,8 +53,8 @@ export async function runVegetableTests(){
   assert.equal(new Set(f[key]).size,f[key].length);
   for(const id of f[key])assert.ok(pack.recipes.some(r=>r.id===id));
  }
- assert.equal(new Set(pack.recipes.map(r=>r.id)).size,301);
- assert.equal(new Set(pack.recipes.map(r=>r.title)).size,301);
+ assert.equal(new Set(pack.recipes.map(r=>r.id)).size,currentRecipeCount);
+ assert.equal(new Set(pack.recipes.map(r=>r.title)).size,currentRecipeCount);
  const result={removed:60,added:60,retained:241,masterUnchanged:true,imageHashesMatched:60,duplicateIds:0,brokenReferences:0,ambiguous:fixture.ambiguous};
  await writeFile(new URL('../.qa/vegetable-data-results.json',import.meta.url),JSON.stringify(result,null,2));return result;
 }

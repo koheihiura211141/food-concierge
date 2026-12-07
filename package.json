@@ -7,10 +7,15 @@
     "test": "node --experimental-vm-modules tools/run-tests.mjs",
     "test:recipes:browser": "node tools/test-recipes-browser.mjs",
     "test:seafood:browser": "node tools/test-seafood-recipes-browser.mjs",
+    "test:soy-mushroom:browser": "node tools/test-soy-mushroom-recipes-browser.mjs",
+    "test:eggdairy:browser": "node tools/test-eggdairy-recipes-browser.mjs",
+    "test:latest:browser": "node tools/test-latest-recipes-browser.mjs",
     "data:build": "node tools/import-foods.mjs",
     "prices:build": "node tools/import-prices.mjs",
     "images:build": "node tools/import-food-images.mjs",
     "test:images:browser": "node tools/test-food-images-browser.mjs",
-    "test:prices:browser": "node tools/test-price-review-browser.mjs"
+    "test:prices:browser": "node tools/test-price-review-browser.mjs",
+    "test:fruit-seasoning:browser": "node tools/test-fruit-seasoning-browser.mjs",
+    "test:pagination:browser": "node tools/test-pagination-browser.mjs"
   }
 }

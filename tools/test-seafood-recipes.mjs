@@ -1,3 +1,4 @@
+import {currentRecipeCount,latestRemoved} from './current-recipe-migrations.mjs';
 import assert from 'node:assert/strict';
 import {readFile,writeFile,stat} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -8,14 +9,19 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const hash=v=>createHash('sha256').update(v).digest('hex');
 export async function runSeafoodTests(){
+ const eggDairyMigration=await read('tools/eggdairy-migration-fixture.json');
  const pack=await read('recipe_pack/recipes.json'),fixture=await read('tools/seafood-migration-fixture.json');
  const masterText=await readFile(new URL('assets/data/foods.json',root));
  assert.equal(hash(masterText),fixture.foodMasterHash);
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
- assert.equal(master.length,150);assert.equal(pack.foods.length,150);assert.equal(pack.recipes.length,301);
+ assert.equal(master.length,150);assert.equal(pack.foods.length,150);assert.equal(pack.recipes.length,currentRecipeCount);
  assert.equal(fixture.removed.length,48);assert.equal(fixture.retained.length,253);
  assert.deepEqual(fixture.ambiguous,[]);
- for(const r of fixture.retained)assert.equal(hash(JSON.stringify(pack.recipes.find(k=>k.id===r.id))),r.hash,'保持: '+r.id);
+ const soyMushroomMigration=await read('tools/soy-mushroom-migration-fixture.json');
+ for(const r of fixture.retained){
+  if([...soyMushroomMigration.removed,...eggDairyMigration.removed,...latestRemoved].some(k=>k.id===r.id)){assert.ok(!pack.recipes.some(k=>k.id===r.id));continue;}
+  assert.equal(hash(JSON.stringify(pack.recipes.find(k=>k.id===r.id))),r.hash,'保持: '+r.id);
+ }
  for(const r of fixture.removed){
   assert.ok(!pack.recipes.some(k=>k.id===r.id));
   assert.ok(pack.foods.every(f=>![...f.recipeIds,...f.relatedRecipeIds].includes(r.id)));
@@ -55,7 +61,7 @@ export async function runSeafoodTests(){
  for(const f of pack.foods)for(const key of ['recipeIds','relatedRecipeIds']){
   assert.equal(new Set(f[key]).size,f[key].length);for(const id of f[key])assert.ok(pack.recipes.some(r=>r.id===id));
  }
- assert.equal(new Set(pack.recipes.map(r=>r.id)).size,301);assert.equal(new Set(pack.recipes.map(r=>r.title)).size,301);
+ assert.equal(new Set(pack.recipes.map(r=>r.id)).size,currentRecipeCount);assert.equal(new Set(pack.recipes.map(r=>r.title)).size,currentRecipeCount);
  for(const id of ['seafood-g2','seafood-r2']){
   const r=added.find(r=>r.id===id);
   assert.equal(r.ingredients.find(i=>i.name==='白米').grams,75);
@@ -65,7 +71,7 @@ export async function runSeafoodTests(){
  }
  for(const id of ['seafood-i2','seafood-j1','seafood-p1'])assert.equal(added.find(r=>r.id===id).ingredients.find(i=>i.name==='白米（炊飯後）').grams,150);
  assert.ok(added.filter(r=>r.ingredients.some(i=>i.name==='アサリ')).every(r=>r.notes.some(n=>n.includes('砂抜き時間は調理時間に含めません'))));
- const result={removed:48,added:48,retained:253,foods:150,total:301,masterUnchanged:true,imageHashesMatched:48,duplicateIds:0,brokenReferences:0,ambiguous:fixture.ambiguous,mappingCorrections:fixture.mappings.length};
+ const result={removed:48,added:48,retained:253,foods:150,total:currentRecipeCount,masterUnchanged:true,imageHashesMatched:48,duplicateIds:0,brokenReferences:0,ambiguous:fixture.ambiguous,mappingCorrections:fixture.mappings.length};
  await writeFile(new URL('.qa/seafood-data-results.json',root),JSON.stringify(result,null,2));return result;
 }
 if(process.argv[1]?.endsWith('test-seafood-recipes.mjs'))console.log(await runSeafoodTests());

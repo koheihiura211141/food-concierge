@@ -7,8 +7,12 @@ export function matchFood(name, foods) {
   return matches.length === 1 ? matches[0] : null;
 }
 export function recipeImageURL(recipe) {
-  if (!/^images\/(?:recipe-\d{3}\.svg|(?:seafood-[a-x][12]|veg-(?:[a-z]|a[a-d])[12]|meat-[a-q][12]|salad-chicken|chicken-mizore|chicken-ponzu|tofu-chocolate|tofu-teriyaki|tofu-egg-ankake)\.webp)$/.test(recipe.image)) return null;
+  if (!/^images\/(?:recipe-\d{3}\.svg|(?:fruit-[a-l][12]|seasoning-[a-e][12]|nuts-[a-g][12]|grain-[a-r][12]|seaweed-[a-e][12]|fishcake-[a-d][12]|eggdairy-[a-j][12]|soy-[a-j][12]|mushroom-[a-g][12]|seafood-[a-x][12]|veg-(?:[a-z]|a[a-d])[12]|meat-[a-q][12]|salad-chicken|chicken-mizore|chicken-ponzu|tofu-chocolate|tofu-teriyaki|tofu-egg-ankake)\.webp)$/.test(recipe.image)) return null;
   return new URL('../../recipe_pack/' + recipe.image, import.meta.url).href;
+}
+export function selectRecipeVersion(pack, recipe, foodName, requestedId) {
+  const versions=pack.recipeVariants?.[recipe.id]||[];
+  return versions.find(v=>v.id===requestedId)||versions.find(v=>v.primaryFood===foodName)||recipe;
 }
 export async function getRecipePack() {
   const response = await fetch(new URL('../../recipe_pack/recipes.json', import.meta.url));

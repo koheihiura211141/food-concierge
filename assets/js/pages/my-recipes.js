@@ -2,7 +2,6 @@
 import {read,save,uid} from '../storage.js';
 import {esc,url,heading,field,notify,saved,confirmAction} from '../common.js';
 import {getRecipePack,recipeImageURL} from '../recipe-service.js';
-import {recipes} from './sample-recipes.js';
 import {mountRecipeCalculator} from '../recipe-calculator.js';
 
 export function favoriteMarkup(key){
@@ -73,12 +72,15 @@ export async function mountMyRecipes(main,foods=[]){
  function draw(){
   const own=read('myRecipes');
   personal.innerHTML=own.length?own.map(ownCard).join(''):'<p class="muted">まだレシピがありません。下のフォームから登録しましょう。</p>';
+  const seenFavorites=new Set();
   const cards=read('favorites').map(key=>{
    const [type,id]=key.split(':');
-   if(type==='own')return '';
-   const r=type==='pack'?pack?.recipes.find(x=>x.id===id):recipes.find(x=>x.id===id);
+   if(type!=='pack')return '';
+   const canonicalId=type==='pack'?(pack?.recipeAliases?.[id]||id):id;
+   const identity=type+':'+canonicalId;if(seenFavorites.has(identity))return '';seenFavorites.add(identity);
+   const r=pack?.recipes.find(x=>x.id===canonicalId);
    if(!r)return '';
-   const href=type==='pack'?url('recipe.html?id='+encodeURIComponent(id)):url('app/recipe-detail.html?id='+encodeURIComponent(id));
+   const href=type==='pack'?url('recipe.html?id='+encodeURIComponent(canonicalId)):url('app/recipe-detail.html?id='+encodeURIComponent(id));
    const image=type==='pack'?recipeImageURL(r):null;
    return '<article class="card compact-recipe-card">'+cardPhoto(image,r.title||r.name)+'<div class="compact-recipe-body"><h3><a href="'+esc(href)+'">'+esc(r.title||r.name)+'</a></h3>'+recipeMetrics(r.nutrition?.kcal,r.costPerServingYen)+'<p class="small muted recipe-serving">1人分'+(r.nutrition?'・推定概算':'')+'</p>'+favoriteMarkup(key)+'</div></article>';
   }).join('');
@@ -105,7 +107,12 @@ export async function mountMyRecipes(main,foods=[]){
    form.reset();photo='';preview.hidden=true;draw();notify('レシピを登録しました！');
   }catch(e){error.textContent=e.message}
  };
- draw();try{pack=await getRecipePack()}catch{loadError=true}draw();
+ draw();try{
+  pack=await getRecipePack();
+  const favorites=read('favorites');
+  const normalized=[...new Set(favorites.filter(key=>!['sample:r01','sample:r02','sample:r03'].includes(key)&&(!key.startsWith('pack:')||pack.recipes.some(r=>r.id===(pack.recipeAliases?.[key.slice(5)]||key.slice(5))))).map(key=>key.startsWith('pack:')?'pack:'+(pack.recipeAliases?.[key.slice(5)]||key.slice(5)):key))];
+  if(JSON.stringify(normalized)!==JSON.stringify(favorites))save('favorites',normalized);
+ }catch{loadError=true}draw();
 }
 
 export function mountMyRecipe(main){

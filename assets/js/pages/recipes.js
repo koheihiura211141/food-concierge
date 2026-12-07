@@ -1,9 +1,14 @@
 import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
-import {getRecipePack, matchFood, recipeImageURL} from '../recipe-service.js';
+import {getRecipePack, matchFood, recipeImageURL, selectRecipeVersion} from '../recipe-service.js';
 import {calculateMeatRecipe} from '../meat-recipe-calculation.js';
 import {calculateVegetableRecipe} from '../vegetable-recipe-calculation.js';
 import {calculateSeafoodRecipe} from '../seafood-recipe-calculation.js';
+import {calculateSoyMushroomRecipe} from '../soy-mushroom-recipe-calculation.js';
+import {calculateEggDairyRecipe} from '../eggdairy-recipe-calculation.js';
+import {calculateStapleRecipe} from '../staple-recipe-calculation.js';
+import {calculateNutsRecipe} from '../nuts-recipe-calculation.js';
+import {calculateFruitSeasoningRecipe} from '../fruit-seasoning-recipe-calculation.js';
 
 const notice = 'レシピは実調理未検証です。分量・調理時間は目安です。画像は完成イメージで、実際の材料や盛り付けと異なる場合があります。栄養価の表示がない既存レシピは未算出です。';
 function el(tag, text, cls) {
@@ -28,11 +33,11 @@ function image(recipe) {
   figure.append(img, caption); return figure;
 }
 function metadata(recipe) { return recipe.servings + '人分 · ' + recipe.minutes + '分 · ' + recipe.difficulty; }
-function card(recipe, food) {
+function card(recipe, food, canonicalId=recipe.id) {
   const article = el('article', null, 'card recipe-card');
   const title = el('h3');
-  title.append(anchor('recipe.html?id=' + encodeURIComponent(recipe.id) + '&food=' + encodeURIComponent(food.id), recipe.title));
-  article.append(image(recipe), title, favoriteButton('pack:'+recipe.id), el('p', metadata(recipe), 'small muted'));
+  title.append(anchor('recipe.html?id=' + encodeURIComponent(canonicalId) + '&food=' + encodeURIComponent(food.id), recipe.title));
+  article.append(image(recipe), title, favoriteButton('pack:'+canonicalId), el('p', metadata(recipe), 'small muted'));
   return article;
 }
 function errorPanel(host, retry) {
@@ -59,7 +64,7 @@ export async function mountFoodRecipes(main, foods) {
         if (!recipes.length) continue;
         if (title) section.append(el('h3', title));
         const grid = el('div', null, 'grid two recipe-grid');
-        grid.append(...recipes.map(r => card(r, food))); section.append(grid);
+        grid.append(...recipes.map(r => card(selectRecipeVersion(pack,r,food.name), food, r.id))); section.append(grid);
       }
       section.append(el('p', notice, 'small muted'));
     } catch { errorPanel(section, load); } finally { status.remove(); }
@@ -72,18 +77,31 @@ export async function mountRecipe(main, foods) {
   try {
     const pack = await getRecipePack();
     const params = new URLSearchParams(location.search);
-    let recipe = pack.recipes.find(r => r.id === params.get('id'));
+    const canonicalId=pack.recipeAliases?.[params.get('id')]||params.get('id');
+    let recipe = pack.recipes.find(r => r.id === canonicalId);
     if (!recipe) { main.append(el('h1', 'レシピが見つかりません'), el('p', 'レシピIDが無効か、登録されていません。')); return; }
     const origin = foods.find(f => f.id === params.get('food'));
     const originPack = origin && pack.foods.find(p => matchFood(p.name, foods)?.id === origin.id);
+    const canonicalRecipe=recipe;
+    recipe=selectRecipeVersion(pack,recipe,origin?.name,params.get('id'));
     recipe = calculateMeatRecipe(recipe, foods, params.get('variant') || origin?.name || recipe.primaryFood);
     recipe = calculateVegetableRecipe(recipe, foods);
     recipe = calculateSeafoodRecipe(recipe, foods);
+    recipe = calculateSoyMushroomRecipe(recipe, foods);
+    recipe = calculateEggDairyRecipe(recipe, foods);
+    recipe = calculateStapleRecipe(recipe, foods);
+    recipe = calculateNutsRecipe(recipe, foods);
+    recipe = calculateFruitSeasoningRecipe(recipe, foods);
     const primary = matchFood(recipe.primaryFood, foods);
-    const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(recipe.id) ? origin : primary;
+    const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(canonicalId) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
     document.title = recipe.title + ' | 食材コンシェルジュ';
-    main.append(favoriteButton('pack:'+recipe.id), el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
+    main.append(favoriteButton('pack:'+canonicalId), el('h1', recipe.title), el('p', metadata(recipe), 'tag'));
+    if(pack.recipeVariants?.[canonicalId]?.length){
+      const choices=el('nav',null,'actions');choices.setAttribute('aria-label','同じ料理の調理例');
+      for(const version of [canonicalRecipe,...pack.recipeVariants[canonicalId]])choices.append(anchor('recipe.html?id='+encodeURIComponent(version.id),version.primaryFood+'を主材料にした調理例','btn secondary'));
+      main.append(choices);
+    }
     if (recipe.description) main.append(el('p', recipe.description.replace(/鶏もも肉（皮(?:あり|なし)）/g, recipe.primaryFood)));
     if (recipe.primaryFoodNames?.length > 1) {
       const label = el('label', '使用する主材料（栄養・食費を再計算） ');
@@ -96,7 +114,7 @@ export async function mountRecipe(main, foods) {
     const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量（' + recipe.servings + '人分）'));
     const list = el('dl', null, 'data-list');
     for (const item of recipe.ingredients) {
-      const term = el('dt'); const matched = matchFood(item.name, foods);
+      const term = el('dt'); const matched = foods.find(f=>f.id===item.foodId) || matchFood(item.name, foods);
       term.append(matched ? anchor('food-detail.html?id=' + encodeURIComponent(matched.id), item.name) : document.createTextNode(item.name));
       list.append(term, el('dd', item.amount));
     }
@@ -106,6 +124,8 @@ export async function mountRecipe(main, foods) {
       const n = recipe.nutrition;
       summary.append(el('p', '費用：約' + format(recipe.costPerServingYen) + '円 · エネルギー：約' + formatNutrient(n.kcal) + 'kcal'), el('p', 'たんぱく質 ' + formatNutrient(n.proteinG) + 'g · 脂質 ' + formatNutrient(n.fatG) + 'g · 炭水化物 ' + formatNutrient(n.carbohydrateG) + 'g' + (n.fiberG == null ? '' : ' · 食物繊維 ' + formatNutrient(n.fiberG) + 'g')));
       if (recipe.calculationMethod) summary.append(el('p',recipe.calculationMethod,'small muted'));
+      if (n.saltG != null) summary.append(el('p','食塩相当量：約'+formatNutrient(n.saltG)+'g'+(recipe.missingSalt?.length?'（算出可能な材料分）':'')));
+      if (recipe.missingSalt?.length) summary.append(el('p','食塩相当量を合計に含めていない材料：'+recipe.missingSalt.join('、')+'。製品によって値が異なるため、商品表示も確認してください。','small muted'));
       if (recipe.missingNutrients?.length) summary.append(el('p','未測定のため合計に含めていない成分：'+recipe.missingNutrients.join('、')+'。表示値は算出可能な材料分の概算です。','small muted'));
       main.append(summary);
     }

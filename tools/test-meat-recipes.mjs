@@ -1,3 +1,4 @@
+import {currentRecipeCount,latestRemoved} from './current-recipe-migrations.mjs';
 import assert from 'node:assert/strict';
 import {readFile,stat,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -6,15 +7,17 @@ import {calculateMeatRecipe} from '../assets/js/meat-recipe-calculation.js';
 const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 const hash=value=>createHash('sha256').update(value).digest('hex');
 export async function runMeatTests(){
+ const eggDairyMigration=await read('tools/eggdairy-migration-fixture.json');
  const pack=await read('recipe_pack/recipes.json'),fixture=await read('tools/meat-migration-fixture.json');
  const masterText=await readFile(new URL('../assets/data/foods.json',import.meta.url),'utf8');
  assert.equal(hash(masterText),fixture.foodMasterHash,'150品目マスターを一切変更しない');
  const master=JSON.parse(masterText),foods=withPrices(applyReferencePrices(master,(await read('assets/data/prices.json')).entries));
- assert.equal(pack.recipes.length,fixture.after);
+ assert.equal(pack.recipes.length,currentRecipeCount);
  const vegetableMigration=await read('tools/vegetable-migration-fixture.json');
  const seafoodMigration=await read('tools/seafood-migration-fixture.json');
+ const soyMushroomMigration=await read('tools/soy-mushroom-migration-fixture.json');
  for(const old of fixture.retained){
-  if([...vegetableMigration.removed,...seafoodMigration.removed].some(r=>r.id===old.id)){assert.ok(!pack.recipes.some(r=>r.id===old.id));continue;}
+  if([...vegetableMigration.removed,...seafoodMigration.removed,...soyMushroomMigration.removed,...eggDairyMigration.removed,...latestRemoved].some(r=>r.id===old.id)){assert.ok(!pack.recipes.some(r=>r.id===old.id));continue;}
   assert.equal(hash(JSON.stringify(pack.recipes.find(r=>r.id===old.id))),old.hash,old.id+'を変更しない');
  }
  for(const old of fixture.removed){

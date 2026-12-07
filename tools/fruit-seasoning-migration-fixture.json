@@ -1,0 +1,3040 @@
+{
+    "before":  308,
+    "after":  342,
+    "foodMasterHash":  "985e8cc667ecde590f6c2d9c73bbfebfe4f798d8cefe7ac022868afc60029bc7",
+    "retained":  [
+                     {
+                         "id":  "recipe-003",
+                         "hash":  "fb42c969de8bb8207ec8a75721ef5e2799b200e3ced692089d6dd8ee0999432d"
+                     },
+                     {
+                         "id":  "recipe-004",
+                         "hash":  "c6e0ac884e7c9e42ce64d031082913210fd82dd9070f81a04d3865d74b25f1d6"
+                     },
+                     {
+                         "id":  "recipe-243",
+                         "hash":  "10c2b83e3a946b0873d611830fc51523e152791de2e7c6ff96703631c333ae19"
+                     },
+                     {
+                         "id":  "recipe-244",
+                         "hash":  "b9ffa5cdf259e66678e39b89480a0785edd2e8fe0bc25b18e383e4a2128fb8cc"
+                     },
+                     {
+                         "id":  "recipe-245",
+                         "hash":  "5a72e35668a3219ca96071792c4dcd0f1b2a38a8b15455cd297b53aa0cd7d049"
+                     },
+                     {
+                         "id":  "recipe-246",
+                         "hash":  "12b92015fa2a8b170a7e54ff655ff4c31f860e590ea386add9f27bf2f1065f25"
+                     },
+                     {
+                         "id":  "recipe-247",
+                         "hash":  "1645ede474344ab0221d5296d397673c83d46a512f316540425494c990803d37"
+                     },
+                     {
+                         "id":  "recipe-248",
+                         "hash":  "49c38aedf1fcc4279ba155c844659f78d916812a6cb9a1ff3aacc13e2c2e89a4"
+                     },
+                     {
+                         "id":  "recipe-249",
+                         "hash":  "1090165c1eaf47ea31088a44477ee2c66bcb9abcf960b5695dbdef01e02abe8e"
+                     },
+                     {
+                         "id":  "recipe-250",
+                         "hash":  "eac46a5b1dd2d7006b9a5dca147cc8e196858f0cdf21939e1073ae13f36356d5"
+                     },
+                     {
+                         "id":  "recipe-251",
+                         "hash":  "403f098b39ed0f48cb0d81ef19eb2d2d1f093eb71904bd0e615489e01a8bcc1c"
+                     },
+                     {
+                         "id":  "recipe-252",
+                         "hash":  "dbf7ee35b3094cc9e62ad34265bacadbcf4f549bc34a10ffdffa078261d863c7"
+                     },
+                     {
+                         "id":  "recipe-253",
+                         "hash":  "43249feaa1d758a6b794a27e53e1472b7ea1a0494eb95d9e7a8d70c8a5e8d1aa"
+                     },
+                     {
+                         "id":  "recipe-254",
+                         "hash":  "2b085a45572561881666e6999cdf8abb70f948bf5dcd5fb9d62bf424158e783f"
+                     },
+                     {
+                         "id":  "recipe-255",
+                         "hash":  "2d3f14510f7c1bddcde1cb4bfbafa391f6e919e55ec67286b5897f97f0a8e01d"
+                     },
+                     {
+                         "id":  "recipe-256",
+                         "hash":  "ea46bbb22b95a7f85815cbf4ee7af22398126c30c23e112919757c533eb962d7"
+                     },
+                     {
+                         "id":  "recipe-257",
+                         "hash":  "189a605a39417ccaa94fc2030b32597bcf8db59924314c415b094ed8115ae418"
+                     },
+                     {
+                         "id":  "recipe-258",
+                         "hash":  "be311bd7c09f194198f8709679fae2e2e3249f83c04e71ca9568c3d8b8f80eb2"
+                     },
+                     {
+                         "id":  "recipe-259",
+                         "hash":  "880c3a4817217334071422dabbd6113666e91d495db6763380f574498ea7a408"
+                     },
+                     {
+                         "id":  "recipe-260",
+                         "hash":  "3b1c5d91535ca672007ad9fbdc34253f9005e5f4b581709c324f04f49740071d"
+                     },
+                     {
+                         "id":  "recipe-261",
+                         "hash":  "dbe34bc5583df82dcae60787f36533df0871f4c862e51cc977ad1c5c1fe4911d"
+                     },
+                     {
+                         "id":  "recipe-262",
+                         "hash":  "d185d9b10a9189305c348f9b9dbadf1c0700be9f3c835f442ac5c657d1774266"
+                     },
+                     {
+                         "id":  "recipe-263",
+                         "hash":  "e57b3e3988d735889ec9ddac61f9eeae758e87b0a9ae132bed5b742d10b88fed"
+                     },
+                     {
+                         "id":  "recipe-264",
+                         "hash":  "7b71b83e904b319e0436efca6e1a6f7ba8d3ce235436591b29d5bfe5d4f2b8ff"
+                     },
+                     {
+                         "id":  "recipe-265",
+                         "hash":  "2c9c0407fa683db2f2e6297fb38dce84e7f3d7e102dd73ae62781828df931a32"
+                     },
+                     {
+                         "id":  "recipe-266",
+                         "hash":  "624ad986cf80bec5fdada26dbd3734a23e2c7dd92033911f84206ac9b3f25ab7"
+                     },
+                     {
+                         "id":  "recipe-289",
+                         "hash":  "e667b723d16197918932284c4ea687e0e6f6ed02c8cd46984ea2734a91e4385b"
+                     },
+                     {
+                         "id":  "recipe-290",
+                         "hash":  "c387a9efe9c502e6768cebb1c1b4ded880a75074487cad3a61291313e784c007"
+                     },
+                     {
+                         "id":  "recipe-291",
+                         "hash":  "420ea7fb1a0d02aa5e07d12a865f685cc676afdf91a625e815e132ac3ceebe9e"
+                     },
+                     {
+                         "id":  "recipe-292",
+                         "hash":  "20e09423dddbee78f9c1d88f636f8792167cc4f7689efdafb943a8fd991ffd16"
+                     },
+                     {
+                         "id":  "recipe-293",
+                         "hash":  "c21df9a6ecf547725f28dfadaca4b1e464dcdb89dc73000c026599bf3be4c380"
+                     },
+                     {
+                         "id":  "recipe-294",
+                         "hash":  "548686b1429fa103de35bf7db913947ee179bb3c04c875e0c1e333796b5a7018"
+                     },
+                     {
+                         "id":  "recipe-295",
+                         "hash":  "f24061848f97746534603a1d6bc12b9f33b00a9b12d85ef2d4d6e971ee8e4382"
+                     },
+                     {
+                         "id":  "recipe-296",
+                         "hash":  "be488eb683370f1ac91a54cce58f2d2a76feb51eda3f2d58bce045b117200808"
+                     },
+                     {
+                         "id":  "recipe-297",
+                         "hash":  "7b074202f55f0fa1e0d63e3a4133324d1d0ec76144a5a19fe823408a7d157bc5"
+                     },
+                     {
+                         "id":  "recipe-298",
+                         "hash":  "f46461403e34d642c2cc11b75d720468b9fea8e7072e550f1ac81ac279f9749b"
+                     },
+                     {
+                         "id":  "salad-chicken-skinless",
+                         "hash":  "0984d4061e7faf155e8014a2240760e6670ed5a8b500dd89312315e3ddd51844"
+                     },
+                     {
+                         "id":  "chicken-mizore-skinless",
+                         "hash":  "0e624914815d80070ab82c5a2e3de7231ff45f0b33e9d3541549a7e53bef66fb"
+                     },
+                     {
+                         "id":  "chicken-ponzu-skinless",
+                         "hash":  "5762083b2ff22a37733b919a34a38edbfd28625572e9cf49aa4c3331d0a21167"
+                     },
+                     {
+                         "id":  "salad-chicken-skin-on",
+                         "hash":  "40a657c0f9c2555ab0f0c0afc74e907eacf7e772c16b79aa7d47b883da7d56e7"
+                     },
+                     {
+                         "id":  "chicken-mizore-skin-on",
+                         "hash":  "1bb610f272e5905c2a218584869cdbc0b79d8fe035ff7e5c1ef7dc202c063f16"
+                     },
+                     {
+                         "id":  "chicken-ponzu-skin-on",
+                         "hash":  "8ba7945e76591f8a5be29fe4e1b3db5d823c321991d2ce83c751ec22f096b466"
+                     },
+                     {
+                         "id":  "tofu-chocolate",
+                         "hash":  "bc8a087eefd92bca99089547c367108d494ffc59f2b8e6374869adca4d490f39"
+                     },
+                     {
+                         "id":  "tofu-teriyaki",
+                         "hash":  "7be5ee536c7aa150ac1d819ba1d8ee393622ab4e5c082dc387d1e3bad2533b18"
+                     },
+                     {
+                         "id":  "tofu-egg-ankake",
+                         "hash":  "df5dec86a86ad459589827cb9f70e42e45dc3f75135f426a27eca53e52bdb5a9"
+                     },
+                     {
+                         "id":  "meat-a1",
+                         "hash":  "9699c0bd73687dcdbfcdb243ee24b76cc6fb3a8f46ac08a077824278e6a98964"
+                     },
+                     {
+                         "id":  "meat-a2",
+                         "hash":  "63f2d1b2eba80aff021d253d07687d2a62b79cf096ada103ec81fa4918710035"
+                     },
+                     {
+                         "id":  "meat-b1",
+                         "hash":  "7d84515b3a2b7ddefa4d04c93482801d809513a529788289bd65b9a0960abc12"
+                     },
+                     {
+                         "id":  "meat-b2",
+                         "hash":  "8f527065cdb081fb8275666704db673334a77db64233e1bd01984f93677ff6a0"
+                     },
+                     {
+                         "id":  "meat-c1",
+                         "hash":  "508bc068516c099b2d689051d3ffea35ca627b285b19ff8ef2f0bfd26c075760"
+                     },
+                     {
+                         "id":  "meat-c2",
+                         "hash":  "ea5d541af99456993e68d170dda26d9268b6a67e23c9ee6de5f32097ad42e46f"
+                     },
+                     {
+                         "id":  "meat-d1",
+                         "hash":  "ca52d8aab385f18aa8930977db39463ccc4c104b43298238e92ccd42d4fdad66"
+                     },
+                     {
+                         "id":  "meat-d2",
+                         "hash":  "3ba0e6725e56fff7de0cc79d49d3bec0f02367409cf8bd53d1f569b6b86a27d3"
+                     },
+                     {
+                         "id":  "meat-e1",
+                         "hash":  "3a22134b6c87414d1d571f12b5479372ce1fd4e37290c6771be06c93c7ec8fd5"
+                     },
+                     {
+                         "id":  "meat-e2",
+                         "hash":  "46d38818635f5f932991f0c692544ca6bb82b9f3ea291078210224b67f043982"
+                     },
+                     {
+                         "id":  "meat-f1",
+                         "hash":  "222428055c0bc0cb401c5a2a8d361761e07a74abda807869c137e8a3e42c6ac1"
+                     },
+                     {
+                         "id":  "meat-f2",
+                         "hash":  "68dcde1c0ea67074c223c178ee6b678b2b35c97af51af7bb2332645e633e8ea9"
+                     },
+                     {
+                         "id":  "meat-g1",
+                         "hash":  "df241a1f3c4263b168a354a1ec73823014e6f7db600db1be20a97f5cd3686f8d"
+                     },
+                     {
+                         "id":  "meat-g2",
+                         "hash":  "95c80fc295729c6a3aca7c7430ff1a737558f54b54cae94acf18f8b5ee04054c"
+                     },
+                     {
+                         "id":  "meat-h1",
+                         "hash":  "cb9bacd0a8b999c4ccf55fe1504dbb37167115e8478b771c604aaf9065865197"
+                     },
+                     {
+                         "id":  "meat-h2",
+                         "hash":  "c70cd48f3d2b584c21097055dfcb8b9d276b262e919807c25928a50d1172f0f5"
+                     },
+                     {
+                         "id":  "meat-i1",
+                         "hash":  "ee7c623c777836d9e92497cecf4ae2a291b20874cf87480d058e3b97e5ab56cf"
+                     },
+                     {
+                         "id":  "meat-i2",
+                         "hash":  "112b7a628518263ee786417bced0869344910576106d913a1ae3c0986415afc4"
+                     },
+                     {
+                         "id":  "meat-j1",
+                         "hash":  "52c50479eeb4173cf96139c22917ad1326dd5e75dfd519918bccfdefd6eea6e3"
+                     },
+                     {
+                         "id":  "meat-j2",
+                         "hash":  "ae2c748ddf9024d88bc36aca6591152f75bb3b8033e7be565ba1af194bd0a19d"
+                     },
+                     {
+                         "id":  "meat-k1",
+                         "hash":  "9af16f19cbb1151d34023f265633ea8a12cf8a9f52d0817515e32399bedaa5e3"
+                     },
+                     {
+                         "id":  "meat-k2",
+                         "hash":  "4d7ccaec1cc853dafe4bcc7e06d6a95bbd496310a8fa1dbe20874f04beb55e53"
+                     },
+                     {
+                         "id":  "meat-l1",
+                         "hash":  "cc6a1946717bf914bf7643d319ff6a8faece989af136128a11d3c5c86ae06925"
+                     },
+                     {
+                         "id":  "meat-l2",
+                         "hash":  "3f14e7553860d5a88d4a8a01a11201155cd4833a0e3104b3b43bc0662ff7dc17"
+                     },
+                     {
+                         "id":  "meat-m1",
+                         "hash":  "ca86523e939666d734baf214b881e05faf9a4a481d3edda79310895b1242f77c"
+                     },
+                     {
+                         "id":  "meat-m2",
+                         "hash":  "796c25f47e5ad820d3b902ae4200a1125ad26853b2ced67865bd60f1c65c7755"
+                     },
+                     {
+                         "id":  "meat-n1",
+                         "hash":  "ebcd365863d8d96e8b2e9fbebb857ee2072b912be7a9ac572176e40f05a04d1c"
+                     },
+                     {
+                         "id":  "meat-n2",
+                         "hash":  "89fb3e8d4d8f0128cfbd33ce9507808cc77272f68e8763826c16c307976cbb14"
+                     },
+                     {
+                         "id":  "meat-o1",
+                         "hash":  "9cb6dba1e8b9cb4ca986b11242f7901e69f6d25bb9383e1b348509497ba1a514"
+                     },
+                     {
+                         "id":  "meat-o2",
+                         "hash":  "9d2bebe4838270ff35e6752e4844d21d1a804c6cd51df8ae42d27e5d878cc406"
+                     },
+                     {
+                         "id":  "meat-p1",
+                         "hash":  "d9e2b14cd1c83a1d0850826d2dc46c9386a8fee161045a85908def1cf2416f4d"
+                     },
+                     {
+                         "id":  "meat-p2",
+                         "hash":  "58960dc14b9fff66fb2069479953c1756dbf991eea5c7251ae3dec54ed62e219"
+                     },
+                     {
+                         "id":  "meat-q1",
+                         "hash":  "a6cd28e0e15376e737179bcf4b6985c6daf116da3e42f93a366d78b77dbe3a55"
+                     },
+                     {
+                         "id":  "meat-q2",
+                         "hash":  "6102a39d4bb6ccd8dda3fe8cd7c8a440ef02b4c8b3f22b207930e37b463e6c7d"
+                     },
+                     {
+                         "id":  "veg-a1",
+                         "hash":  "03b4f03e8b763c9b9ecc69d7f96789b56be952c84d51ffbdb241cbb4d831c78a"
+                     },
+                     {
+                         "id":  "veg-a2",
+                         "hash":  "e642c11fe0cbf56511c1ae586f09e1809e6644530f4ee1384112523a09655ee4"
+                     },
+                     {
+                         "id":  "veg-b1",
+                         "hash":  "b8edd121a793de5315caa939033f50d5680fedfe79930cd4bb50eb04e18473aa"
+                     },
+                     {
+                         "id":  "veg-b2",
+                         "hash":  "2ebeed050ffb679f94e6a4abf8d05968c00eb539624498064aeb6702a18feac0"
+                     },
+                     {
+                         "id":  "veg-c1",
+                         "hash":  "d9ccbb87ae8618c2c6a235cf659516605c1e4c973018f97aa8b9f90f06aaf3af"
+                     },
+                     {
+                         "id":  "veg-c2",
+                         "hash":  "8f4ba30212c42eccf484df2fc8e38e87880192dbeecff40497fad1d7b36b2ae7"
+                     },
+                     {
+                         "id":  "veg-d1",
+                         "hash":  "f5b1991d835c31025c802ec0686cb18879992dd3cd8e6b6295bcfd256de1fdda"
+                     },
+                     {
+                         "id":  "veg-d2",
+                         "hash":  "6a8f62adf24d5431d4a4a582bfe296ef1487f70dd498dd8f13c1dcfeede18280"
+                     },
+                     {
+                         "id":  "veg-e1",
+                         "hash":  "a05e017879bf9b79a8fb9f737fb6777ca594454b6010dcfb349c2c80f2a6191e"
+                     },
+                     {
+                         "id":  "veg-e2",
+                         "hash":  "8985363576b39a00ae900237b97447db43a4f8a591fc5cea15b975ff411e922e"
+                     },
+                     {
+                         "id":  "veg-f1",
+                         "hash":  "0d4417cd10c7981091dd933737b41966bd42c70080fd382d4d778d800a92df97"
+                     },
+                     {
+                         "id":  "veg-f2",
+                         "hash":  "8605d7c3d22574f301a64ea5ae6fcdcde82bf46f13609499488d6f285c03db54"
+                     },
+                     {
+                         "id":  "veg-g1",
+                         "hash":  "f5c7ce37e980d55ed06af2860b49be440ee01f4a1e00134b692668175456497f"
+                     },
+                     {
+                         "id":  "veg-g2",
+                         "hash":  "ae0b7bc8595da8516f1858b0581fa5b23a2d23de88a32320e4644a473be3e312"
+                     },
+                     {
+                         "id":  "veg-h1",
+                         "hash":  "1044913d436bfcefddbeca93b1b1fa06951e96a603d23feba9287f1374b01e0c"
+                     },
+                     {
+                         "id":  "veg-h2",
+                         "hash":  "f1969e6ed921d148fb65e23ffc0887f3635c938a508516ff77f85ba53bb44e5a"
+                     },
+                     {
+                         "id":  "veg-i1",
+                         "hash":  "fe461369d326d5daa4af244edb5a7ffc37c0f9fb2e25d4d080c5b8dc5b3ef5f6"
+                     },
+                     {
+                         "id":  "veg-i2",
+                         "hash":  "d8d392cff08d3c04f03e3999537da49a27a5800b350dd5de16debee981ec776c"
+                     },
+                     {
+                         "id":  "veg-j1",
+                         "hash":  "2723fb8605192c3850fe880ab72f3d033a86659c0531b5bfd08f00459cd016bb"
+                     },
+                     {
+                         "id":  "veg-j2",
+                         "hash":  "10159a0a651649990303ff754abb637ffeddf20ea1f528d64238ff96dde57aa8"
+                     },
+                     {
+                         "id":  "veg-k1",
+                         "hash":  "b29fc83feb52bdfde4d7eb5a4a4d30107e8fbf2d507be9c6bd01aa4bf877c841"
+                     },
+                     {
+                         "id":  "veg-k2",
+                         "hash":  "c98d2146944f3f3f539b9a52a1e7fa52fd463b5aa43d817f90784cd844102af7"
+                     },
+                     {
+                         "id":  "veg-l1",
+                         "hash":  "e5ba7f6bb423494345d5dd0ab063e053dcd80771791a072c6958d92db9cc1577"
+                     },
+                     {
+                         "id":  "veg-l2",
+                         "hash":  "820357c6f94f9eb82fa00d791a5e03f52621deac8adc89fa354c343b966eac85"
+                     },
+                     {
+                         "id":  "veg-m1",
+                         "hash":  "3a65913ad6bb161b4bd140c052decf5924065aa3bf8db58caf2e6247aa0e9524"
+                     },
+                     {
+                         "id":  "veg-m2",
+                         "hash":  "e7d4357490f8348ab0ffdb5d1d266899f493f0be517320484b0b4ab7893b8130"
+                     },
+                     {
+                         "id":  "veg-n1",
+                         "hash":  "e59f2c8ffbf4ae4d7dbf94766d6cda8f2f776d739dd26297838ef6afd2428268"
+                     },
+                     {
+                         "id":  "veg-n2",
+                         "hash":  "dd1924a117c8a11c16abf7e9ca02e0ca7a99068b6525a5d99c41763fb35e0085"
+                     },
+                     {
+                         "id":  "veg-o1",
+                         "hash":  "77ca1bfd8da243934fa7bba54d05fd8dc576c73d4b2f3f0f1637135e072f555a"
+                     },
+                     {
+                         "id":  "veg-o2",
+                         "hash":  "4d74beba39b5cf95fb06a031e58d766fd18d999d2760f768650e4e89fa79b368"
+                     },
+                     {
+                         "id":  "veg-p1",
+                         "hash":  "9aaf03fa047c9972d7702f35651fa334b898900b4c6f874d94f8ef018a52856e"
+                     },
+                     {
+                         "id":  "veg-p2",
+                         "hash":  "018b959b5e78b856f5b1e6b91f0d7d6f3d49497d800ce0daa4c966c3d9bde84c"
+                     },
+                     {
+                         "id":  "veg-q1",
+                         "hash":  "b411a1f2fc85f128818147159b44abdb9c205388fb376cc5659aca79705a2c35"
+                     },
+                     {
+                         "id":  "veg-q2",
+                         "hash":  "6377737258d0242a651bba365e7445d266bd9a8cc01387edc712f8244f3dd013"
+                     },
+                     {
+                         "id":  "veg-r1",
+                         "hash":  "0c6001e55a43291687ad409df915a8b729d115d67095f9d0bbe236346c7eca8e"
+                     },
+                     {
+                         "id":  "veg-r2",
+                         "hash":  "72414cd256921bd4ed12122b07e78d8119fd684d85dc3bff90cc974b13eeeccc"
+                     },
+                     {
+                         "id":  "veg-s1",
+                         "hash":  "b5aa3b27234cc3512eaf1b7cb04da2a0c839d2404b4acf4ef7d34437505dfe07"
+                     },
+                     {
+                         "id":  "veg-s2",
+                         "hash":  "33dfe2832cc5b8ab6aa26299a840b89c37819bfc878734c4bafd333d455d36e7"
+                     },
+                     {
+                         "id":  "veg-t1",
+                         "hash":  "e19239aa75e2ea4b2be73de19a4b0d1ea7fbf5ab9978e535e4eff51095d664a5"
+                     },
+                     {
+                         "id":  "veg-t2",
+                         "hash":  "430e81271c3eb3183da64c63b6610e3571e5315a4470f006a2734b15af1ee035"
+                     },
+                     {
+                         "id":  "veg-u1",
+                         "hash":  "1b1d636098d99d8c93ac689b62a886b31754a20bc83249eb4d9d57d7648230a5"
+                     },
+                     {
+                         "id":  "veg-u2",
+                         "hash":  "c47c9e97d175332ca2431132141ff017c974f6ebf11293e620ba27a14bf1f228"
+                     },
+                     {
+                         "id":  "veg-v1",
+                         "hash":  "f7ac015b855f9248c39700305e89df9a28950415357a332445ea39a8933f047a"
+                     },
+                     {
+                         "id":  "veg-v2",
+                         "hash":  "db7150d437420576d627fb3ec5143114aa9f9f6ae9014133c45e20a44eddc08d"
+                     },
+                     {
+                         "id":  "veg-w1",
+                         "hash":  "8112c916aaff9b343f050c0fedb62ea4b740598aca265317a2cf84558f2f63bf"
+                     },
+                     {
+                         "id":  "veg-w2",
+                         "hash":  "c784c3dc373ae9ee1076d8c4be194f30a23d53c56b2f2ccecc3e35498eefaec1"
+                     },
+                     {
+                         "id":  "veg-x1",
+                         "hash":  "79ab7227c765c139aae421736adc600003470d23c8cd74e5e1b645cefd189571"
+                     },
+                     {
+                         "id":  "veg-x2",
+                         "hash":  "dc59d98384070a0725773fb6c97def4a265d1428fb020c86f9231a54adafb1b2"
+                     },
+                     {
+                         "id":  "veg-y1",
+                         "hash":  "2d8ea1ab3c51f653e8f7a34d58c743d8ff5f1059fa3a6a5cd267250a152c6501"
+                     },
+                     {
+                         "id":  "veg-y2",
+                         "hash":  "056f8243b0a0791fc0a843e56a39a63deda6c056776fa4e2dbff59cf3e7bd1f8"
+                     },
+                     {
+                         "id":  "veg-z1",
+                         "hash":  "1d3c3735dff8f8d5060416e2ed8dcae873192798eba818b2eb590907a7e595cd"
+                     },
+                     {
+                         "id":  "veg-z2",
+                         "hash":  "65f2625137719e31812947346499800d67b4f8a0505b4c7393f739b6893a3b02"
+                     },
+                     {
+                         "id":  "veg-aa1",
+                         "hash":  "2664482dde883985101b2f02740e9157a2c37ecc36250db05b182c6da367d10a"
+                     },
+                     {
+                         "id":  "veg-aa2",
+                         "hash":  "188737332757c095fc15f3ae6db06a92a8d9906ebb5fb6c0ce1bd9e2a4e08134"
+                     },
+                     {
+                         "id":  "veg-ab1",
+                         "hash":  "9b462d33fa52342e76a8e99bf190410ba22e298387352b990c14556c399bcdf9"
+                     },
+                     {
+                         "id":  "veg-ab2",
+                         "hash":  "cb2fdabb52e632d8aec9505fdba31d78855bb012d721e30668c7769417c2cc16"
+                     },
+                     {
+                         "id":  "veg-ac1",
+                         "hash":  "66b695870a81a915e2ea49b035cd2401bc11fa60305c9f8c1ce1829d89de084e"
+                     },
+                     {
+                         "id":  "veg-ac2",
+                         "hash":  "7561d7a1609a63fb71605842045952e9e483550ef4c925a1df351dd86667c1d0"
+                     },
+                     {
+                         "id":  "veg-ad1",
+                         "hash":  "6821fb95c26bf41820fa43cbb033e0bb066007fe23e93fcfaa1e98c2496ad0ea"
+                     },
+                     {
+                         "id":  "veg-ad2",
+                         "hash":  "bc76c37d1dba5bff7c97688ed0f34cf7b2cf2a93fb7dd8783e16949fc971835c"
+                     },
+                     {
+                         "id":  "seafood-a1",
+                         "hash":  "ec926de2da233814c2b83496960e4f496fce75a7a39c520fe6a82f41bce8a09f"
+                     },
+                     {
+                         "id":  "seafood-a2",
+                         "hash":  "50adf4542825eba1ae2b1827bea088ac59c5ef1b59de702922d143fe22443112"
+                     },
+                     {
+                         "id":  "seafood-b1",
+                         "hash":  "25c047f073e3cae6e24be2cc8669d86e0468ce642185374d9b747d1df9dbb78f"
+                     },
+                     {
+                         "id":  "seafood-b2",
+                         "hash":  "dd90e32c07df44f2752e14aebaf5d052688be99d4f0cb8d82cb8a638fa8bf87a"
+                     },
+                     {
+                         "id":  "seafood-c1",
+                         "hash":  "0305cfcc52cd63111da3f8b3745f7c53991aa21f4594ed1e49fbd37613461dea"
+                     },
+                     {
+                         "id":  "seafood-c2",
+                         "hash":  "f57018bb1be8faac05d0cb60f3fdce64c0d230a6aeabf4a8a60d560885ba9c7e"
+                     },
+                     {
+                         "id":  "seafood-d1",
+                         "hash":  "23d3a5fc33d2a059784769d730ad46086791985e902d64eab2d57eef6f375cad"
+                     },
+                     {
+                         "id":  "seafood-d2",
+                         "hash":  "7166dde89f6d0d301f3f22e14d80a2280abdda9c3f6fbda56abf6ef4726901f8"
+                     },
+                     {
+                         "id":  "seafood-e1",
+                         "hash":  "0988f61d7ddf534b2f4da7eaa7afe1355bed25b7a9b6829d5d5b87b18d6461be"
+                     },
+                     {
+                         "id":  "seafood-e2",
+                         "hash":  "01e59e69496ba2c5529c6c7617c14a68a3658e74bb99768add2a0c876a0e2622"
+                     },
+                     {
+                         "id":  "seafood-f1",
+                         "hash":  "926ce28c23389dcef6ccc8b1dcde1475fbd8eb631c6219be27e3179844ca3a6c"
+                     },
+                     {
+                         "id":  "seafood-f2",
+                         "hash":  "df15f7b63218262db30cf2e6504adf125b8ea1c6663b6902931fb29caa633131"
+                     },
+                     {
+                         "id":  "seafood-g1",
+                         "hash":  "6d74850d21c6bf46009180127c1b486087767b9a1887550dd887a5c8df212324"
+                     },
+                     {
+                         "id":  "seafood-g2",
+                         "hash":  "b571c90913682f456ca98630ecd9738a5a4c7d70ae53659318e9fcaad6907dd7"
+                     },
+                     {
+                         "id":  "seafood-h1",
+                         "hash":  "d3abe27167b5ac9d9b073a51e29767c01a80875d584f01206d42aaa6faa5bfb0"
+                     },
+                     {
+                         "id":  "seafood-h2",
+                         "hash":  "228ed208b5e07dd954e164dc2d982dfcfe89b10c462d438c836be959c2fac301"
+                     },
+                     {
+                         "id":  "seafood-i1",
+                         "hash":  "170e20bf982b64224a59df41fe652e1820c80451758aba1674f28c1199bec29d"
+                     },
+                     {
+                         "id":  "seafood-i2",
+                         "hash":  "e396c310204fde13927d7f2037a9314c5cad59580eed190bf25c094e77ae2caa"
+                     },
+                     {
+                         "id":  "seafood-j1",
+                         "hash":  "ff2390b95ae00efb14f8f3e1d4507e2d1709651d02037ec3e121bc83db3fef08"
+                     },
+                     {
+                         "id":  "seafood-j2",
+                         "hash":  "e07096472be2acf8afcdc39df18aa432a5fff7c8a760bd494464b82f3402adbc"
+                     },
+                     {
+                         "id":  "seafood-k1",
+                         "hash":  "e97c1df2d0034d14f094c99542b075835caecef50670543bbd5bd8f42b89dda7"
+                     },
+                     {
+                         "id":  "seafood-k2",
+                         "hash":  "dc4a0b62920a5b0c20ed05cfdc318fbd510844cd1f52086a3865be6afc61c9ce"
+                     },
+                     {
+                         "id":  "seafood-l1",
+                         "hash":  "bd52bd9aa2de856761077b3839a5e678bdb17a615b72de9af276943d32a389fc"
+                     },
+                     {
+                         "id":  "seafood-l2",
+                         "hash":  "68c5fc6abd8965ee53b37e703c119ae109fa7b7402f3c970a3e4da07c5ab2620"
+                     },
+                     {
+                         "id":  "seafood-m1",
+                         "hash":  "fb8ff8ef9b7f734b6591001c266ca99ad8da8c382bbf5a201d5d4423ff74cf28"
+                     },
+                     {
+                         "id":  "seafood-m2",
+                         "hash":  "c4c1f42c4adf7fc13ef514fb0e2e80ebec1896429f4f9f27b0d4900c569a1584"
+                     },
+                     {
+                         "id":  "seafood-n1",
+                         "hash":  "aa2b683a958d3945f24f801963d575e9398c6ae830310c30286b30fae580c51f"
+                     },
+                     {
+                         "id":  "seafood-n2",
+                         "hash":  "4d2fc1f2fce4950fbce4fb4e6b33e32acbd872be6c5f8e827c2373add6bdff65"
+                     },
+                     {
+                         "id":  "seafood-o1",
+                         "hash":  "57fa708a501842c350db48a775c11ec021f176a172b5a0e85de49fca568a1663"
+                     },
+                     {
+                         "id":  "seafood-o2",
+                         "hash":  "7e2516d99e94ed086dec315927b4576927778599a24fc5f5e614aceecf6ce43e"
+                     },
+                     {
+                         "id":  "seafood-p1",
+                         "hash":  "008ed02deefefc956a9e03576ee56f1a020f83998f1050262c3a66423ff15f09"
+                     },
+                     {
+                         "id":  "seafood-p2",
+                         "hash":  "fc80609df2b1660dcd7c0afeb2a75cb6a919b33163fec91703052b24e453fe3b"
+                     },
+                     {
+                         "id":  "seafood-q1",
+                         "hash":  "ce7fac3aacd4a8384c4895ecdbf7e08ac85a375620f25be8ff3081be7e9be8f9"
+                     },
+                     {
+                         "id":  "seafood-q2",
+                         "hash":  "79b9dad2698e7eea92c3edc4087cf07b6a365043e60c88922b5bebd0116af6ba"
+                     },
+                     {
+                         "id":  "seafood-r1",
+                         "hash":  "40b32d68ebef64c25defd0bed0fbed560f42f17e99c44d7a84806bb1f0d96d57"
+                     },
+                     {
+                         "id":  "seafood-r2",
+                         "hash":  "9e3688d64835db91e09f0b3baa55bbd56083ae5d248e4ff124f7cecfe8250d87"
+                     },
+                     {
+                         "id":  "seafood-s1",
+                         "hash":  "6bf0d54f5ea79ceb6b7228019198dc3f49b9f11409a5af954350ef15b9f16ab3"
+                     },
+                     {
+                         "id":  "seafood-s2",
+                         "hash":  "7614200ccfe0f23409c21db33dcf2e43c753b8ce3784dbc2f6e6342d56c6572c"
+                     },
+                     {
+                         "id":  "seafood-t1",
+                         "hash":  "57e9603ca5fc28bce78585f6eb126b92d53a81465d0680e43e465b21964835df"
+                     },
+                     {
+                         "id":  "seafood-t2",
+                         "hash":  "76a866569cb6d1d45740489cb294cac54d5fe2d26d20963976c74b36866d9dfc"
+                     },
+                     {
+                         "id":  "seafood-u1",
+                         "hash":  "3fc87b875a3caf87bbd30354dbbcc21cd9470543f95fdcdb7e8f9f3f4ced39ad"
+                     },
+                     {
+                         "id":  "seafood-u2",
+                         "hash":  "67aa8d31ba2d2e16a500ec150bfeb4c900f59ce46098943772eead51b011b111"
+                     },
+                     {
+                         "id":  "seafood-v1",
+                         "hash":  "b7a7c3d2186b661cef7a05d7eb94f00b09090696cacabef58d2f1ff646f23396"
+                     },
+                     {
+                         "id":  "seafood-v2",
+                         "hash":  "5708f1cbc82550b3274d0a4ac670ef403651013a5ef9245ff15d93fb4dff7636"
+                     },
+                     {
+                         "id":  "seafood-w1",
+                         "hash":  "e83f52dbe34b7a9ca5ff0024dc6bb5b1e359f0b189e7c10ed8c6b2570944b4a4"
+                     },
+                     {
+                         "id":  "seafood-w2",
+                         "hash":  "4426d2aee0d795b68e68421a8ac9e393635dfd95418cd8b83bca55a881131561"
+                     },
+                     {
+                         "id":  "seafood-x1",
+                         "hash":  "c462ebb2fa0d07e0ed2cfbbc5b2bda63a0709101e6aae15e489e1075da49bfd7"
+                     },
+                     {
+                         "id":  "seafood-x2",
+                         "hash":  "617a5016f088398810ae5aa15687a6153552bc0f4b53c9a27cc3c7f0a805d041"
+                     },
+                     {
+                         "id":  "soy-a1",
+                         "hash":  "6d7e84dc6bb4bba960fbd95788d4532963dc4857dafcfc9efa344a84d44ccdfd"
+                     },
+                     {
+                         "id":  "soy-a2",
+                         "hash":  "9369c2f615e3b83fad98e0b59fcc5b8bb64e4eca7882f18e5437ad630110bb8f"
+                     },
+                     {
+                         "id":  "soy-b1",
+                         "hash":  "5e826ba6e58e2a8a65847970c95124139cb264640ef48dee80980220a0efa3b1"
+                     },
+                     {
+                         "id":  "soy-b2",
+                         "hash":  "fe9ae99347b49e1fa8b2e975636d8d193103dd4dca9ab740fcf62c3f5b35c086"
+                     },
+                     {
+                         "id":  "soy-c1",
+                         "hash":  "5fd70b19a35e61a4ea95f8ef6b8eeb2f67161cffe2bf8848fe9322946c22c960"
+                     },
+                     {
+                         "id":  "soy-c2",
+                         "hash":  "97f3acfc8e0d0e233db042f7ae9bef34ec5a3b4fec0ac3e081eedbfa155ab739"
+                     },
+                     {
+                         "id":  "soy-d1",
+                         "hash":  "f285b65de5259085f1eb42b00f0168a9bcdaf3142f49e5f29619142bba7fc450"
+                     },
+                     {
+                         "id":  "soy-d2",
+                         "hash":  "79664e75107d87ef41d68e3862c66a27d37b338d1224f0400eabc712198372e0"
+                     },
+                     {
+                         "id":  "soy-e1",
+                         "hash":  "b1c0f731543a7c849c6ed187c4b532e44530129dfbc8fc142e8dbc2040446af4"
+                     },
+                     {
+                         "id":  "soy-e2",
+                         "hash":  "5608483bab98cc36dd54eff7334e8cbc9fac10d9f8bedaf8126bb1577684a097"
+                     },
+                     {
+                         "id":  "soy-f1",
+                         "hash":  "962dbe5161087e6233551504c87c8d642100a90c3e0104bee5522f014905f156"
+                     },
+                     {
+                         "id":  "soy-f2",
+                         "hash":  "7b55ca8af93dcd20f2c96372559720f2f4f4d21d8f21326468afe820323ec967"
+                     },
+                     {
+                         "id":  "soy-g1",
+                         "hash":  "5ad01d0ff97b4d01ecb14b19eb461a0c3078e3f4744ba7992b86e3696f07d2d6"
+                     },
+                     {
+                         "id":  "soy-g2",
+                         "hash":  "fd08ec143c82d667c30643e30a47a9ab5f55e20f353cde6ad33600291f991255"
+                     },
+                     {
+                         "id":  "soy-h1",
+                         "hash":  "5617c5876af01bfa950a98e5cc3af6379da04b373367eaf356b650567034c4b9"
+                     },
+                     {
+                         "id":  "soy-h2",
+                         "hash":  "e7465b8b23317532b61e679115767742283777f8af4d8f2f8272a64366194745"
+                     },
+                     {
+                         "id":  "soy-i1",
+                         "hash":  "a649cf5a22d83b81b148db0b55a3dfa17f24c64a87fd3c4f53c20e5ec99255df"
+                     },
+                     {
+                         "id":  "soy-i2",
+                         "hash":  "77639e42eec30e0c5ae9090e1f2c2090def8bae225b4b2089c1a4a61b6eccb4e"
+                     },
+                     {
+                         "id":  "soy-j1",
+                         "hash":  "d0f7114620cc3a125781a614a6a5e31e47903e16644da1e5ba9eea46d8ff8920"
+                     },
+                     {
+                         "id":  "soy-j2",
+                         "hash":  "a47a4a8223305baffe45d4714a681b4fdbf4a8934c091f40027b0bc399264487"
+                     },
+                     {
+                         "id":  "mushroom-a1",
+                         "hash":  "8719500fb5d3352e18bf86a2635fe01036bfd15238619cb7e588b81498f0f894"
+                     },
+                     {
+                         "id":  "mushroom-a2",
+                         "hash":  "03782f1b31ef245348578386d668cef37bdcaa948a63e48b75433258c8749d36"
+                     },
+                     {
+                         "id":  "mushroom-b1",
+                         "hash":  "47a8a88ca5b3e30bc78f937f15f6b0defbd89b14be4f8774aa874d10df83f9e6"
+                     },
+                     {
+                         "id":  "mushroom-b2",
+                         "hash":  "43a1a8b11ab92b7b78eb40f9a9a57b04e73d3f1c26184069c3ab027ccb092dba"
+                     },
+                     {
+                         "id":  "mushroom-c1",
+                         "hash":  "90a0e39381a82e19ae4f557f338e226a6a583bf53256a56fbfd9ddd384343096"
+                     },
+                     {
+                         "id":  "mushroom-c2",
+                         "hash":  "b7dbe4f0b9d7b6e38b6f30d5f9bd2319c3161ca6fa531f02614ea6e24b1b9878"
+                     },
+                     {
+                         "id":  "mushroom-d1",
+                         "hash":  "edfd478fef9d267c3245083b95daa2de616176108b0223db90e30c3c9c47a1ac"
+                     },
+                     {
+                         "id":  "mushroom-d2",
+                         "hash":  "cba337d57a8fc851fef5908acc0cc75b2934dba80572bce9a1cebdeb2ad3e9d1"
+                     },
+                     {
+                         "id":  "mushroom-e1",
+                         "hash":  "c2e2bdfcaa8ebeff5bcc0391f05a979b9ce660fc1c83d8578dcd3c44910ec6b1"
+                     },
+                     {
+                         "id":  "mushroom-e2",
+                         "hash":  "53cab3488e3004edfbf8e72ef9ec096f2c104f8c859508081cc070e687c68368"
+                     },
+                     {
+                         "id":  "mushroom-f1",
+                         "hash":  "ed5eb83ba09312cad451a1a70032581e2c1ed6a910966719b0a1aabe8cc90986"
+                     },
+                     {
+                         "id":  "mushroom-f2",
+                         "hash":  "d3ceffee958b4ce9c3fbdc81cfeb690dffdb885e9519f6dcf97709b3b65628e9"
+                     },
+                     {
+                         "id":  "mushroom-g1",
+                         "hash":  "0054967a4ab79040cd6776bf681ce538183f80edfcb29137b33c18f2a44c8489"
+                     },
+                     {
+                         "id":  "mushroom-g2",
+                         "hash":  "25895a3d1e8e106d209ef1caf22d7f37ae41b4d259af1a41f24783f96949e9f6"
+                     },
+                     {
+                         "id":  "eggdairy-a1",
+                         "hash":  "945c93e56f12df67d4e7dbfd84440d45fc9b9979fb8645207dc3fd5abfd4dfe8"
+                     },
+                     {
+                         "id":  "eggdairy-b1",
+                         "hash":  "46f3ffd8097dd5c9cd7518bd2c1128318adbf4940db60cf933d887f16d20dc95"
+                     },
+                     {
+                         "id":  "eggdairy-b2",
+                         "hash":  "5540cee4013be9d5cfe5929c5ad3312d3e3674a91c6569a608a582e5f22c57aa"
+                     },
+                     {
+                         "id":  "eggdairy-c1",
+                         "hash":  "afd4f2121a945159185b93062028f3cdce2747840b7c5fc5af1b0cb7f1d28666"
+                     },
+                     {
+                         "id":  "eggdairy-c2",
+                         "hash":  "68f04b2b9136319a443e527c50e51facf2a05b55599975ddbe3787ed4b9f8d41"
+                     },
+                     {
+                         "id":  "eggdairy-d1",
+                         "hash":  "a2306947ab6876d216f97036b39c2e31fcb6467a145e0ef553cefc7baadf0f7b"
+                     },
+                     {
+                         "id":  "eggdairy-d2",
+                         "hash":  "294eea4cda55f11190c6e541ec06696cb5fcbcca903876b6b297b4b7474bcb0e"
+                     },
+                     {
+                         "id":  "eggdairy-e1",
+                         "hash":  "058054d68f35e45e8ef2971ca7ba38705bf75a4852444436e76d2f355b244d27"
+                     },
+                     {
+                         "id":  "eggdairy-e2",
+                         "hash":  "0c81c1d13d3b3b7eb0f9d6031b55e273e57b5e6d48952a6aec46b26db3ce1b22"
+                     },
+                     {
+                         "id":  "eggdairy-f1",
+                         "hash":  "5d2aad466f7acca74ed6ecb835aca270c9cd35cf98cb7c72af65bcbf7fdbcd10"
+                     },
+                     {
+                         "id":  "eggdairy-f2",
+                         "hash":  "60f7796b1b64ba8f773f76e599941e59f8c92d821f94cf5ddf971b6fae7a37dd"
+                     },
+                     {
+                         "id":  "eggdairy-g1",
+                         "hash":  "6b5f0fb67a6bfea17aff9b98fb0a392cce9378c6fccfa9ccc5fd7ec047c4867b"
+                     },
+                     {
+                         "id":  "eggdairy-g2",
+                         "hash":  "be7e10c688147f732d9ba10925d7b8282b998fda6b640748fc56af1807f77a7f"
+                     },
+                     {
+                         "id":  "eggdairy-h1",
+                         "hash":  "e19667ed53eafc723e34cb3692d2642b9dbb14795c4f14252c50a6366664d595"
+                     },
+                     {
+                         "id":  "eggdairy-h2",
+                         "hash":  "692d7c1d46af595ac7014fc7190ec5c75ad289199464b766c3af480ba0c08c28"
+                     },
+                     {
+                         "id":  "eggdairy-i1",
+                         "hash":  "de6d3cf3da97c0ca732b2b18a30a42e3153b20ed7a16cd9f0704ff936a7e415d"
+                     },
+                     {
+                         "id":  "eggdairy-i2",
+                         "hash":  "fffaf929f696f8d411ad1eff599eb33df6fd23e6f1fa7c5011192ba9a82142d1"
+                     },
+                     {
+                         "id":  "eggdairy-j1",
+                         "hash":  "a92b7aa43c871a845c253a3b92d9f42d4e3ea36a3fe9d435461e1658569f1f37"
+                     },
+                     {
+                         "id":  "eggdairy-j2",
+                         "hash":  "7ab4330df741ebc990e3ea4f4f3ebdf288b69c1cdbd3bc7396f8afad18db353a"
+                     },
+                     {
+                         "id":  "nuts-a1",
+                         "hash":  "3984ea1f7b85e6455c90e3fb5b543d02370741a01a7d79dcabb944359127f924"
+                     },
+                     {
+                         "id":  "nuts-a2",
+                         "hash":  "ba1402eb7407af73ee0f975fc3e3ec653766cafbcdac656f87312d6f2b528404"
+                     },
+                     {
+                         "id":  "nuts-b1",
+                         "hash":  "277e829aad46deab4fb4ea198d5c1ee8f4d05dd164b7fae821909fc982e79e7c"
+                     },
+                     {
+                         "id":  "nuts-b2",
+                         "hash":  "c7d009fdaf199fdb50ffd99c7331c51b5e613532994e33296ac796e657b433ba"
+                     },
+                     {
+                         "id":  "nuts-c1",
+                         "hash":  "d4a6b0653be41afc3b9e05bdf204e1544a22edace225284bbd02c573df4b4247"
+                     },
+                     {
+                         "id":  "nuts-c2",
+                         "hash":  "0b851fc2cc9f76a8a87625accb0cb461bd64028b2c13ced5201660bcdd09439d"
+                     },
+                     {
+                         "id":  "nuts-d1",
+                         "hash":  "e58205dcd9461d6b51fd106b8d25a69d8d6a2bf5442263c866ac00f85a58d4e4"
+                     },
+                     {
+                         "id":  "nuts-d2",
+                         "hash":  "12816de1f15179d2907b912f6a35dd57d702f27211aae4a16d94849e9dad3dae"
+                     },
+                     {
+                         "id":  "nuts-e1",
+                         "hash":  "3cabd0eeffbe4c99fe4580e31c30f7b9ebe6aa78bd057738a115f77ca75e58e3"
+                     },
+                     {
+                         "id":  "nuts-e2",
+                         "hash":  "46ddf774e476c68de1544aca606ea81e0bb2f134c2dc3ddea68501dd8d1ecf55"
+                     },
+                     {
+                         "id":  "nuts-f1",
+                         "hash":  "4d38271304e49dbfdd3560901d80da269b19a10397cd9824c89a3dba24061dbb"
+                     },
+                     {
+                         "id":  "nuts-f2",
+                         "hash":  "422e21602874bee12fa88cbdc9fec36ce5a54380fe63b00a88bebf20e581108e"
+                     },
+                     {
+                         "id":  "nuts-g1",
+                         "hash":  "81dfbc3872f079daeb8dfff35a63e0b608a364a197e4842680910e1e848458bb"
+                     },
+                     {
+                         "id":  "nuts-g2",
+                         "hash":  "14b499febd46d92890586da40f9faf44bbcf0bcd903058240dabc1cbab948d6d"
+                     },
+                     {
+                         "id":  "grain-a1",
+                         "hash":  "b8ac1b42fc367ab00e58c22d2f9da7c4fc0c005d2cfb8654b46e73f181c3d52f"
+                     },
+                     {
+                         "id":  "grain-a2",
+                         "hash":  "3c6e9f60bb8bf41d6e33c8a6151ccf0e5d1e8a284020efdf24508d96de81705d"
+                     },
+                     {
+                         "id":  "grain-b1",
+                         "hash":  "415c438c1bfb4e7c5c1f431cd59b165f452911f8e823cceab3917b1704944268"
+                     },
+                     {
+                         "id":  "grain-b2",
+                         "hash":  "14bca2e9f85048dff324b93a51c3da1f394fecda466e7d8ad11d1d489504b50d"
+                     },
+                     {
+                         "id":  "grain-c1",
+                         "hash":  "34a5f4348bb467a74eeb520e6664d29d5095698b0253ac5842a688dafd9546bc"
+                     },
+                     {
+                         "id":  "grain-c2",
+                         "hash":  "c3e2c09377f9eea1e205b4f8858ef6cccb47c0c1f96dc1e63db1731e5900c1f8"
+                     },
+                     {
+                         "id":  "grain-d1",
+                         "hash":  "7c3ea659e0db600499289ec37ff80a95ca3d2d0a650cf563d8dd755a13853189"
+                     },
+                     {
+                         "id":  "grain-d2",
+                         "hash":  "e5601b004531ddb120debb764c81a0cd1e07da50b849ec7da18814043ef3e1e3"
+                     },
+                     {
+                         "id":  "grain-e1",
+                         "hash":  "07fa17f806a049693aebe44ea0f86c47712a268645242544ef496e432d1d2d82"
+                     },
+                     {
+                         "id":  "grain-e2",
+                         "hash":  "b9c54ae5a8fa243ff639588fb597a0127a8f9e65ae64b142184c6c52cfdb7324"
+                     },
+                     {
+                         "id":  "grain-f1",
+                         "hash":  "e07d6c3dbc3e1be04d437936441541d6bf5eaa6fbed7259d09cc1f679f8e1e41"
+                     },
+                     {
+                         "id":  "grain-f2",
+                         "hash":  "85eeed65b9b052535e0272cd89079e8e0df75b5d828138bde2f7384b4b2ebff7"
+                     },
+                     {
+                         "id":  "grain-g1",
+                         "hash":  "d2ab409b2c48488e368890d068a1b0b0010975039b69057c7c53bb68cb267bf6"
+                     },
+                     {
+                         "id":  "grain-g2",
+                         "hash":  "d1a78ce7ec5eeedcc1cf7cdf57d59b4b4d58738788b22f0a10f278868e6f2184"
+                     },
+                     {
+                         "id":  "grain-h1",
+                         "hash":  "aba12c1cc286a7d0a1b7fb243b256af947250837362d2a406f66641404226040"
+                     },
+                     {
+                         "id":  "grain-h2",
+                         "hash":  "23310c0889d24faf2e40c23abe2d890d294378149026f5cc5c6f5c2f6339a46b"
+                     },
+                     {
+                         "id":  "grain-i1",
+                         "hash":  "da0f91a19da7df0bbae55f9b7864b360892104786603eb37484a04475cf60664"
+                     },
+                     {
+                         "id":  "grain-i2",
+                         "hash":  "3ca33aa6e5e5236b0231368e3ab98c132b839878b627c5ee1b60dd7510dc4332"
+                     },
+                     {
+                         "id":  "grain-j1",
+                         "hash":  "2cb9937914b2fd0ee6dbc06cbfd017c66e659fd550d4971e118d4af4e5828876"
+                     },
+                     {
+                         "id":  "grain-j2",
+                         "hash":  "3ff7ad663b04955d9f65c315d7b7d972f448a2ac9f84e15cbfbabd4b94c9efcc"
+                     },
+                     {
+                         "id":  "grain-k1",
+                         "hash":  "6667f707fe25fbe13035734e8099b2fbfdad69290ecf448623d5f834df2bacb2"
+                     },
+                     {
+                         "id":  "grain-k2",
+                         "hash":  "2013440ffa545c7bc7adc8ca5830b3fce9145e1eb16972669200db26a31db0ee"
+                     },
+                     {
+                         "id":  "grain-l1",
+                         "hash":  "d942d13f478ff1afc749aa13ecc3fc68a655b9758315fd6e198d9fc75e2703cc"
+                     },
+                     {
+                         "id":  "grain-l2",
+                         "hash":  "2c3bdcf097cbdc26ee74cd724845a4accbb28bba1ba9529fe92af2149eedff2c"
+                     },
+                     {
+                         "id":  "grain-m1",
+                         "hash":  "18a7934a953608aad76b456ffd1201b555bc5f70d65129d635a3a05ce47c6aae"
+                     },
+                     {
+                         "id":  "grain-m2",
+                         "hash":  "63cccb812d27d8e164fa162225d7ba0dc77ad1ccb223f779f9b710eb0b71a1fa"
+                     },
+                     {
+                         "id":  "grain-n1",
+                         "hash":  "f3194cb7485aeec35e478850495b8072d49cc3bf86ad3221eb6fed8236abafa6"
+                     },
+                     {
+                         "id":  "grain-n2",
+                         "hash":  "640c9c962da887b87b3422e7b30d8b189b3652b163d449492393ff1cea769ef5"
+                     },
+                     {
+                         "id":  "grain-o1",
+                         "hash":  "7a137289464a6de24f0f091ff48975eb4cbed6fd77f214b77340118b92548e54"
+                     },
+                     {
+                         "id":  "grain-o2",
+                         "hash":  "19917a0cde303544398ab8eea8e66572b14c29e761ef731e7be64384760df234"
+                     },
+                     {
+                         "id":  "grain-p1",
+                         "hash":  "cd269a005bddd8f1c112d8f3a11dd2aebbbf01a04fd63bb4c19b3493af74e705"
+                     },
+                     {
+                         "id":  "grain-p2",
+                         "hash":  "7dd1ac111b102436a6ca2d17d69fc878e37a5616ee52d994c1b5337f68f0f11a"
+                     },
+                     {
+                         "id":  "grain-q1",
+                         "hash":  "059866283e492ffc203de71b407a15cf9d3c39a501974a686d1ab85335da08c1"
+                     },
+                     {
+                         "id":  "grain-q2",
+                         "hash":  "d50afaba6f1954219692758065d39a4b5e8d3e026868d6e13b55dbd649ef7a1b"
+                     },
+                     {
+                         "id":  "grain-r1",
+                         "hash":  "6588281827001dffbe74f81e98b242d680b2a0043cc295cc4c48d9cc75a014e5"
+                     },
+                     {
+                         "id":  "grain-r2",
+                         "hash":  "7ec95bf38751be4685d3273c57199a8dc8b44a0141599133d68adbb1b8976709"
+                     },
+                     {
+                         "id":  "seaweed-a1",
+                         "hash":  "900138bd408a3e17b708650ad6d024a1a64460806c94b070d234032d4a644cb4"
+                     },
+                     {
+                         "id":  "seaweed-a2",
+                         "hash":  "db5cf0dd147e1641331425eee16e6999b4f99f61a46811fa626a39803d113418"
+                     },
+                     {
+                         "id":  "seaweed-b1",
+                         "hash":  "2a654a6d30fcb093466a880138c8f799422c3e81d60e78307a43c7ab7bb475bf"
+                     },
+                     {
+                         "id":  "seaweed-b2",
+                         "hash":  "3a6e8f900f848e0453759b3c4a17f38435590d993ae688e5de4fdd0e5e077825"
+                     },
+                     {
+                         "id":  "seaweed-c1",
+                         "hash":  "8d5213a80a42bdaadd6a9fdbcd02c33628bea6dd9debc0bdf168edbc121c9aef"
+                     },
+                     {
+                         "id":  "seaweed-c2",
+                         "hash":  "a566c22a84573aabe9ba4537a5b62239c6bd13769f6e59271d2288495e83cd0e"
+                     },
+                     {
+                         "id":  "seaweed-d1",
+                         "hash":  "539107da7a9569b24d9c18dd78390f54a6e2fc3d3f54316b47013f6222fc7027"
+                     },
+                     {
+                         "id":  "seaweed-d2",
+                         "hash":  "5d0267433f3894b5c18817d414669cc8597e5f9ef84c149034722b080bb48393"
+                     },
+                     {
+                         "id":  "seaweed-e1",
+                         "hash":  "bab9a3ed93f7bce3d2820b7c33da8fa36e9868b54c8c382767dd27a864910347"
+                     },
+                     {
+                         "id":  "seaweed-e2",
+                         "hash":  "edfb0d722a5f6aa119e318c408f53ad968f23533e3fbe8f94ccbb0d0c6968bbe"
+                     },
+                     {
+                         "id":  "fishcake-a1",
+                         "hash":  "03f5c7ae5718b3eb8795bacb8e3cd0a10b49a6ddfdcef0e02a17946b5d0fc499"
+                     },
+                     {
+                         "id":  "fishcake-a2",
+                         "hash":  "a13291b237dced0a1ef1715e389a7d77a63c25ee2c9bb3510ccc7f2bf7c3ea52"
+                     },
+                     {
+                         "id":  "fishcake-b1",
+                         "hash":  "aef8d9f57362bcb0c4b32879c0f75b4e7d17c479c7ecefb9988d90f6a227ba60"
+                     },
+                     {
+                         "id":  "fishcake-b2",
+                         "hash":  "4c9efb78fccffaa32b8bfb5337873264ab7efc335fde9921c49144aad64860ac"
+                     },
+                     {
+                         "id":  "fishcake-c1",
+                         "hash":  "dcdbf5d635a9a6fe4013dd6dc7fae44b11d6d875bda22e441bb7e34e3b6e2793"
+                     },
+                     {
+                         "id":  "fishcake-c2",
+                         "hash":  "4510290462c5cd4ec7fa109b8db01177781144749fe0d883973c54ad5952563b"
+                     },
+                     {
+                         "id":  "fishcake-d1",
+                         "hash":  "bf3e23d75fcf195784c9314c5b6b9e6823c00d54a8b9f765bbc20910708aeeb2"
+                     },
+                     {
+                         "id":  "fishcake-d2",
+                         "hash":  "c9e4100364d6aeeac48c2f2094f7c4579fdb71fe71304f5ae3b7815e6eed3b52"
+                     }
+                 ],
+    "added":  [
+                  {
+                      "id":  "fruit-a1",
+                      "title":  "バナナのオートミールクッキー",
+                      "imageHash":  "ec7bacd9d115a3c7215244d31f971c5fc5a8b419d8aee43bd82aeaea4433dd75"
+                  },
+                  {
+                      "id":  "fruit-a2",
+                      "title":  "シナモン焼きバナナ",
+                      "imageHash":  "f40b625d3a2d55466aae8fb350dfb4488e7e06ca036847ba9e217d77ca0aa3de"
+                  },
+                  {
+                      "id":  "fruit-b1",
+                      "title":  "レンジで簡単りんごコンポート",
+                      "imageHash":  "18b5cc69ed038ef5b718c3f81a3b0722e5e1d186bd7ac000ad735451320b3d45"
+                  },
+                  {
+                      "id":  "fruit-b2",
+                      "title":  "豚肉とりんごのソテー",
+                      "imageHash":  "84bfa278709555be98f75b0c4817b507654616c73919cb6abf48c8e89ea399a7"
+                  },
+                  {
+                      "id":  "fruit-c1",
+                      "title":  "キウイと小松菜のスムージー",
+                      "imageHash":  "cbaca7193058de80b980d33b3027257a71f0449753d89440e70cd1af69e03d5a"
+                  },
+                  {
+                      "id":  "fruit-c2",
+                      "title":  "キウイと生ハムのサラダ",
+                      "imageHash":  "b3cc317eeb9aab581972aa55e61f6e6b3f68329fb58a2e9e6dc7a7fdc095f2a3"
+                  },
+                  {
+                      "id":  "fruit-d1",
+                      "title":  "みかん入り牛乳寒天",
+                      "imageHash":  "a3d468d722ad2379bf30b295b22963ae4bbc66e0b01a8b61f74f65ad1e92904b"
+                  },
+                  {
+                      "id":  "fruit-d2",
+                      "title":  "みかんとキャベツのサラダ",
+                      "imageHash":  "760090a6e53fd8ec77446103b91001269104a623d8d474df888fd395bc073256"
+                  },
+                  {
+                      "id":  "fruit-e1",
+                      "title":  "オレンジとにんじんのラペ",
+                      "imageHash":  "10cdc34df9c18af9824b24c240f7f144073d1ecc2feff0a7d6b2855b64f711c6"
+                  },
+                  {
+                      "id":  "fruit-e2",
+                      "title":  "オレンジヨーグルトゼリー",
+                      "imageHash":  "6678b88fca4fa6e6e8bb7af89e97be289013cb669426c5367d875e02d9e3c41d"
+                  },
+                  {
+                      "id":  "fruit-f1",
+                      "title":  "いちごのフレンチトースト",
+                      "imageHash":  "e75d10c5488da6d218edddb10cd0b7b7fff34e5a178cdca14a9595c196c60b75"
+                  },
+                  {
+                      "id":  "fruit-f2",
+                      "title":  "いちごヨーグルトムース",
+                      "imageHash":  "dfcdcbb67517faf9ecc7a1c82091dd45c04d989a922d1c887dc81507ed8f0356"
+                  },
+                  {
+                      "id":  "fruit-g1",
+                      "title":  "ブルーベリーヨーグルトスムージー",
+                      "imageHash":  "ad31af463bd3eceb23c8e27f85a9aae49c2fe55174268e268f015f5a69f8d1c6"
+                  },
+                  {
+                      "id":  "fruit-g2",
+                      "title":  "ブルーベリーマフィン",
+                      "imageHash":  "d5f07fc8cf85ba7d9bb63410ad0437c476de57292a9453f66794e4064e9312a1"
+                  },
+                  {
+                      "id":  "fruit-h1",
+                      "title":  "豚肉とパイナップルの炒め物",
+                      "imageHash":  "9747a5559dbd9ad1bff56108f809f324e5020aaeddb191df484f8f13bbefbfed"
+                  },
+                  {
+                      "id":  "fruit-h2",
+                      "title":  "パイナップルコールスロー",
+                      "imageHash":  "fce4d5ada0135e51c8abbf7be4dca6760926da1c2d5abb82b965eb07fd43d3ac"
+                  },
+                  {
+                      "id":  "fruit-i1",
+                      "title":  "果肉入りぶどうゼリー",
+                      "imageHash":  "1d3bbd1bde47b3dc838eba6c404d24ab9a88ed9291dafc8c9226ebf150d8b122"
+                  },
+                  {
+                      "id":  "fruit-i2",
+                      "title":  "ぶどうとチーズのサラダ",
+                      "imageHash":  "4c043bf5c1006751773665315ddbc01d034d72fc61807e8daefd5579dfa4d194"
+                  },
+                  {
+                      "id":  "fruit-j1",
+                      "title":  "グレープフルーツとえびのサラダ",
+                      "imageHash":  "5b32457acf8209b00b3408a7f44630c59deed1fd5cb9c9656318f5a63acd035e"
+                  },
+                  {
+                      "id":  "fruit-j2",
+                      "title":  "はちみつグレープフルーツマリネ",
+                      "imageHash":  "dd7b27a795789301134168f33ec1016053456ddabd3d4e38eb274c61075145cd"
+                  },
+                  {
+                      "id":  "fruit-k1",
+                      "title":  "アボカドとツナのわさび醤油丼",
+                      "imageHash":  "684c9ede7e31d0a5fb95f0c358884c7c4fa55df17781011ad41ef835ecb75dc6"
+                  },
+                  {
+                      "id":  "fruit-k2",
+                      "title":  "アボカドのツナチーズグラタン",
+                      "imageHash":  "f256d67563084e5e24b6813e7381e7cb7c06b13c24cbd7197fb98476ffae2b20"
+                  },
+                  {
+                      "id":  "fruit-l1",
+                      "title":  "鶏むね肉の塩レモン焼き",
+                      "imageHash":  "ac0f725f1e58b0da07d7b48e976348c45974cf53d0baf42092959fd3f3c5b752"
+                  },
+                  {
+                      "id":  "fruit-l2",
+                      "title":  "しっとりレモンケーキ",
+                      "imageHash":  "156eea6f49fc37cd318c1328e1de797439208a927cae27d142bcb8038796f641"
+                  },
+                  {
+                      "id":  "seasoning-a1",
+                      "title":  "ハニーマスタードチキン",
+                      "imageHash":  "7517e991e96ce8669b15959421ae173f2d63b9ebc3557ceff7de48086f9b8447"
+                  },
+                  {
+                      "id":  "seasoning-a2",
+                      "title":  "さつまいもとコーンのはちみつバター炒め",
+                      "imageHash":  "58bbac67cd69a19f278c296da796776d93ffaf70432489a57231e1b10604b5ad"
+                  },
+                  {
+                      "id":  "seasoning-b1",
+                      "title":  "トマトのブルスケッタ",
+                      "imageHash":  "029cb20daede4dc8ae6b83f6a135baa8daf505dc0c318020b85ca977415f38da"
+                  },
+                  {
+                      "id":  "seasoning-b2",
+                      "title":  "野菜のオリーブオイルロースト",
+                      "imageHash":  "cb090b1d34c98f83edafb1443e652bef0066c20748c3ad28512e8c71dedc270f"
+                  },
+                  {
+                      "id":  "seasoning-c1",
+                      "title":  "香ばしいごま油のおにぎり",
+                      "imageHash":  "7e6e3e873d30d9e38250e60357d210d8989949c0fbe932e3e924e5425a958af2"
+                  },
+                  {
+                      "id":  "seasoning-c2",
+                      "title":  "豚肉のねぎ塩ごま油だれ",
+                      "imageHash":  "a4f832cab3d09fbdaa6d0d80b435672605c47f366fdf64edab1489aee981cf6a"
+                  },
+                  {
+                      "id":  "seasoning-d1",
+                      "title":  "香ばしい味噌焼きおにぎり",
+                      "imageHash":  "f5bc097858c78eda3e388f86b5b39de713b0d62b29196a60cfd150231fd2a5ac"
+                  },
+                  {
+                      "id":  "seasoning-d2",
+                      "title":  "豚肉の味噌ヨーグルト漬け焼き",
+                      "imageHash":  "76e67079a438cb5e5ed30fa042b390276ba66f125561dfd006efa05ede16ea31"
+                  },
+                  {
+                      "id":  "seasoning-e1",
+                      "title":  "焦がし醤油のバターコーン",
+                      "imageHash":  "fef9dbc6c2a091215a4010c82c52048ca03db3a2a86e3748351e1437f6c024fe"
+                  },
+                  {
+                      "id":  "seasoning-e2",
+                      "title":  "大根とオクラの醤油漬け",
+                      "imageHash":  "64bbfa447f28c8174a97f7e38482223d1462972539ffed85385dea4403612b83"
+                  }
+              ],
+    "held":  [
+
+             ],
+    "mappings":  [
+                     {
+                         "recipe":  "fruit-a1",
+                         "sourceName":  "バナナ",
+                         "foodId":  "027",
+                         "name":  "バナナ",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-a1",
+                         "sourceName":  "オートミール",
+                         "foodId":  "017",
+                         "name":  "オートミール",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-a1",
+                         "sourceName":  "薄力粉",
+                         "foodId":  null,
+                         "name":  "薄力粉",
+                         "grams":  20,
+                         "basis":  "薄力粉:01015"
+                     },
+                     {
+                         "recipe":  "fruit-a1",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  14,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-a1",
+                         "sourceName":  "シナモン",
+                         "foodId":  null,
+                         "name":  "シナモン",
+                         "grams":  0.1,
+                         "basis":  "シナモン:17067"
+                     },
+                     {
+                         "recipe":  "fruit-a2",
+                         "sourceName":  "バナナ",
+                         "foodId":  "027",
+                         "name":  "バナナ",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-a2",
+                         "sourceName":  "バター",
+                         "foodId":  null,
+                         "name":  "バター",
+                         "grams":  5,
+                         "basis":  "バター:14017"
+                     },
+                     {
+                         "recipe":  "fruit-a2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  3,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-a2",
+                         "sourceName":  "シナモン",
+                         "foodId":  null,
+                         "name":  "シナモン",
+                         "grams":  0.1,
+                         "basis":  "シナモン:17067"
+                     },
+                     {
+                         "recipe":  "fruit-b1",
+                         "sourceName":  "りんご",
+                         "foodId":  "028",
+                         "name":  "りんご",
+                         "grams":  200,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-b1",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  9,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-b1",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  5,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-b1",
+                         "sourceName":  "シナモン",
+                         "foodId":  null,
+                         "name":  "シナモン",
+                         "grams":  0.1,
+                         "basis":  "シナモン:17067"
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "豚こま切れ肉",
+                         "foodId":  null,
+                         "name":  "豚こま切れ肉",
+                         "grams":  160,
+                         "basis":  "豚こま切れ肉"
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "りんご",
+                         "foodId":  "028",
+                         "name":  "りんご",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "玉ねぎ",
+                         "foodId":  "023",
+                         "name":  "たまねぎ",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "しょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  12,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "みりん",
+                         "foodId":  null,
+                         "name":  "みりん",
+                         "grams":  12,
+                         "basis":  "みりん"
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "サラダ油",
+                         "foodId":  null,
+                         "name":  "サラダ油",
+                         "grams":  4,
+                         "basis":  "サラダ油"
+                     },
+                     {
+                         "recipe":  "fruit-b2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-c1",
+                         "sourceName":  "キウイ",
+                         "foodId":  "125",
+                         "name":  "キウイフルーツ",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c1",
+                         "sourceName":  "小松菜",
+                         "foodId":  "025",
+                         "name":  "小松菜",
+                         "grams":  40,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c1",
+                         "sourceName":  "プレーンヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c1",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  103,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c1",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  7,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "キウイ",
+                         "foodId":  "125",
+                         "name":  "キウイフルーツ",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "生ハム",
+                         "foodId":  null,
+                         "name":  "生ハム",
+                         "grams":  30,
+                         "basis":  "生ハム:11181"
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "リーフレタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  5,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-c2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-d1",
+                         "sourceName":  "みかん缶または生のみかん",
+                         "foodId":  "126",
+                         "name":  "みかん",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-d1",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  309,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-d1",
+                         "sourceName":  "水",
+                         "foodId":  null,
+                         "name":  "水",
+                         "grams":  150,
+                         "basis":  "水"
+                     },
+                     {
+                         "recipe":  "fruit-d1",
+                         "sourceName":  "粉寒天",
+                         "foodId":  null,
+                         "name":  "粉寒天",
+                         "grams":  2,
+                         "basis":  "粉寒天:09049"
+                     },
+                     {
+                         "recipe":  "fruit-d1",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  30,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "みかん",
+                         "foodId":  "126",
+                         "name":  "みかん",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "キャベツ",
+                         "foodId":  "019",
+                         "name":  "キャベツ",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "酢",
+                         "foodId":  null,
+                         "name":  "酢",
+                         "grams":  5,
+                         "basis":  "酢"
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-d2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "オレンジ",
+                         "foodId":  "127",
+                         "name":  "オレンジ",
+                         "grams":  150,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "にんじん",
+                         "foodId":  "022",
+                         "name":  "にんじん",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  8,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "酢",
+                         "foodId":  null,
+                         "name":  "酢",
+                         "grams":  10,
+                         "basis":  "酢"
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  7,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-e1",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "オレンジジュース（100%）",
+                         "foodId":  null,
+                         "name":  "オレンジジュース（100%）",
+                         "grams":  100,
+                         "basis":  "オレンジジュース（100%）:07042"
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "プレーンヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  9,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "粉ゼラチン",
+                         "foodId":  null,
+                         "name":  "粉ゼラチン",
+                         "grams":  5,
+                         "basis":  "粉ゼラチン:11198"
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "水",
+                         "foodId":  null,
+                         "name":  "水",
+                         "grams":  30,
+                         "basis":  "水"
+                     },
+                     {
+                         "recipe":  "fruit-e2",
+                         "sourceName":  "オレンジ",
+                         "foodId":  "127",
+                         "name":  "オレンジ",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "食パン6枚切り",
+                         "foodId":  "016",
+                         "name":  "食パン",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "卵",
+                         "foodId":  "006",
+                         "name":  "鶏卵（全卵）",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  123.60000000000001,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  9,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "バター",
+                         "foodId":  null,
+                         "name":  "バター",
+                         "grams":  10,
+                         "basis":  "バター:14017"
+                     },
+                     {
+                         "recipe":  "fruit-f1",
+                         "sourceName":  "いちご",
+                         "foodId":  "128",
+                         "name":  "いちご",
+                         "grams":  90,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "いちご",
+                         "foodId":  "128",
+                         "name":  "いちご",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "プレーンヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  51.5,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  9,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "粉ゼラチン",
+                         "foodId":  null,
+                         "name":  "粉ゼラチン",
+                         "grams":  5,
+                         "basis":  "粉ゼラチン:11198"
+                     },
+                     {
+                         "recipe":  "fruit-f2",
+                         "sourceName":  "水",
+                         "foodId":  null,
+                         "name":  "水",
+                         "grams":  30,
+                         "basis":  "水"
+                     },
+                     {
+                         "recipe":  "fruit-g1",
+                         "sourceName":  "冷凍ブルーベリー",
+                         "foodId":  "129",
+                         "name":  "ブルーベリー",
+                         "grams":  70,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g1",
+                         "sourceName":  "プレーンヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g1",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  103,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g1",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  14,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "ホットケーキミックス",
+                         "foodId":  null,
+                         "name":  "ホットケーキミックス",
+                         "grams":  150,
+                         "basis":  "ホットケーキミックス:01024"
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "卵",
+                         "foodId":  "006",
+                         "name":  "鶏卵（全卵）",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "牛乳",
+                         "foodId":  "010",
+                         "name":  "普通牛乳",
+                         "grams":  82.4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "サラダ油",
+                         "foodId":  null,
+                         "name":  "サラダ油",
+                         "grams":  24,
+                         "basis":  "サラダ油"
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "ブルーベリー",
+                         "foodId":  "129",
+                         "name":  "ブルーベリー",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-g2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  9,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "豚こま切れ肉",
+                         "foodId":  null,
+                         "name":  "豚こま切れ肉",
+                         "grams":  180,
+                         "basis":  "豚こま切れ肉"
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "パイナップル",
+                         "foodId":  "130",
+                         "name":  "パイナップル",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "玉ねぎ",
+                         "foodId":  "023",
+                         "name":  "たまねぎ",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "ピーマン",
+                         "foodId":  "089",
+                         "name":  "ピーマン",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "赤パプリカ",
+                         "foodId":  "090",
+                         "name":  "赤パプリカ",
+                         "grams":  40,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "しょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  18,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "みりん",
+                         "foodId":  null,
+                         "name":  "みりん",
+                         "grams":  18,
+                         "basis":  "みりん"
+                     },
+                     {
+                         "recipe":  "fruit-h1",
+                         "sourceName":  "バター",
+                         "foodId":  null,
+                         "name":  "バター",
+                         "grams":  5,
+                         "basis":  "バター:14017"
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "キャベツ",
+                         "foodId":  "019",
+                         "name":  "キャベツ",
+                         "grams":  150,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "パイナップル",
+                         "foodId":  "130",
+                         "name":  "パイナップル",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "にんじん",
+                         "foodId":  "022",
+                         "name":  "にんじん",
+                         "grams":  20,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "マヨネーズ",
+                         "foodId":  null,
+                         "name":  "マヨネーズ",
+                         "grams":  12,
+                         "basis":  "マヨネーズ"
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "酢",
+                         "foodId":  null,
+                         "name":  "酢",
+                         "grams":  5,
+                         "basis":  "酢"
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-h2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "ぶどう",
+                         "foodId":  "131",
+                         "name":  "ぶどう",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "ぶどうジュース",
+                         "foodId":  null,
+                         "name":  "ぶどうジュース",
+                         "grams":  180,
+                         "basis":  "ぶどうジュース:07118"
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "ゼラチン",
+                         "foodId":  null,
+                         "name":  "ゼラチン",
+                         "grams":  5,
+                         "basis":  "ゼラチン:11198"
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "水",
+                         "foodId":  null,
+                         "name":  "水",
+                         "grams":  30,
+                         "basis":  "水"
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  6,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-i1",
+                         "sourceName":  "ミント",
+                         "foodId":  null,
+                         "name":  "ミント",
+                         "grams":  1,
+                         "basis":  "ミント"
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "ぶどう",
+                         "foodId":  "131",
+                         "name":  "ぶどう",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "レタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "プロセスチーズ",
+                         "foodId":  "071",
+                         "name":  "プロセスチーズ",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  6,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-i2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "グレープフルーツ",
+                         "foodId":  "132",
+                         "name":  "グレープフルーツ",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "えび",
+                         "foodId":  null,
+                         "name":  "えび",
+                         "grams":  80,
+                         "basis":  "えび"
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "レタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  5,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-j1",
+                         "sourceName":  "パセリ",
+                         "foodId":  null,
+                         "name":  "パセリ",
+                         "grams":  1,
+                         "basis":  "パセリ:06239"
+                     },
+                     {
+                         "recipe":  "fruit-j2",
+                         "sourceName":  "グレープフルーツ",
+                         "foodId":  "132",
+                         "name":  "グレープフルーツ",
+                         "grams":  150,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-j2",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  8,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-j2",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  3,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-j2",
+                         "sourceName":  "ミント",
+                         "foodId":  null,
+                         "name":  "ミント",
+                         "grams":  1,
+                         "basis":  "ミント"
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "アボカド",
+                         "foodId":  "133",
+                         "name":  "アボカド",
+                         "grams":  70,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "ツナ水煮（汁切り）",
+                         "foodId":  "014",
+                         "name":  "ツナ水煮缶",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "ご飯（炊飯後）",
+                         "foodId":  "015",
+                         "name":  "白米",
+                         "grams":  150,
+                         "basis":  "ご飯（炊飯後）:01088"
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "しょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  6,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "わさび",
+                         "foodId":  null,
+                         "name":  "わさび",
+                         "grams":  2,
+                         "basis":  "わさび:17081"
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  4,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-k1",
+                         "sourceName":  "焼きのり",
+                         "foodId":  "136",
+                         "name":  "焼きのり",
+                         "grams":  1,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k2",
+                         "sourceName":  "アボカド",
+                         "foodId":  "133",
+                         "name":  "アボカド",
+                         "grams":  90,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k2",
+                         "sourceName":  "ツナ水煮（汁切り）",
+                         "foodId":  "014",
+                         "name":  "ツナ水煮缶",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k2",
+                         "sourceName":  "ピザ用チーズ",
+                         "foodId":  null,
+                         "name":  "ピザ用チーズ",
+                         "grams":  25,
+                         "basis":  "ピザ用チーズ:13036"
+                     },
+                     {
+                         "recipe":  "fruit-k2",
+                         "sourceName":  "無糖ヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-k2",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.1,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "鶏むね肉（皮なし）",
+                         "foodId":  "001",
+                         "name":  "鶏むね肉（皮なし）",
+                         "grams":  150,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  15,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "レモン",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  15,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.7,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "こしょう",
+                         "foodId":  null,
+                         "name":  "こしょう",
+                         "grams":  0.2,
+                         "basis":  "こしょう:17065"
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  5,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-l1",
+                         "sourceName":  "レタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  30,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "薄力粉",
+                         "foodId":  null,
+                         "name":  "薄力粉",
+                         "grams":  120,
+                         "basis":  "薄力粉:01015"
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "卵",
+                         "foodId":  "006",
+                         "name":  "鶏卵（全卵）",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "バター（無塩）",
+                         "foodId":  null,
+                         "name":  "バター（無塩）",
+                         "grams":  60,
+                         "basis":  "バター（無塩）:14018"
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  65,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  25,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "fruit-l2",
+                         "sourceName":  "ベーキングパウダー",
+                         "foodId":  null,
+                         "name":  "ベーキングパウダー",
+                         "grams":  4,
+                         "basis":  "ベーキングパウダー:17084"
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "鶏もも肉（皮なし）",
+                         "foodId":  "032",
+                         "name":  "鶏もも肉（皮なし）",
+                         "grams":  150,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  10,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "粒マスタード",
+                         "foodId":  null,
+                         "name":  "粒マスタード",
+                         "grams":  10,
+                         "basis":  "粒マスタード"
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  4,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "レタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "ミニトマト",
+                         "foodId":  "084",
+                         "name":  "ミニトマト",
+                         "grams":  30,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "seasoning-a1",
+                         "sourceName":  "黒こしょう",
+                         "foodId":  null,
+                         "name":  "黒こしょう",
+                         "grams":  0.1,
+                         "basis":  "黒こしょう:17063"
+                     },
+                     {
+                         "recipe":  "seasoning-a2",
+                         "sourceName":  "さつまいも",
+                         "foodId":  "120",
+                         "name":  "さつまいも",
+                         "grams":  100,
+                         "basis":  "さつまいも:02045"
+                     },
+                     {
+                         "recipe":  "seasoning-a2",
+                         "sourceName":  "冷凍コーン",
+                         "foodId":  "103",
+                         "name":  "スイートコーン",
+                         "grams":  40,
+                         "basis":  "冷凍コーン:06178"
+                     },
+                     {
+                         "recipe":  "seasoning-a2",
+                         "sourceName":  "有塩バター",
+                         "foodId":  null,
+                         "name":  "有塩バター",
+                         "grams":  5,
+                         "basis":  "有塩バター:14017"
+                     },
+                     {
+                         "recipe":  "seasoning-a2",
+                         "sourceName":  "はちみつ",
+                         "foodId":  "145",
+                         "name":  "はちみつ",
+                         "grams":  7,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-a2",
+                         "sourceName":  "パセリ",
+                         "foodId":  null,
+                         "name":  "パセリ",
+                         "grams":  1,
+                         "basis":  "パセリ:06239"
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "バゲット",
+                         "foodId":  null,
+                         "name":  "バゲット",
+                         "grams":  60,
+                         "basis":  "バゲット:01031"
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "トマト",
+                         "foodId":  "083",
+                         "name":  "トマト",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  7,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "バジル",
+                         "foodId":  null,
+                         "name":  "バジル",
+                         "grams":  2,
+                         "basis":  "バジル:06238"
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "にんにく",
+                         "foodId":  "104",
+                         "name":  "にんにく",
+                         "grams":  2,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.3,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "seasoning-b1",
+                         "sourceName":  "黒こしょう",
+                         "foodId":  null,
+                         "name":  "黒こしょう",
+                         "grams":  0.1,
+                         "basis":  "黒こしょう:17063"
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "西洋かぼちゃ",
+                         "foodId":  "092",
+                         "name":  "西洋かぼちゃ",
+                         "grams":  80,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "ブロッコリー",
+                         "foodId":  "021",
+                         "name":  "ブロッコリー",
+                         "grams":  60,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "赤パプリカ",
+                         "foodId":  "090",
+                         "name":  "赤パプリカ",
+                         "grams":  35,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "黄パプリカ",
+                         "foodId":  null,
+                         "name":  "黄パプリカ",
+                         "grams":  35,
+                         "basis":  "黄パプリカ:06249"
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "たまねぎ",
+                         "foodId":  "023",
+                         "name":  "たまねぎ",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "オリーブオイル",
+                         "foodId":  "146",
+                         "name":  "オリーブオイル",
+                         "grams":  8,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.5,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "seasoning-b2",
+                         "sourceName":  "黒こしょう",
+                         "foodId":  null,
+                         "name":  "黒こしょう",
+                         "grams":  0.2,
+                         "basis":  "黒こしょう:17063"
+                     },
+                     {
+                         "recipe":  "seasoning-c1",
+                         "sourceName":  "白米（炊飯後）",
+                         "foodId":  "015",
+                         "name":  "白米",
+                         "grams":  120,
+                         "basis":  "白米（炊飯後）:01088"
+                     },
+                     {
+                         "recipe":  "seasoning-c1",
+                         "sourceName":  "ごま油",
+                         "foodId":  "147",
+                         "name":  "ごま油",
+                         "grams":  5,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c1",
+                         "sourceName":  "いりごま",
+                         "foodId":  "143",
+                         "name":  "ごま",
+                         "grams":  3,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c1",
+                         "sourceName":  "こいくちしょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  3,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "豚ロース肉",
+                         "foodId":  "004",
+                         "name":  "豚ロース肉",
+                         "grams":  120,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "長ねぎ",
+                         "foodId":  "093",
+                         "name":  "長ねぎ",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "青ねぎ",
+                         "foodId":  null,
+                         "name":  "青ねぎ",
+                         "grams":  5,
+                         "basis":  "青ねぎ"
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "ごま油",
+                         "foodId":  "147",
+                         "name":  "ごま油",
+                         "grams":  6,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "いりごま",
+                         "foodId":  "143",
+                         "name":  "ごま",
+                         "grams":  2,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "レモン汁",
+                         "foodId":  "134",
+                         "name":  "レモン",
+                         "grams":  5,
+                         "basis":  "レモン汁:07156"
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "塩",
+                         "foodId":  null,
+                         "name":  "塩",
+                         "grams":  0.6,
+                         "basis":  "塩"
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "レタス",
+                         "foodId":  "085",
+                         "name":  "レタス",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-c2",
+                         "sourceName":  "ミニトマト",
+                         "foodId":  "084",
+                         "name":  "ミニトマト",
+                         "grams":  30,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d1",
+                         "sourceName":  "白米（炊飯後）",
+                         "foodId":  "015",
+                         "name":  "白米",
+                         "grams":  160,
+                         "basis":  "白米（炊飯後）:01088"
+                     },
+                     {
+                         "recipe":  "seasoning-d1",
+                         "sourceName":  "米みそ",
+                         "foodId":  "148",
+                         "name":  "米みそ",
+                         "grams":  9,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d1",
+                         "sourceName":  "みりん",
+                         "foodId":  null,
+                         "name":  "みりん",
+                         "grams":  5,
+                         "basis":  "みりん"
+                     },
+                     {
+                         "recipe":  "seasoning-d1",
+                         "sourceName":  "サラダ油",
+                         "foodId":  null,
+                         "name":  "サラダ油",
+                         "grams":  3,
+                         "basis":  "サラダ油"
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "豚ロース肉",
+                         "foodId":  "004",
+                         "name":  "豚ロース肉",
+                         "grams":  130,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "米みそ",
+                         "foodId":  "148",
+                         "name":  "米みそ",
+                         "grams":  10,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "無糖ヨーグルト",
+                         "foodId":  "011",
+                         "name":  "無糖ヨーグルト",
+                         "grams":  25,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "砂糖",
+                         "foodId":  null,
+                         "name":  "砂糖",
+                         "grams":  3,
+                         "basis":  "砂糖"
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "サラダ油",
+                         "foodId":  null,
+                         "name":  "サラダ油",
+                         "grams":  3,
+                         "basis":  "サラダ油"
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "キャベツ",
+                         "foodId":  "019",
+                         "name":  "キャベツ",
+                         "grams":  40,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-d2",
+                         "sourceName":  "ミニトマト",
+                         "foodId":  "084",
+                         "name":  "ミニトマト",
+                         "grams":  30,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e1",
+                         "sourceName":  "冷凍コーン",
+                         "foodId":  "103",
+                         "name":  "スイートコーン",
+                         "grams":  100,
+                         "basis":  "冷凍コーン:06178"
+                     },
+                     {
+                         "recipe":  "seasoning-e1",
+                         "sourceName":  "有塩バター",
+                         "foodId":  null,
+                         "name":  "有塩バター",
+                         "grams":  5,
+                         "basis":  "有塩バター:14017"
+                     },
+                     {
+                         "recipe":  "seasoning-e1",
+                         "sourceName":  "こいくちしょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  5,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e1",
+                         "sourceName":  "パセリ",
+                         "foodId":  null,
+                         "name":  "パセリ",
+                         "grams":  1,
+                         "basis":  "パセリ:06239"
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "大根",
+                         "foodId":  "087",
+                         "name":  "大根",
+                         "grams":  100,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "オクラ",
+                         "foodId":  "097",
+                         "name":  "オクラ",
+                         "grams":  50,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "にんじん",
+                         "foodId":  "022",
+                         "name":  "にんじん",
+                         "grams":  20,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "こいくちしょうゆ",
+                         "foodId":  "149",
+                         "name":  "こいくちしょうゆ",
+                         "grams":  8,
+                         "basis":  null
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "穀物酢",
+                         "foodId":  null,
+                         "name":  "穀物酢",
+                         "grams":  8,
+                         "basis":  "穀物酢"
+                     },
+                     {
+                         "recipe":  "seasoning-e2",
+                         "sourceName":  "水",
+                         "foodId":  null,
+                         "name":  "水",
+                         "grams":  10,
+                         "basis":  "水"
+                     }
+                 ]
+}
