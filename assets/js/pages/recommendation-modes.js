@@ -6,7 +6,7 @@ import {favoriteMarkup} from './my-recipes.js';
 import {sortSearchResults} from '../food-service.js';
 import {esc,url} from '../common.js';
 export function mountRecommendationModes(main,foods,getConditions,redraw){
- let recipes=false,version=0,pack;
+ let recipes=location.hash==='#recipes',version=0,pack;
  const title=main.querySelector('.page-heading h1');
  const row=document.createElement('div');row.className='recommend-title-row';title.before(row);row.append(title);
  const buttons=document.createElement('div');buttons.className='recommend-modes';buttons.setAttribute('role','group');buttons.setAttribute('aria-label','探す対象');
@@ -55,6 +55,11 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
   submit.textContent=recipes?(foodSubmitLabel==='検索する'?'レシピを検索する':'レシピを提案する'):foodSubmitLabel;
   main.querySelector('form').requestSubmit();
  });
+ if(recipes){
+  sourceBox.hidden=false;
+  buttons.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view==='recipes')));
+  submit.textContent=foodSubmitLabel==='検索する'?'レシピを検索する':'レシピを提案する';
+ }
  source.onchange=render;
  return render;
 }

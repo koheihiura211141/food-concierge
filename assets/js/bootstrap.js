@@ -1,6 +1,13 @@
 // 通常のスクリプトで先に起動方法を確認し、モジュールが読めない場合も案内する。
 (() => {
   const scriptURL = document.currentScript.src;
+  // Share the hand-drawn headings across inner pages; keep the home design.
+  if (document.body.dataset.page !== 'index') {
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = new URL('../css/natural-heading.css', scriptURL).href;
+    document.head.append(stylesheet);
+  }
   const main = document.querySelector('#main');
   const loading = main.querySelector('.loading');
   function message(title, description, instructions) {

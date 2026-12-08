@@ -52,8 +52,8 @@ function cardPhoto(src,title){
 }
 export async function mountMyRecipes(main,foods=[]){
  main.innerHTML=heading('マイレシピ')+
- '<div class="actions"><a class="btn" href="#new-recipe">＋ レシピを登録</a><a class="btn secondary" href="'+url('recommend.html')+'">料理を探す</a></div>'+
  '<section class="section"><h2>お気に入り</h2><div id="favorite-recipes" class="compact-recipe-grid"></div></section>'+
+ '<div class="actions my-recipes-actions"><a class="btn" href="#ai-recipe-registration">＋ レシピを登録</a><a class="btn secondary" href="'+url('foods.html#recipes')+'">レシピを探す</a></div>'+
  '<section class="section"><h2>自分で登録したレシピ</h2><div id="personal-recipes" class="compact-recipe-grid"></div></section>'+
  '<section class="section card" id="new-recipe"><h2>レシピを登録する</h2><p class="small muted">このブラウザに保存されます。写真と参考URLは任意です。</p><form id="recipe-form">'+
  field('recipeTitle','レシピ名（必須）','text','','required maxlength="100"')+
