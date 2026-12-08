@@ -16,7 +16,7 @@
 @media(min-width:1024px){.home-hero .hero-copy{margin:28px 0 0 28px;width:43%;padding:24px}}
 @media(max-width:767px){
 .home-hero .hero-copy{display:contents}
-.home-hero .hero-copy h1{grid-area:1 / 1;align-self:start;justify-self:start;width:44%;margin:14px 0 0 12px;padding:12px 10px;font-size:clamp(18px,4.6vw,32px);background:rgba(255,253,247,.92);border-radius:8px}
+.home-hero .hero-copy h1{grid-area:1 / 1;align-self:start;justify-self:start;width:fit-content;max-width:calc(100% - 24px);margin:14px 0 0 12px;padding:12px 10px;font-size:clamp(18px,4.6vw,32px);background:rgba(255,253,247,.92);border-radius:8px}
 .home-hero .hero-copy>.eyebrow{grid-row:2;margin:0;padding:20px 20px 8px;font-size:12px}
 .home-hero .hero-copy>p:not(.eyebrow){grid-row:3;margin:0;padding:0 20px 16px;font-size:14px}
 .home-hero .hero-copy>.actions{grid-row:4;padding:0 20px}
@@ -31,7 +31,7 @@
 .site-header .header-inner:after{content:"";position:absolute;pointer-events:none;bottom:0;left:calc((1440px - max(1440px,100vw))/2);right:calc((1440px - max(1440px,100vw))/2);height:15px;background:repeating-linear-gradient(0deg,#b9824530 0 1px,transparent 1px 4px),linear-gradient(#efc58b 0 14%,#d59d5d 16% 28%,#f0c68b 30% 69%,#bd874b 72% 79%,#e4b276 82%);border-top:2px solid #f8ddb6;box-shadow:0 -1px #c69352}
 .site-header .brand{position:relative;z-index:2;align-self:center}
 .site-header .brand:before,.site-header .brand:after{content:"";position:absolute;pointer-events:none;background-position:center bottom;background-size:contain;background-repeat:no-repeat}
-.site-header .brand:before{background-image:url('../images/kitchen-jars.png');width:59px;height:65px;left:-65px;bottom:-15px}
+.site-header .brand:before{background-image:url('../images/kitchen-eggs-v2.png');width:70px;height:65px;left:-76px;bottom:-15px}
 .site-header .brand:after{background-image:url('../images/kitchen-board.png');width:108px;height:123px;left:calc(100% - 4px);bottom:-26px;z-index:-1}
 .site-header .brand-logo{display:block;width:300px;height:auto;filter:drop-shadow(0 1px 2px #fffdf6)}
 .site-header .desktop-nav{position:relative;z-index:2;gap:0;padding:0;background:transparent}
@@ -90,26 +90,46 @@ html:has(#purposes:target){scroll-behavior:auto}
 .footer-signature .brand-logo{width:190px;height:auto}
 .footer .footer-copyright{margin-top:16px;font-size:12px;line-height:1.7;color:#66735f}
 @media(max-width:600px){.footer{padding:24px 0}.footer .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-bottom:20px;border-top:1px solid #dce5da}.footer-links a{align-self:stretch;padding:12px 8px;font-size:14px;border-bottom:1px solid #dce5da;border-radius:0}.footer-links a:nth-child(odd){border-right:1px solid #dce5da}.footer-links a+a:before{display:none}.footer-notice{padding:20px;border-radius:12px}.footer-signature{padding-top:24px}.footer-tagline{max-width:280px}.footer-signature .brand-logo{width:170px}}
-/* Compact illustrated guide: three columns on desktop, swipeable on phones. */
-.usage-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
-.usage-step{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center;padding:20px;overflow:hidden;background:linear-gradient(145deg,#fff,#fff8eb)}
-.usage-step__copy{width:100%;margin-bottom:10px}.usage-step__mobile-break{display:none}.usage-step__number{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--green)}
-.usage-step h3{font-size:18px;margin:8px 0;line-height:1.5;min-height:3em}.usage-step__title-line{display:block;white-space:nowrap}.usage-step p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
-.usage-step img{display:block;width:205px;height:205px;object-fit:contain;margin-top:auto}.usage-steps-hint{display:none}
+/* Numbered guide cards retain the original character illustrations. */
+.usage-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:4px 8px 12px 0;margin:0;counter-reset:usage-step}
+.usage-steps .usage-step{counter-increment:usage-step;position:relative;isolation:isolate;min-width:0;display:flex;flex-direction:column;align-items:center;padding:28px 20px 16px;overflow:hidden;border:1px solid #bed6ac;border-radius:22px;background:#fff;box-shadow:6px 7px 0 #d7e5c6}
+.usage-step::before{content:"";position:absolute;top:0;left:24px;right:24px;height:6px;border-radius:0 0 6px 6px;background:var(--green);pointer-events:none}
+.usage-step::after{content:counter(usage-step,decimal-leading-zero);position:absolute;top:10px;right:14px;z-index:-1;font-family:Georgia,'Times New Roman',serif;font-size:88px;font-style:italic;line-height:1;color:#e2edcf;pointer-events:none}
+.usage-step__copy{width:100%;margin-bottom:16px}.usage-step__mobile-break{display:none}
+.usage-step__number{display:inline-block;position:relative;padding-bottom:12px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--green)}
+.usage-step__number::after{content:"";position:absolute;bottom:0;left:0;width:28px;height:3px;border-radius:3px;background:#ee971d}
+.usage-step h3{font-size:20px;color:var(--green);margin:18px 0 10px;line-height:1.5;min-height:3em;overflow-wrap:anywhere}.usage-step__title-line{display:inline;white-space:normal}.usage-step p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.usage-step img{display:block;width:min(100%,205px);height:205px;object-fit:contain;margin-top:auto;background:radial-gradient(ellipse closest-side,#fff5dc 96%,transparent 100%)}.usage-steps-hint{display:none}
 @media(max-width:767px){
- .usage-steps{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;padding:0 0 10px;overscroll-behavior-x:contain}
- .usage-step{flex:0 0 212px;scroll-snap-align:start;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) 73px;grid-template-rows:20px 56px 1fr;justify-content:start;column-gap:8px;row-gap:8px;align-items:center;min-height:148px}
- .usage-step__mobile-break{display:block}.usage-step__copy{display:contents;margin-bottom:0}.usage-step__number{grid-column:1;grid-row:1}.usage-step h3{grid-column:1;grid-row:2;font-size:16px;margin:0;overflow-wrap:anywhere}.usage-step p{grid-column:1 / -1;grid-row:3;align-self:start;margin-top:6px;min-height:5.1em}.usage-step img{grid-column:2;grid-row:1 / 3;width:73px;height:85px;margin:0;transform:none;align-self:end}
+ .usage-steps{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;padding:4px 8px 14px 0;overscroll-behavior-x:contain}
+ .usage-steps .usage-step{flex:0 0 240px;scroll-snap-align:start;padding:22px 16px 14px;border-radius:18px;box-shadow:5px 6px 0 #d7e5c6}
+ .usage-step::before{left:20px;right:20px;height:5px}
+ .usage-step::after{top:12px;right:12px;font-size:72px}
+ .usage-step h3{font-size:18px;margin-top:16px;min-height:3em}
+ .usage-step p{min-height:3.6em}
+ .usage-step img{width:150px;height:150px}
  .usage-steps-hint{display:block;margin:4px 0 0;text-align:right;font-size:11px;color:var(--muted)}
 }
 /* Give navigation more clearance beside the cutting board on every page. */
 @media(min-width:1200px){.site-header .header-inner{padding-right:24px;gap:140px}}
 @media(min-width:1400px){.site-header .header-inner{padding-right:44px;gap:160px}}
-@media(min-width:1024px){
- .usage-step{display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:12px;padding:20px 16px}
- .usage-step__copy{margin-bottom:0}
- .usage-step h3{font-size:17px;min-height:0}
- .usage-step__title-line{display:inline;white-space:normal}
- .usage-step:nth-child(2) .usage-step__title-line{display:inline-block;white-space:nowrap}
- .usage-step img{width:112px;height:140px;margin:0;justify-self:end}
+
+/* Keep the compact kitchen header visible without covering anchored content. */
+:root{--site-header-height:127.8px}
+html{scroll-padding-top:calc(var(--site-header-height) + 16px)}
+.site-header{position:sticky;top:0;z-index:30}
+.site-header .header-inner{min-height:var(--site-header-height);padding-top:12.6px;padding-bottom:21.6px}
+.site-header .brand-logo{width:270px}
+.site-header .brand::before,.site-header .brand::after{transform:scale(.9);transform-origin:center bottom}
+.site-header::before{transform:scale(.9);transform-origin:right top}
+.site-header .header-inner::after{height:13.5px}
+.site-header .mobile-menu{max-height:calc(100dvh - var(--site-header-height));overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:1399px){.site-header .brand-logo{width:243px}}
+@media(max-width:600px){
+ :root{--site-header-height:108px}
+ .site-header .header-inner{padding-top:10.8px;padding-bottom:23.4px;padding-left:calc(clamp(38px,12vw,56px) + 6px)}
+ .site-header .brand-logo{width:clamp(135px,40.5vw,216px)}
+ /* Anchor the eggs to the counter instead of the changing logo height. */
+ .site-header .brand::before{display:none}
+ .site-header .header-inner::before{content:"";position:absolute;left:2px;bottom:13px;width:clamp(38px,12vw,56px);height:48px;background:url('../images/kitchen-eggs-v2.png') center bottom / contain no-repeat;pointer-events:none;z-index:1}
 }
