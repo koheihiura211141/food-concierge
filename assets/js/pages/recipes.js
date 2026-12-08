@@ -1,4 +1,5 @@
 import {recipeMetadata} from '../recipe-metadata.js';
+import {mountRecipeShopping} from './recipe-shopping.js';
 import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL, selectRecipeVersion} from '../recipe-service.js';
@@ -119,7 +120,7 @@ export async function mountRecipe(main, foods) {
       term.append(matched ? anchor('food-detail.html?id=' + encodeURIComponent(matched.id), item.name) : document.createTextNode(item.name));
       list.append(term, el('dd', item.amount));
     }
-    ingredients.append(list); intro.append(image(recipe), ingredients); main.append(intro);
+    ingredients.append(list); mountRecipeShopping(ingredients,recipe.ingredients); intro.append(image(recipe), ingredients); main.append(intro);
     if (recipe.nutrition) {
       const summary = el('section', null, 'card section'); summary.append(el('h2', '費用・栄養（1人分・推定概算）'));
       const n = recipe.nutrition;

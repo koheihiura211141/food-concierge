@@ -128,3 +128,5 @@
 
 .pagination-wide{display:contents}.pagination-compact{display:none}.pagination button{flex-shrink:0;padding:0 6px}.pagination-gap{display:flex;align-items:center;justify-content:center;min-width:16px}
 @media(max-width:767px){.pagination{gap:6px}.pagination-wide{display:none}.pagination-compact{display:contents}}
+
+.recipe-shopping-dialog{max-height:calc(100dvh - 32px);overflow-y:auto}.recipe-shopping-dialog .check input{flex-shrink:0}

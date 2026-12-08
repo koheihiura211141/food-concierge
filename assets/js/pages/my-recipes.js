@@ -1,4 +1,5 @@
 import {recipeMetadata} from '../recipe-metadata.js';
+import {mountRecipeShopping} from './recipe-shopping.js';
 
 import {read,save,uid} from '../storage.js';
 import {esc,url,heading,field,notify,saved,confirmAction} from '../common.js';
@@ -128,6 +129,7 @@ export function mountMyRecipe(main){
  '<div class="split section"><figure class="recipe-figure"><img src="'+esc(photo||url('assets/images/recipe-no-photo.svg'))+'" alt="'+esc(photo?recipe.title:'写真なし')+'" width="640" height="420"></figure><section class="card"><h2>材料・分量</h2><p class="recipe-lines">'+esc(recipe.ingredients)+'</p></section></div>'+
  '<section class="section card"><h2>作り方</h2><ol class="recipe-steps">'+recipe.steps.split(/\r?\n/).filter(s=>s.trim()).map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></section>'+reference+
  '<div class="actions">'+back+'<button type="button" class="btn danger" data-remove-recipe>このレシピを削除</button></div>';
+ mountRecipeShopping(main.querySelector('.split section'),recipe.ingredients.split(/\r?\n/));
  main.querySelector('[data-remove-recipe]').onclick=()=>confirmAction('このレシピを削除しますか？',()=>{
   if(!saved(save('myRecipes',read('myRecipes').filter(r=>r.id!==id))))return;
   save('favorites',read('favorites').filter(key=>key!=='own:'+id));
