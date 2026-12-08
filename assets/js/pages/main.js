@@ -1,3 +1,4 @@
+import {revealHomeSections} from '../motion.js';
 import {mountAIImport,mountPersonalCollection,mountImportedDetail} from './ai-import.js';
 import {relatedPersonalRecipes,mountPersonalRanking} from './my-recipe-search.js';
 import {mountMyRecipes,mountMyRecipe,installFavorites} from './my-recipes.js';
@@ -49,4 +50,4 @@ async function start(){
  }catch(error){main.innerHTML=heading('表示できませんでした')+'<div class="alert error" role="alert">'+esc(error.message??'予期しないエラーです。')+'</div><button class="btn" type="button" id="retry">再読み込み</button>';main.querySelector('#retry').onclick=()=>location.reload()}
  finally{const message=storageError();if(message)notify(message,true);if(personal){const note=document.createElement('p');note.className='alert';note.textContent='デモ利用中：本物の認証ではありません。データはこのブラウザだけに保存されます。';main.prepend(note)}}
 }
-export const ready = start();
+export const ready = start().then(() => { if(page==='index')revealHomeSections(main); });

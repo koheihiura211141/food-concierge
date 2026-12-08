@@ -178,4 +178,21 @@
 .my-recipes-promo__shopping span{margin-top:6px;font-size:14px;line-height:1.7}
 
 #ai-recipe-registration{scroll-margin-top:24px}
+
+/* Small interaction cues; touch devices do not retain hover movement. */
+@media (prefers-reduced-motion:no-preference){
+ .btn{transition:transform 100ms ease-out}
+ .btn:not(:disabled):not([aria-disabled="true"]):active{transform:translateY(1px)}
+ #feedback[data-motion="a"]{animation:feedback-appear 150ms ease-out}
+ #feedback[data-motion="b"]{animation:feedback-appear-again 150ms ease-out}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .purpose,.feature-menu__button{transition:transform 180ms ease-out,border-color 150ms ease-out}
+ .purpose:hover,.feature-menu__button:hover{transform:translateY(-2px)}
+}
+@media (hover:none), (prefers-reduced-motion:reduce){
+ .feature-menu__button:hover{transform:none}
+}
+@keyframes feedback-appear{from{opacity:0}to{opacity:1}}
+@keyframes feedback-appear-again{from{opacity:0}to{opacity:1}}
 .my-recipes-actions{margin-top:20px}
