@@ -169,3 +169,10 @@
  #purposes .purpose-copy p,#purposes .purpose-badge,#purposes .purpose-label-full{display:none}
  #purposes .purpose-label-short{display:inline}
 }
+.feature-menu--shopping .feature-menu__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1024px){.feature-menu--shopping .feature-menu__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.my-recipes-promo__shopping{margin:20px 0;padding:16px;border-radius:16px;background:#eef7e9;color:var(--green);text-align:left}
+.my-recipes-promo__shopping strong,.my-recipes-promo__shopping span{display:block}
+.my-recipes-promo__shopping strong{font-size:18px;line-height:1.5}
+.my-recipes-promo__shopping span{margin-top:6px;font-size:14px;line-height:1.7}

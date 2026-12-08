@@ -105,3 +105,11 @@ html:has(#purposes:target){scroll-behavior:auto}
 /* Give navigation more clearance beside the cutting board on every page. */
 @media(min-width:1200px){.site-header .header-inner{padding-right:24px;gap:140px}}
 @media(min-width:1400px){.site-header .header-inner{padding-right:44px;gap:160px}}
+@media(min-width:1024px){
+ .usage-step{display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:12px;padding:20px 16px}
+ .usage-step__copy{margin-bottom:0}
+ .usage-step h3{font-size:17px;min-height:0}
+ .usage-step__title-line{display:inline;white-space:normal}
+ .usage-step:nth-child(2) .usage-step__title-line{display:inline-block;white-space:nowrap}
+ .usage-step img{width:112px;height:140px;margin:0;justify-self:end}
+}
