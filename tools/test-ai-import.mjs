@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {parseRecipes,calculateImported,sample,safeSource} from '../assets/js/ai-recipe.js';
+import {applyReferencePrices,withPrices} from '../assets/js/food-service.js';
+const foods=withPrices(applyReferencePrices(JSON.parse(await readFile(new URL('../assets/data/foods.json',import.meta.url))),JSON.parse(await readFile(new URL('../assets/data/prices.json',import.meta.url))).entries));
+const r=parseRecipes(JSON.stringify(sample),foods)[0];
+assert.equal(r.ingredients[0].foodId,'001');
+const result=calculateImported(r,foods);
+assert.equal(result.values.energy,foods[0].energy*1.5);
+assert.equal(result.values.protein,foods[0].protein*1.5);
+assert.equal(result.values.price,foods[0].price*1.5);
+assert.equal(result.evaluations.length,5);
+assert.equal(parseRecipes('```json\n'+JSON.stringify(sample)+'\n```',foods).length,1);
+for(const bad of ['null','{}','[]','{"title":"x","ingredients":[]}','garbage'])assert.throws(()=>parseRecipes(bad,foods));
+for(const mutate of [r=>r.servings=0,r=>r.servings='2',r=>r.ingredients[0].grams=-1,r=>r.ingredients[0].grams='100',r=>r.steps=[],r=>r.sourceUrl='javascript:alert(1)']){const data=structuredClone(sample);mutate(data.recipes[0]);assert.throws(()=>parseRecipes(JSON.stringify(data),foods))}
+assert.throws(()=>safeSource('https://user:pass@example.com'));
+const unknown=structuredClone(r);unknown.ingredients.push({name:'未知の食材',foodId:'',grams:null,amount:'適量'});
+assert.equal(calculateImported(unknown,foods).values.energy,null);
+assert.ok(calculateImported(unknown,foods).warnings.length);
+unknown.servings=null;assert.equal(calculateImported(unknown,foods).values.price,null);
+const missing=structuredClone(foods);missing[0].protein=null;assert.equal(calculateImported(r,missing).values.protein,null);
+assert.equal(parseRecipes(JSON.stringify({...sample.recipes[0],ingredients:[{name:'鶏肉',grams:100}]}),foods)[0].ingredients[0].foodId,'');
+console.log('AI import: validation, matching, units, servings, missing values, URL safety passed');

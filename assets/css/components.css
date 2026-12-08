@@ -121,6 +121,8 @@
 .calculator-close{display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0 0 6px;padding:0;border:1px solid #cbd5ce;border-radius:8px;background:#fff;color:inherit;font-size:26px;line-height:1;cursor:pointer}
 .calculator-close:hover{background:#e6f2e9}
 #open-recipe-calculator{margin-bottom:20px;white-space:normal}
+#recipeIngredients::placeholder,#recipeSteps::placeholder{color:var(--muted);opacity:.65}
+#recipeIngredients:focus::placeholder,#recipeSteps:focus::placeholder{color:transparent}
 #calculator-result{font-weight:700;font-size:1.15rem}
 @media(max-width:480px){.recipe-calculator{padding:16px}.calculator-row{grid-template-columns:minmax(0,1fr) 68px auto;column-gap:6px}}
 

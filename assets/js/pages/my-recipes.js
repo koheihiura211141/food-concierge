@@ -50,16 +50,15 @@ function cardPhoto(src,title){
  return '<img class="compact-recipe-photo" src="'+esc(src||url('assets/images/recipe-no-photo.svg'))+'" alt="'+esc(src?title:'写真なし')+'" loading="lazy" width="320" height="180">';
 }
 export async function mountMyRecipes(main,foods=[]){
- main.innerHTML=heading('マイレシピ','お気に入りの料理と、自分だけのレシピをひとつに。')+
+ main.innerHTML=heading('マイレシピ')+
  '<div class="actions"><a class="btn" href="#new-recipe">＋ レシピを登録</a><a class="btn secondary" href="'+url('recommend.html')+'">料理を探す</a></div>'+
  '<section class="section"><h2>お気に入り</h2><div id="favorite-recipes" class="compact-recipe-grid"></div></section>'+
  '<section class="section"><h2>自分で登録したレシピ</h2><div id="personal-recipes" class="compact-recipe-grid"></div></section>'+
  '<section class="section card" id="new-recipe"><h2>レシピを登録する</h2><p class="small muted">このブラウザに保存されます。写真と参考URLは任意です。</p><form id="recipe-form">'+
  field('recipeTitle','レシピ名（必須）','text','','required maxlength="100"')+
+ '<div class="field"><label for="recipeIngredients">材料・分量（必須・1行に1つ）</label><textarea id="recipeIngredients" name="ingredients" required maxlength="5000" rows="5" placeholder="例：&#10;鶏もも肉 150g&#10;玉ねぎ 1/2個&#10;しょうゆ 大さじ1"></textarea></div>'+
+ '<div class="field"><label for="recipeSteps">作り方（必須・1行に1手順）</label><textarea id="recipeSteps" name="steps" required maxlength="10000" rows="6" placeholder="例：&#10;鶏もも肉と玉ねぎを食べやすい大きさに切る。&#10;フライパンで鶏もも肉と玉ねぎを炒める。&#10;しょうゆを加え、火が通るまで炒める。"></textarea></div>'+
  '<div class="grid two">'+field('recipeCalories','カロリー（1人分・kcal、任意）','number','','min="0" step="any"')+field('recipePrice','値段（1人分・円、任意）','number','','min="0" step="any"')+'</div>'+
-
- '<div class="field"><label for="recipeIngredients">材料・分量（必須・1行に1つ）</label><textarea id="recipeIngredients" name="ingredients" required maxlength="5000" rows="5"></textarea></div>'+
- '<div class="field"><label for="recipeSteps">作り方（必須・1行に1手順）</label><textarea id="recipeSteps" name="steps" required maxlength="10000" rows="6"></textarea></div>'+
  field('recipeURL','参考サイトのURL（任意）','url','','placeholder="https://example.com/recipe" maxlength="2048"')+
  field('recipePhoto','写真（任意・JPEG / PNG / WebP、10MBまで）','file','','accept="image/jpeg,image/png,image/webp"')+
  '<img id="photo-preview" class="my-recipe-photo" alt="選択した写真のプレビュー" hidden><p id="recipe-error" role="alert" class="error-text"></p><button class="btn" type="submit">レシピを登録する</button></form></section>';

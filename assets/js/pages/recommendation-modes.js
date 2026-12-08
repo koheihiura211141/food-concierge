@@ -1,4 +1,5 @@
 import {recipeMetadata} from '../recipe-metadata.js';
+import {searchPersonalRecipes,personalRecipeCard} from './my-recipe-search.js';
 import {scrollToSearchResults,paginationMarkup} from '../search-pagination.js';
 import {favoriteMarkup} from './my-recipes.js';
 ﻿import {getRecipePack,matchFood,recipeImageURL,selectRecipeVersion} from '../recipe-service.js';
@@ -12,6 +13,9 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
  buttons.innerHTML=[['foods','食材を探す','ingredient-detective.png'],['recipes','料理を探す','recipe-chef.png']].map(([value,label,image])=>`<button type="button" class="recommend-mode" data-view="${value}" aria-pressed="${value==='foods'}" aria-controls="results"><img src="${url('assets/images/'+image)}" alt="" width="80" height="80"><span>${label}</span></button>`).join('');row.append(buttons);
  const submit=main.querySelector('form [type="submit"]'),foodSubmitLabel=submit.textContent;
  const results=main.querySelector('#results'),pages=main.querySelector('#pagination'),count=main.querySelector('#result-count');
+ const sourceBox=document.createElement('div');sourceBox.className='field';sourceBox.hidden=true;sourceBox.innerHTML='<label for="recipe-source">レシピの表示対象</label><select id="recipe-source"><option value="published">掲載レシピ</option><option value="all">すべて</option><option value="personal">マイレシピ</option></select><a href="'+url('app/ai-recipe-import.html')+'">マイレシピを登録する</a>';results.before(sourceBox);
+ const source=sourceBox.querySelector('select');let personalURLs=[];
+ addEventListener('pagehide',()=>personalURLs.forEach(u=>URL.revokeObjectURL(u)),{once:true});
  async function render(){
   const current=++version;
   if(!recipes)return;
@@ -27,10 +31,17 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
     const entry=pack.foods.find(item=>matchFood(item.name,foods)?.id===food.id);
     for(const id of entry?.recipeIds??[]){const recipe=pack.recipes.find(item=>item.id===id);if(recipe&&!seen.has(id)){seen.add(id);found.push({recipe:selectRecipeVersion(pack,recipe,food.name),food,canonicalId:id})}}
    }
+   if(source.value==='personal')found.length=0;
+   personalURLs.forEach(u=>URL.revokeObjectURL(u));personalURLs=[];
+   if(source.value!=='published'){
+    const own=await searchPersonalRecipes(foods,conditions);if(current!==version||!recipes)return;
+    for(const r of own){const photo=r.image?URL.createObjectURL(r.image):null;if(photo)personalURLs.push(photo);found.push({personal:r,photo})}
+    main.querySelector('#sort-note').textContent+=' マイレシピは料理名・材料名でも検索できます。価格・栄養の絞り込みは材料100gの条件、カードの値は1人分です。';
+   }
    let page=1;
    function paint(){
     count.textContent=found.length+'件';
-    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f,canonicalId})=>`<article class="card recipe-card">${favoriteMarkup("pack:"+canonicalId)}<a href="${esc(url('recipe.html?id='+encodeURIComponent(canonicalId)+(f.recipeOnlyId?'':'&food='+encodeURIComponent(f.id))))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(recipeMetadata(r))}</p><p class="small">主食材：${esc(f.name)}${f.recipeOnlyId?'（レシピ用補助データ）':''}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
+    results.innerHTML=found.length?found.slice((page-1)*8,page*8).map(({recipe:r,food:f,canonicalId,personal,photo})=>personal?personalRecipeCard(personal,photo):`<article class="card recipe-card">${favoriteMarkup("pack:"+canonicalId)}<a href="${esc(url('recipe.html?id='+encodeURIComponent(canonicalId)+(f.recipeOnlyId?'':'&food='+encodeURIComponent(f.id))))}"><img class="recommended-recipe-image" src="${esc(recipeImageURL(r)??url('assets/images/food-placeholder.svg'))}" alt="${esc(r.title)}の完成イメージ" width="640" height="420" loading="lazy"><h3>${esc(r.title)}</h3></a><p class="small muted">${esc(recipeMetadata(r))}</p><p class="small">主食材：${esc(f.name)}${f.recipeOnlyId?'（レシピ用補助データ）':''}</p></article>`).join(''):'<div class="empty"><h2>条件に合う料理が見つかりません</h2><p>食材の検索条件を変更してください。</p></div>';
     pages.innerHTML=paginationMarkup(Math.ceil(found.length/8),page,'data-recipe-page');
     pages.querySelectorAll('button').forEach(b=>b.onclick=()=>{page=Number(b.dataset.recipePage);paint();scrollToSearchResults(main)});
    }paint();
@@ -38,10 +49,12 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
  }
  buttons.querySelectorAll('button').forEach(b=>b.onclick=()=>{
   recipes=b.dataset.view==='recipes';version++;
+  sourceBox.hidden=!recipes;
   buttons.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String((button.dataset.view==='recipes')===recipes)));
   results.classList.toggle('recipe-search-results',recipes);
   submit.textContent=recipes?(foodSubmitLabel==='検索する'?'レシピを検索する':'レシピを提案する'):foodSubmitLabel;
   main.querySelector('form').requestSubmit();
  });
+ source.onchange=render;
  return render;
 }

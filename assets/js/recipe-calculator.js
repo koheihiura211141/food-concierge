@@ -22,7 +22,7 @@ export function mountRecipeCalculator(form,foods){
  const open=document.createElement('button');
  open.type='button';open.className='btn secondary';open.id='open-recipe-calculator';
  open.textContent='カロリー・値段を登録された情報から計算する';
- form.querySelector('#recipePrice').closest('.grid').after(open);
+ form.querySelector('#recipeCalories').closest('.grid').before(open);
  const dialog=document.createElement('dialog');
  dialog.className='recipe-calculator';dialog.setAttribute('aria-labelledby','calculator-title');
  dialog.innerHTML='<form id="recipe-calculator-form"><h2 id="calculator-title">食材からカロリー・値段を計算</h2><p class="small muted">登録済みの'+foods.length+'品目から食材を選び、可食部の重量を入力してください。価格はアプリの参考価格を使用します。計算結果は目安です。</p><div role="tablist" aria-label="食材カテゴリ" class="calculator-tabs"></div><div role="tabpanel" id="calculator-foods" class="calculator-foods"></div><h3>選択した食材</h3><div id="calculator-rows"></div><div class="field"><label for="calculator-servings">何人分の材料ですか</label><input id="calculator-servings" type="number" min="1" step="1" value="1" required></div><p id="calculator-result" role="status" aria-live="polite"></p><p id="calculator-error" class="error-text" role="alert"></p><div class="actions"><button type="submit" class="btn" id="calculator-apply">結果を登録する</button><button type="button" class="btn secondary" id="calculator-cancel">キャンセル</button></div></form>';
