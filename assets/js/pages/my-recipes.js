@@ -1,5 +1,5 @@
 import {recipeMetadata} from '../recipe-metadata.js';
-import {mountRecipeShopping} from './recipe-shopping.js';
+import {mountServings,scaleAmount} from './servings.js';
 
 import {read,save,uid} from '../storage.js';
 import {esc,url,heading,field,notify,saved,confirmAction} from '../common.js';
@@ -57,7 +57,7 @@ export async function mountMyRecipes(main,foods=[]){
  '<section class="section"><h2>自分で登録したレシピ</h2><div id="personal-recipes" class="compact-recipe-grid"></div></section>'+
  '<section class="section card" id="new-recipe"><h2>レシピを登録する</h2><p class="small muted">このブラウザに保存されます。写真と参考URLは任意です。</p><form id="recipe-form">'+
  field('recipeTitle','レシピ名（必須）','text','','required maxlength="100"')+
- '<div class="field"><label for="recipeIngredients">材料・分量（必須・1行に1つ）</label><textarea id="recipeIngredients" name="ingredients" required maxlength="5000" rows="5" placeholder="例：&#10;鶏もも肉 150g&#10;玉ねぎ 1/2個&#10;しょうゆ 大さじ1"></textarea></div>'+
+ '<div class="field"><label for="recipeIngredients">材料・分量（1人分・必須・1行に1つ）</label><textarea id="recipeIngredients" name="ingredients" required maxlength="5000" rows="5" placeholder="例：&#10;鶏もも肉 150g&#10;玉ねぎ 1/2個&#10;しょうゆ 大さじ1"></textarea></div>'+
  '<div class="field"><label for="recipeSteps">作り方（必須・1行に1手順）</label><textarea id="recipeSteps" name="steps" required maxlength="10000" rows="6" placeholder="例：&#10;鶏もも肉と玉ねぎを食べやすい大きさに切る。&#10;フライパンで鶏もも肉と玉ねぎを炒める。&#10;しょうゆを加え、火が通るまで炒める。"></textarea></div>'+
  '<div class="grid two">'+field('recipeCalories','カロリー（1人分・kcal、任意）','number','','min="0" step="any"')+field('recipePrice','値段（1人分・円、任意）','number','','min="0" step="any"')+'</div>'+
  field('recipeURL','参考サイトのURL（任意）','url','','placeholder="https://example.com/recipe" maxlength="2048"')+
@@ -129,7 +129,13 @@ export function mountMyRecipe(main){
  '<div class="split section"><figure class="recipe-figure"><img src="'+esc(photo||url('assets/images/recipe-no-photo.svg'))+'" alt="'+esc(photo?recipe.title:'写真なし')+'" width="640" height="420"></figure><section class="card"><h2>材料・分量</h2><p class="recipe-lines">'+esc(recipe.ingredients)+'</p></section></div>'+
  '<section class="section card"><h2>作り方</h2><ol class="recipe-steps">'+recipe.steps.split(/\r?\n/).filter(s=>s.trim()).map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></section>'+reference+
  '<div class="actions">'+back+'<button type="button" class="btn danger" data-remove-recipe>このレシピを削除</button></div>';
- mountRecipeShopping(main.querySelector('.split section'),recipe.ingredients.split(/\r?\n/));
+ const host=main.querySelector('.split section');
+ const lines=recipe.ingredients.split(/\r?\n/);
+ mountServings(host,1,recipe.price,ratio=>{
+   const scaled=lines.map(line=>scaleAmount(line,ratio));
+   host.querySelector('.recipe-lines').textContent=scaled.join('\n');
+   return scaled;
+ });
  main.querySelector('[data-remove-recipe]').onclick=()=>confirmAction('このレシピを削除しますか？',()=>{
   if(!saved(save('myRecipes',read('myRecipes').filter(r=>r.id!==id))))return;
   save('favorites',read('favorites').filter(key=>key!=='own:'+id));

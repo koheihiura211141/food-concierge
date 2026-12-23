@@ -33,3 +33,20 @@ export function scaleRecipe(recipe,servings){
  const ratio=servings/base.servings;
  return {...recipe,servings,scaleBase:base,ingredients:base.ingredients.map(i=>({...i,grams:i.grams===null?null:i.grams*ratio,amount:i.amount===null?null:i.amount*ratio,amountMin:i.amountMin===null?null:i.amountMin*ratio,amountMax:i.amountMax===null?null:i.amountMax*ratio}))};
 }
+
+// Only scale quantities. Leave product names, percentages and dimensions intact.
+export function scaleAmount(text, ratio) {
+  if (ratio === 1 || !text) return text;
+  return text.replace(/(?<![\d./０-９])((?:[0-9０-９]+と)?[0-9０-９]+(?:[.．/／][0-9０-９]+)?)(?=\s*(?:kg|mg|g|ml|mL|L|ｇ|グラム|個|本|枚|粒|振り|かけ|袋|束|缶|丁|玉|尾|切れ|杯|合|パック|〜|～|~|$|[）(（]))/gu,
+    (raw, number, offset) => {
+      const value = fraction(number) * ratio;
+      if (!Number.isFinite(value) || value <= 0) return raw;
+      if (!Number.isInteger(value) && !/^\s*(?:kg|mg|g|ml|mL|L|ｇ|グラム)/.test(text.slice(offset+raw.length))) {
+        for (let d=2; d<=12; d++) {
+          const n = Math.round(value*d);
+          if (n && Math.abs(value*d-n)<1e-9) return (n>=d ? Math.floor(n/d)+'と' : '') + n%d+'/'+d;
+        }
+      }
+      return String(Number(value.toFixed(3)) || value);
+    });
+}

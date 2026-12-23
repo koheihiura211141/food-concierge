@@ -1,5 +1,5 @@
 import {recipeMetadata} from '../recipe-metadata.js';
-import {mountRecipeShopping} from './recipe-shopping.js';
+import {mountServings,scaleAmount} from './servings.js';
 import {format,formatNutrient} from '../food-service.js';
 import {favoriteButton} from './my-recipes.js';
 import {getRecipePack, matchFood, recipeImageURL, selectRecipeVersion} from '../recipe-service.js';
@@ -73,7 +73,7 @@ export async function mountFoodRecipes(main, foods) {
   };
   await load();
 }
-export async function mountRecipe(main, foods) {
+export async function mountRecipe(main, foods, initialServings) {
   main.replaceChildren();
   const back = anchor('foods.html', '食材一覧へ戻る', 'btn secondary'); main.append(back);
   try {
@@ -94,6 +94,7 @@ export async function mountRecipe(main, foods) {
     recipe = calculateStapleRecipe(recipe, foods);
     recipe = calculateNutsRecipe(recipe, foods);
     recipe = calculateFruitSeasoningRecipe(recipe, foods);
+    let selectedServings = initialServings ?? recipe.servings;
     const primary = matchFood(recipe.primaryFood, foods);
     const returnFood = originPack && [...originPack.recipeIds, ...(originPack.relatedRecipeIds ?? [])].includes(canonicalId) ? origin : primary;
     if (returnFood) { back.href = 'food-detail.html?id=' + encodeURIComponent(returnFood.id) + '#food-recipes'; back.textContent = returnFood.name + 'の食材詳細へ戻る'; }
@@ -109,18 +110,29 @@ export async function mountRecipe(main, foods) {
       const label = el('label', '使用する主材料（栄養・食費を再計算） ');
       const select = el('select'); select.id = 'recipe-primary-food';
       for (const name of recipe.primaryFoodNames) { const option = el('option',name); option.value=name; option.selected=name===recipe.primaryFood; select.append(option); }
-      select.onchange = () => { const next = new URL(location.href); next.searchParams.set('variant',select.value); history.replaceState(null,'',next); mountRecipe(main,foods); };
+      select.onchange = () => { const next = new URL(location.href); next.searchParams.set('variant',select.value); history.replaceState(null,'',next); mountRecipe(main,foods,selectedServings); };
       label.append(select); main.append(label);
     }
     const intro = el('div', null, 'split section');
-    const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量（' + recipe.servings + '人分）'));
+    const ingredients = el('section', null, 'card recipe-ingredients'); ingredients.append(el('h2', '材料・分量'));
     const list = el('dl', null, 'data-list');
     for (const item of recipe.ingredients) {
       const term = el('dt'); const matched = foods.find(f=>f.id===item.foodId) || matchFood(item.name, foods);
       term.append(matched ? anchor('food-detail.html?id=' + encodeURIComponent(matched.id), item.name) : document.createTextNode(item.name));
       list.append(term, el('dd', item.amount));
     }
-    ingredients.append(list); mountRecipeShopping(ingredients,recipe.ingredients); intro.append(image(recipe), ingredients); main.append(intro);
+    ingredients.append(list);
+    const amounts = list.querySelectorAll('dd');
+    mountServings(ingredients,recipe.servings,recipe.costPerServingYen,(ratio,count) => {
+      selectedServings = count;
+      main.querySelector('h1 + .tag').textContent = metadata({...recipe,servings:count});
+      return recipe.ingredients.map((item,index) => {
+        const amount = scaleAmount(item.amount,ratio);
+        amounts[index].textContent = amount;
+        return {name:item.name,amount};
+      });
+    },selectedServings);
+    intro.append(image(recipe), ingredients); main.append(intro);
     if (recipe.nutrition) {
       const summary = el('section', null, 'card section'); summary.append(el('h2', '費用・栄養（1人分・推定概算）'));
       const n = recipe.nutrition;
