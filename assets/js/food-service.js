@@ -30,7 +30,7 @@ export function prioritizeLowerNutrients(foods,selected=[]){
  return foods.map((f,index)=>({f,index,burden:keys.every(k=>nutrient(f[k]))?keys.reduce((sum,k)=>sum+(maxima[k]?f[k]/maxima[k]:0),0)/keys.length:Infinity})).sort((a,b)=>a.burden-b.burden||a.index-b.index).map(({f})=>f);
 }
 
-export const searchSortOptions={recommended:'おすすめ順',price:'価格が安い順',cost:'栄養コスパ順',name:'食材名順'};
+export const searchSortOptions={recommended:'おすすめ順',price:'価格が安い順',cost:'100円で摂れる量が多い順',name:'食材名順'};
 export function searchCostNutrient(goal){return goal==='fiber'?'fiber':goal==='nutrition'?'calcium':goal==='saving'?'energy':'protein'}
 export const goalTags={saving:['節約'],protein:['高タンパク','筋トレ'],diet:['ダイエット'],fiber:['食物繊維'],nutrition:['ビタミン補給','ミネラル補給']};
 export function sortSearchResults(foods,c){

@@ -3,7 +3,7 @@ import {searchPersonalRecipes,personalRecipeCard} from './my-recipe-search.js';
 import {scrollToSearchResults,paginationMarkup} from '../search-pagination.js';
 import {favoriteMarkup} from './my-recipes.js';
 ﻿import {getRecipePack,matchFood,recipeImageURL,selectRecipeVersion} from '../recipe-service.js';
-import {sortSearchResults} from '../food-service.js';
+import {sortSearchResults,searchCostNutrient,nutrients,searchSortOptions} from '../food-service.js';
 import {esc,url} from '../common.js';
 export function mountRecommendationModes(main,foods,getConditions,redraw){
  let recipes=location.hash==='#recipes',version=0,pack;
@@ -18,12 +18,21 @@ export function mountRecommendationModes(main,foods,getConditions,redraw){
  addEventListener('pagehide',()=>personalURLs.forEach(u=>URL.revokeObjectURL(u)),{once:true});
  async function render(){
   const current=++version;
+  const conditions=getConditions();
+  const nutrient=nutrients[searchCostNutrient(conditions.goal)][0];
+  const mixed=recipes&&source.value==='all'&&nutrient!=='タンパク質';
+  const label=recipes&&source.value==='personal'?'タンパク質':nutrient;
+  main.querySelector('#sort option[value="cost"]').textContent=mixed?searchSortOptions.cost:'100円あたりの'+label+'が多い順';
   if(!recipes)return;
   results.classList.add('recipe-search-results');pages.innerHTML='';count.textContent='料理を読み込み中…';results.innerHTML='';
-  main.querySelector('#sort-note').textContent='条件に合う食材を主食材とする料理を、食材の並び順で表示します。価格・栄養条件は食材100gあたりの値です。';
+  const costNote=[
+   source.value!=='personal'?'掲載レシピは主食材100円分に含まれる'+nutrient+'が多い順です。':'',
+   source.value!=='published'?'マイレシピは料理100円分に含まれるタンパク質が多い順です。':''
+  ].join('');
+  main.querySelector('#sort-note').textContent=conditions.sort==='cost'?costNote:'条件に合う食材を主食材とする料理を、食材の並び順で表示します。価格・栄養条件は食材100gあたりの値です。';
   try{
    pack??=await getRecipePack();if(current!==version||!recipes)return;
-   const conditions=getConditions();const found=[];const seen=new Set();
+   const found=[];const seen=new Set();
    // マスターにない練り物はレシピ検索だけで扱い、150品目の食材一覧には追加しない。
    const recipeOnly=pack.recipes.filter(r=>r.recipeOnly&&r.primaryFoodEstimate).map(r=>({...r.primaryFoodEstimate,id:r.id,name:r.primaryFood,recipeOnlyId:r.id}));
    for(const food of sortSearchResults([...foods,...recipeOnly],conditions)){
